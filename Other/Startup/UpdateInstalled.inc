@@ -63,7 +63,7 @@ Parameter=powershell.exe -NoProfile -ExecutionPolicy Bypass -File "#@#Scripts\Po
 State=Hide
 OutputType=ANSI
 OutputFile=
-FinishAction=[!UpdateMeasure RestoreSupporter.Themes][!UpdateMeasure RestoreSupporter.Folders][!UpdateMeasure RestoreSupporter.Apps][!UpdateMeasure RestoreSupporter.Missing][!ShowMeter Button2][!ShowMeter Button2Text]
+FinishAction=[!UpdateMeasure RestoreSupporter.Themes][!UpdateMeasure RestoreSupporter.Folders][!UpdateMeasure RestoreSupporter.Apps][!UpdateMeasure RestoreSupporter.Missing][!ShowMeter Button2][!ShowMeter Button2Text][!UpdateMeasure RestoreSupporter.Copied]
 
 [RestoreSupporter.Themes]
 Measure=String
@@ -104,6 +104,17 @@ RegExpSubstitute=1
 Substitute="^\s*,\|0\|[0-9]+\|0\s*$":"none","^[\s\S]*\|[01]\|[0-9]+\|[01]\s*$":"some"
 IfMatch=^some$
 IfMatchAction=[!ShowMeter Note][!SetOption Button2 Y "(240*#Scale#)"][!UpdateMeter Button2][!UpdateMeter Button2Text]
+
+; !RefreshApp: Rainmeter can't open a restored folder menu until it scans the skins again.
+[RestoreSupporter.Copied]
+Measure=String
+String=[RunCommand.RestoreSupporter]
+DynamicVariables=1
+UpdateDivider=-1
+RegExpSubstitute=1
+Substitute="^[\s\S]*?\|[01]\|([0-9]+)\|[01]\s*$":"\1"
+IfMatch=^[1-9][0-9]*$
+IfMatchAction=[!RefreshApp]
 
 [MeasureOSVersion]
 Measure=SysInfo
