@@ -21,3 +21,6 @@ CreateFoldersDebug.txt
 
 # Preinstalled community apps: the build downloads them (.rmskin/bundled-apps.json)
 /@Resources/OriginalApps/Apps/
+
+# editor workspace
+*.code-workspace
