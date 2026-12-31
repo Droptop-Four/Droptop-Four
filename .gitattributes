@@ -1,0 +1,12 @@
+# Default: keep every byte exactly as committed (no EOL/encoding conversion).
+* -text
+#
+# Skin files and Lua scripts are UTF-16LE with a BOM and CRLF; git stores them as UTF-8.
+# A file saved in another encoding is stored as garbage: run .\tools\check-encoding.ps1 -Fix
+# before committing a new or re-saved file.
+*.ini text working-tree-encoding=UTF-16LE-BOM eol=crlf linguist-language=INI
+*.inc text working-tree-encoding=UTF-16LE-BOM eol=crlf linguist-language=INI
+*.lua text working-tree-encoding=UTF-16LE-BOM eol=crlf
+#
+# Copied into .rmskin packages as they are: stored byte for byte.
+*RMSKIN.ini -text -working-tree-encoding

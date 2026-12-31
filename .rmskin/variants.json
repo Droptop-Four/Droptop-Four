@@ -1,0 +1,63 @@
+{
+  "skin_name": "Droptop",
+  "skin_dir": ".",
+  "common_dir": ".rmskin/common",
+  "exclude": [
+    ".git",
+    ".github",
+    ".rmskin",
+    "tools",
+    "dist",
+    "README.md",
+    "CONTRIBUTING.md",
+    "CODEOWNERS",
+    ".gitattributes",
+    ".gitignore",
+    "*.code-workspace",
+    "*.rmskin",
+    "DropdownBar/icon[0-9]*.ico",
+    "Other/Apps/*/icon[0-9]*.ico",
+    "Other/Apps/*/*/icon[0-9]*.ico",
+    "Other/Folders/*/icon[0-9]*.ico",
+    "Other/SettingsMenu/*/icon[0-9]*.ico"
+  ],
+  "variants": {
+    "basic": {
+      "channel": "stable",
+      "ini": ".rmskin/basic.RMSKIN.ini",
+      "out": "Droptop_Basic_Version.rmskin",
+      "patches": []
+    },
+    "update": {
+      "channel": "stable",
+      "ini": ".rmskin/update.RMSKIN.ini",
+      "out": "Droptop_Update.rmskin",
+      "apps": false,
+      "patches": [
+        {
+          "file": "Other/Startup/Start.ini",
+          "old": "Page=0",
+          "new": "Page=100"
+        },
+        {
+          "file": "@Resources/GlobalVar/Control.inc",
+          "old": "DroptopIsUpdate=0",
+          "new": "DroptopIsUpdate=1"
+        }
+      ]
+    },
+    "beta": {
+      "channel": "beta",
+      "extends": "update",
+      "out": "Droptop_Beta_Update.rmskin",
+      "patches": [
+        {
+          "file": "@Resources/GlobalVar/Control.inc",
+          "old": "DroptopIsBeta=0",
+          "new": "DroptopIsBeta=1"
+        }
+      ]
+    }
+  },
+  "empty_dirs": ".rmskin/empty-dirs.txt"
+}

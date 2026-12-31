@@ -1,0 +1,37 @@
+; Design values of theme 3, MacOS Sequoia: spacing and shape values of the bar and menus. Included by every skin while this theme is active.
+[Variables]
+; Only values that differ from ThemeBase.inc are listed here (see @IncludeThemeDesignBase).
+TopBarContentXOffset=((12*#DroptopSize#)-((12*#DroptopSize#)%1))
+TopBarTitlePadding=((8*#DroptopSize#)+(#TitleSpaOffset#*#DroptopSize#)),(0*#DroptopSize#),((8*#DroptopSize#)+(#TitleSpaOffset#*#DroptopSize#)),0
+TopBarHLStrokeWidth=(0.5*#DroptopSize#)
+TopBarHLRoundTop=1
+TopBarHLOffsetH=(2*#DroptopSize#)
+TopBarIconHOffset=((-9*#DroptopSize#)+([#*IconSizeOffset*]*#DroptopSize#))
+TopBarSectionSpacingX=(((14*#DroptopSize#)-((14*#DroptopSize#)%1))*#TopBarSections#)
+DropdownItemHeight=((28*#DroptopSize#)-((28*#DroptopSize#)%1))
+DropdownIconXoffset=(12*#DroptopSize#)
+DropdownIconYOffset=((2*#DroptopSize#)-((2*#DroptopSize#)%1))
+DropdownItemYOffset=((5*#DroptopSize#)-((5*#DroptopSize#)%1))
+DropdownItemPadding1=(42*#DroptopSize#)
+DropdownStrokeWidth=1
+DropdownArrowXOffset=(0*#DroptopSize#)+(#DropdownMenuCutout#%1)
+DropdownArrowXOffsetTray=(-1*#DroptopSize#)
+DropdownMenuCutout=1
+DropdownHLOffsetX=((5*#DroptopSize#)-((5*#DroptopSize#)%1))
+DropdownMenuLandingHeight=(17*#DroptopSize#)
+ChamLum1=1
+ChamLum2=1
+ChamBG1=185,184,196
+ChamBG2=228,195,188
+ChamBG3=242,206,184
+ChamFG1=55,53,54
+ChamFG2=55,53,54
+LockTopBarShadowNum=0
+DividerX=((8*#DroptopSize#)+1)
+MicaAvailable=1
+ChamFolderHL=0,125,255
+ChamTopBarFontColor1=[&TopBarBGColor.R.Calc[#DarkLightSetting0[#ReverseDarkLight]]],[&TopBarBGColor.G.Calc[#DarkLightSetting0[#ReverseDarkLight]]],[&TopBarBGColor.B.Calc[#DarkLightSetting0[#ReverseDarkLight]]]
+ChamTopBarFontColor2=[&TopBarBGColor.R.Calc[#DarkLightSetting0[#ReverseDarkLight]]],[&TopBarBGColor.G.Calc[#DarkLightSetting0[#ReverseDarkLight]]],[&TopBarBGColor.B.Calc[#DarkLightSetting0[#ReverseDarkLight]]]
+ChamTopBarStrokeColor=[ChamFG2]
+ChamLumThreshold=0.6
+ChamColorModFactor=0.785

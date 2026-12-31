@@ -1,0 +1,34 @@
+; Design values of theme 4, Transparent: spacing and shape values of the bar and menus. Included by every skin while this theme is active.
+[Variables]
+; Only values that differ from ThemeBase.inc are listed here (see @IncludeThemeDesignBase).
+TopBarContentXOffset=((18*#DroptopSize#)-((18*#DroptopSize#)%1))
+TopBarHLRoundTop=1
+TopBarIconHOffset=((-4*#DroptopSize#)+([#*IconSizeOffset*]*#DroptopSize#))
+TopBarSectionSpacingX=(((12*#DroptopSize#)-((12*#DroptopSize#)%1))*#TopBarSections#)
+DropdownMenuWidth=((300*#DroptopSize#)-((300*#DroptopSize#)%1))
+DropdownItemHeight=((29*#DroptopSize#)-((29*#DroptopSize#)%1))
+DropdownMenuYOffset=(3*#DroptopSize#)
+DropdownItemPadding1=(33*#DroptopSize#)
+DropdownSubMenuWidth=((200*#DroptopSize#)-((200*#DroptopSize#)%10))
+DropdownHLStrokeWidth=(0*#DroptopSize#)
+DropdownArrowHighlightW=((22*#DroptopSize#)-((22*#DroptopSize#)%1))
+DropdownArrowXOffset=(0*#DroptopSize#)+(#DropdownMenuCutout#%1)
+DropdownArrowXOffsetTray=(-2*#DroptopSize#)
+DropdownMenuCutout=(0*#DroptopSize#)
+ChamLum1=1
+ChamLum2=1
+ChamBG1=140,185,244
+ChamBG2=147,194,252
+ChamBG3=140,185,246
+ChamFG1=36,49,68
+ChamFG2=36,49,68
+LockReverseDarkLightTopBar=1
+MicaAvailable=1
+ChamTopBarBGColor1=[ChamLumA]
+ChamTopBarBGColor2=[ChamLumA]
+ChamTopBarBGColor3=[ChamLumA]
+ChamFolderHL=[ChamLumB]
+ChamTopBarHL=[ChamLumB]
+ChamTopBarFontColor1=[ChamLumB]
+ChamTopBarStrokeColor=[ChamFG2]
+ChamTopBarHomeIconColor=[ChamLumB]

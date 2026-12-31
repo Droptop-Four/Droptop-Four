@@ -1,0 +1,73 @@
+name: Build
+
+on:
+  push:
+    branches: [main, preview, 'layout/**']
+  pull_request:
+
+jobs:
+  package:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0   # tools/optimize_images.py --changed-since needs the merge-base
+
+      - name: Check skin files hold the default settings
+        run: python3 .github/scripts/defaults.py check
+
+      - name: Check skin files are UTF-16LE + BOM + CRLF (.gitattributes rules) and PowerShell scripts are ASCII
+        run: python3 .github/scripts/check_encoding.py
+
+      - name: Check language files only override en-US
+        run: python3 .github/scripts/check_languages.py
+
+      - name: Check themes 1-22 only override ThemeBase.inc
+        run: python3 .github/scripts/check_themes.py
+
+      - name: Check plugin DLLs match the pinned manifest
+        run: python3 .github/scripts/check_plugins.py
+
+      - name: Check default bookmarks match their manifest
+        run: python3 tools/bookmarks.py check
+
+      # Optional: without Pillow the optimizer uses its built-in engine.
+      - name: Install Pillow for the image optimizer
+        continue-on-error: true
+        run: python3 -m pip install --quiet pillow
+
+      # Only checks the PNG/ICO files this change touches.
+      - name: Check changed images are losslessly optimized
+        env:
+          EVENT: ${{ github.event_name }}
+          BASE_REF: ${{ github.base_ref }}
+          BEFORE: ${{ github.event.before }}
+        run: |
+          if [ "$EVENT" = "pull_request" ]; then
+            REF="origin/$BASE_REF"
+          else
+            REF="$BEFORE"
+            if [ -z "${REF//0/}" ] || ! git cat-file -e "$REF^{commit}" 2>/dev/null; then REF=origin/main; fi
+          fi
+          python3 tools/optimize_images.py check --changed-since "$REF"
+
+      - name: Warn if DroptopAHK.exe is older than DroptopAHK.ahk
+        run: python3 .github/scripts/check_ahk.py
+
+      - name: Check the list of preinstalled community apps
+        run: python3 .github/scripts/bundled_apps.py check
+
+      - name: Build Basic and Update packages
+        run: python3 .github/scripts/build_rmskin.py all --version "0.0.0-${GITHUB_SHA::7}" --out dist
+
+      - name: Validate packages
+        run: |
+          python3 .github/scripts/check_rmskin.py dist/Droptop_Basic_Version.rmskin
+          python3 .github/scripts/check_rmskin.py dist/Droptop_Update.rmskin
+
+      - name: Upload packages
+        uses: actions/upload-artifact@v4
+        with:
+          name: droptop-rmskin-${{ github.sha }}
+          path: dist/*.rmskin
+          retention-days: 14

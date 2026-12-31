@@ -1,0 +1,31 @@
+; Design values of theme 2, Color Match: spacing and shape values of the bar and menus. Included by every skin while this theme is active.
+[Variables]
+; Only values that differ from ThemeBase.inc are listed here (see @IncludeThemeDesignBase).
+TopBarFontSize=((9.5*#DroptopSize#)+([#*FontSizeOffset*]*#DroptopSize#))
+TopBarContentXOffset=((10*#DroptopSize#)-((10*#DroptopSize#)%1))
+TopBarStrokeWidth=(1*#DroptopSize#)
+TopBarHLRoundTop=0
+TopBarSectionSpacingX=(((14*#DroptopSize#)-((14*#DroptopSize#)%1))*#TopBarSections#)
+TopBarSectionSpacingY=((1*#DroptopSize#)*#TopBarSections#)
+TopBarSectionPadding=(((6*#DroptopSize#)-((6*#DroptopSize#)%1))*#TopBarSections#)
+DropdownItemFontSize=((9.5*#DroptopSize#)+([#*FontSizeOffset*]*#DroptopSize#))
+DropdownIconXoffset=(8*#DroptopSize#)
+DropdownHLStrokeWidth=0.5
+DropdownArrowHighlightW=((22*#DroptopSize#)-((22*#DroptopSize#)%1))
+DropdownArrowXOffset=(8*#DroptopSize#)+(#DropdownMenuCutout#%1)
+DropdownMenuFlatTop=1
+ChamLum1=1
+ChamLum2=1
+ChamBG1=133,179,196
+ChamBG2=153,187,202
+ChamBG3=137,181,197
+ChamFG1=33,45,49
+ChamFG2=33,45,49
+DividerX=((8*#DroptopSize#)+1)
+ChamDropdownBGColor1=[&TopBarBGColor.R.Calc[#DarkLightSetting1[#ReverseDarkLight]]],[&TopBarBGColor.G.Calc[#DarkLightSetting1[#ReverseDarkLight]]],[&TopBarBGColor.B.Calc[#DarkLightSetting1[#ReverseDarkLight]]]
+ChamDropdownFontColor1=[&TopBarBGColor.R.Calc[#DarkLightSetting0[#ReverseDarkLight]]],[&TopBarBGColor.G.Calc[#DarkLightSetting0[#ReverseDarkLight]]],[&TopBarBGColor.B.Calc[#DarkLightSetting0[#ReverseDarkLight]]]
+ChamDropdownFontColor2=[&TopBarBGColor.R.Calc[#DarkLightSetting0[#ReverseDarkLight]]],[&TopBarBGColor.G.Calc[#DarkLightSetting0[#ReverseDarkLight]]],[&TopBarBGColor.B.Calc[#DarkLightSetting0[#ReverseDarkLight]]]
+ChamTopBarFontColor1=[&TopBarBGColor.R.Calc[#DarkLightSetting0[#ReverseDarkLight]]],[&TopBarBGColor.G.Calc[#DarkLightSetting0[#ReverseDarkLight]]],[&TopBarBGColor.B.Calc[#DarkLightSetting0[#ReverseDarkLight]]]
+ChamTopBarFontColor2=[&TopBarBGColor.R.Calc[#DarkLightSetting0[#ReverseDarkLight]]],[&TopBarBGColor.G.Calc[#DarkLightSetting0[#ReverseDarkLight]]],[&TopBarBGColor.B.Calc[#DarkLightSetting0[#ReverseDarkLight]]]
+ChamTopBarStrokeColor=[&TopBarBGColor.R.Calc[#DarkLightSetting0[#ReverseDarkLight]]],[&TopBarBGColor.G.Calc[#DarkLightSetting0[#ReverseDarkLight]]],[&TopBarBGColor.B.Calc[#DarkLightSetting0[#ReverseDarkLight]]]
+ChamColorModFactor=0.656

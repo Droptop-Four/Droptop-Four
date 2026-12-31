@@ -1,0 +1,11 @@
+{
+  "api": "https://api.droptopfour.com/v1/community-apps",
+  "packages": "https://github.com/Droptop-Four/Droptop-Community-Apps/",
+  "apps": [
+    "Droptop_Store-Bunz",
+    "YouTube-Cariboudjan",
+    "Messenger-Cariboudjan",
+    "Uptimer-KazukiGames82",
+    "Discord-Cariboudjan"
+  ]
+}

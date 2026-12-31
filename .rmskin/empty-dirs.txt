@@ -1,0 +1,10 @@
+# Directories that are empty in the package (git cannot store empty directories).
+# One per line, relative to the package root, forward slashes, trailing slash.
+Skins/Droptop/@Resources/OriginalFolders/CustomFolder1/
+Skins/Droptop/@Resources/OriginalFolders/CustomFolder2/
+Skins/Droptop/@Resources/OriginalFolders/CustomFolder3/
+Skins/Droptop/@Resources/OriginalFolders/CustomFolder4/
+Skins/Droptop/@Resources/OriginalFolders/CustomFolder5/
+Skins/Droptop/@Resources/OriginalFolders/CustomFolder6/
+Skins/Droptop/@Resources/OriginalFolders/CustomFolder7/
+Skins/Droptop/@Resources/OriginalFolders/PinnedApps/

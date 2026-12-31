@@ -1,0 +1,52 @@
+name: Release
+
+# v4.450.00 publishes both packages, v4.450.01 and up is a beta (pre-release, Beta package only).
+# The Discord bot links to the asset names.
+on:
+  push:
+    tags: ['v[0-9]+.[0-9]+.[0-9]+*']
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0   # release_notes.py needs the history and the tags
+
+      - name: Check the tag format
+        run: python3 .github/scripts/release_channel.py --check "$GITHUB_REF_NAME"
+
+      - name: Check plugin DLLs and AutoHotkey exe
+        run: |
+          python3 .github/scripts/check_plugins.py
+          python3 .github/scripts/check_ahk.py --strict
+
+      - name: Build packages
+        run: |
+          VERSION="${GITHUB_REF_NAME#v}"
+          CHANNEL="$(python3 .github/scripts/release_channel.py "$GITHUB_REF_NAME")"
+          echo "channel: $CHANNEL"
+          case "$CHANNEL" in beta) TARGET="channel:beta" ;; *) TARGET="all" ;; esac
+          python3 .github/scripts/build_rmskin.py "$TARGET" --version "$VERSION" --out dist
+          for f in dist/*.rmskin; do python3 .github/scripts/check_rmskin.py "$f"; done
+          (cd dist && sha256sum *.rmskin > SHA256SUMS.txt)
+
+      - name: List the merged pull requests
+        run: python3 .github/scripts/release_notes.py "$GITHUB_REF_NAME" > notes.md
+
+      - name: Publish release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          # A 4.45x fix for Rainmeter 4 must not take "latest" from a published 4.500
+          PUBLISHED="$(gh release list --exclude-drafts --exclude-pre-releases --limit 1000 --json tagName --jq '.[].tagName')"
+          LATEST="$(python3 .github/scripts/release_channel.py --latest "$GITHUB_REF_NAME" <<< "$PUBLISHED")"
+          FLAGS="--latest=$LATEST"
+          case "$(python3 .github/scripts/release_channel.py "$GITHUB_REF_NAME")" in stable) ;; *) FLAGS="--prerelease" ;; esac
+          gh release create "$GITHUB_REF_NAME" dist/*.rmskin dist/SHA256SUMS.txt dist/bundled-apps.json $FLAGS \
+            --title "$GITHUB_REF_NAME" \
+            --notes "# >>> :arrow_down: [Visit droptopfour.com to download](https://droptopfour.com/download/) :arrow_down: <<<"$'\n\n'"$(cat notes.md)"

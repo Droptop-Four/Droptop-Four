@@ -1,0 +1,32 @@
+; Design values of theme 1, Default: spacing and shape values of the bar and menus. Included by every skin while this theme is active.
+[Variables]
+; Only values that differ from ThemeBase.inc are listed here (see @IncludeThemeDesignBase).
+TopBarFontSize=((9.5*#DroptopSize#)+([#*FontSizeOffset*]*#DroptopSize#))
+TopBarContentXOffset=((10*#DroptopSize#)-((10*#DroptopSize#)%1))
+TopBarHLRoundTop=0
+TopBarIconHOffset=((-9*#DroptopSize#)+([#*IconSizeOffset*]*#DroptopSize#))
+TopBarSectionSpacingX=(((14*#DroptopSize#)-((14*#DroptopSize#)%1))*#TopBarSections#)
+TopBarSectionSpacingY=((1*#DroptopSize#)*#TopBarSections#)
+TopBarSectionPadding=(((6*#DroptopSize#)-((6*#DroptopSize#)%1))*#TopBarSections#)
+DropdownItemFontSize=((9.5*#DroptopSize#)+([#*FontSizeOffset*]*#DroptopSize#))
+DropdownIconXoffset=(8*#DroptopSize#)
+DropdownStrokeWidth=1
+DropdownArrowHighlightW=((22*#DroptopSize#)-((22*#DroptopSize#)%1))
+DropdownArrowXOffset=(8*#DroptopSize#)+(#DropdownMenuCutout#%1)
+DropdownMenuCutout=1
+ChamLum1=1
+ChamLum2=1
+ChamLumB=30,30,30
+ChamBG1=108,157,216
+ChamBG2=103,143,200
+ChamBG3=237,223,212
+ChamFG1=0,0,0
+ChamFG2=0,0,0
+LockTopBarShadowNum=0
+DividerX=((8*#DroptopSize#)+1)
+MicaAvailable=1
+ChamTopBarBGColor1=[ChamLumA]
+ChamTopBarBGColor2=[ChamLumA]
+ChamTopBarBGColor3=[ChamLumA]
+ChamTopBarFontColor1=[&TopBarBGColor.R.Calc[#DarkLightSetting0[#ReverseDarkLight]]],[&TopBarBGColor.G.Calc[#DarkLightSetting0[#ReverseDarkLight]]],[&TopBarBGColor.B.Calc[#DarkLightSetting0[#ReverseDarkLight]]]
+ChamDarkOffset=30

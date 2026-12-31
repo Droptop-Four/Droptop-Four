@@ -1,1 +1,23 @@
-.vscode
+dist/
+__pycache__/
+# packages (the .rmskin/ folder itself is tracked)
+/*.rmskin
+!/.rmskin/
+*.zip.tmp
+# runtime output
+battery-report.html
+WebParserDump.txt
+CreateFoldersDebug.txt
+*.old
+*~
+# ImageTool output written at runtime (theme preview)
+/@Resources/Images/ThemePreview/
+# file icons that Rainmeter's FileView plugin writes when a folder or file menu opens
+/DropdownBar/icon[0-9]*.ico
+/Other/Apps/*/icon[0-9]*.ico
+/Other/Apps/*/*/icon[0-9]*.ico
+/Other/Folders/*/icon[0-9]*.ico
+/Other/SettingsMenu/*/icon[0-9]*.ico
+
+# Preinstalled community apps: the build downloads them (.rmskin/bundled-apps.json)
+/@Resources/OriginalApps/Apps/

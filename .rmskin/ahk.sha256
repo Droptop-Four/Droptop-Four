@@ -1,0 +1,3 @@
+# sha256 of DroptopAHK.ahk (LF-normalised) that DroptopAHK.exe was compiled from.
+# Update with: .\tools\check-ahk.ps1 -Update (after recompiling with Ahk2Exe)
+585b690b6e04cddde11cabea0f85e8ff4e97b16d6a56dea53625cee192146dac
