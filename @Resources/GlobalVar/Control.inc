@@ -6,9 +6,9 @@
 ; The values either should never be changed, or should be changed through the setup menu only.
 ; Any changes made to this document will be removed/replaced/overwritten when Droptop is updated.
 
-SkinVersion=4.450
-SkinVersionMini=00
-SkinVersionTime=26.1227
+SkinVersion=4.449
+SkinVersionMini=01
+SkinVersionTime=26.1231
 SkinInstallDay=26.101
 
 MinimumRainmeter=4.5.20
@@ -1199,8 +1199,8 @@ DroptopSalePrice=5
 DroptopSaleDiscount=4
 DroptopSalePercent=20
 
-SkinNewVersion=4.450
-SkinNewVersionMini=00
+SkinNewVersion=4.449
+SkinNewVersionMini=01
 
 NewFeaturesSymbol=⚝
 ModificationsSymbol=⚠️
