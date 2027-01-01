@@ -7,8 +7,8 @@
 ; Any changes made to this document will be removed/replaced/overwritten when Droptop is updated.
 
 SkinVersion=4.449
-SkinVersionMini=02
-SkinVersionTime=26.1231
+SkinVersionMini=03
+SkinVersionTime=27.0101
 SkinInstallDay=26.101
 
 MinimumRainmeter=4.5.20
@@ -1200,7 +1200,7 @@ DroptopSaleDiscount=4
 DroptopSalePercent=20
 
 SkinNewVersion=4.449
-SkinNewVersionMini=02
+SkinNewVersionMini=03
 
 NewFeaturesSymbol=⚝
 ModificationsSymbol=⚠️
