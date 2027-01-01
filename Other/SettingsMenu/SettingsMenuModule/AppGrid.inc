@@ -34,6 +34,7 @@ Y=(#DropdownIconYOffset#+#DropdownItemYOffset#+(#DividerSpace#*1)+(#DropdownItem
 Y=(#DividerSpace#*2)R
 
 [4Icon]
+MeterStyle=IconStyle
 Y=(#DividerSpace#*2)R
 Group=None
 Hidden=0
@@ -41,5 +42,6 @@ Hidden=0
 [5]
 
 [5Icon]
+MeterStyle=IconStyle
 Group=None
 Hidden=0

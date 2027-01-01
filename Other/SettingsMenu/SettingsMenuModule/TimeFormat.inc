@@ -93,6 +93,7 @@ Group=None
 Hidden=0
 
 [11Icon]
+MeterStyle=IconStyle
 Y=(#DividerSpace#*2)R
 Group=None
 Hidden=0
@@ -102,5 +103,6 @@ Group=None
 Hidden=0
 
 [12Icon]
+MeterStyle=IconStyle
 Group=None
 Hidden=0
