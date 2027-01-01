@@ -988,6 +988,9 @@ SettingsDeveloper3=Open Rainmeter folder
 SettingsDeveloper4=Open variables folder
 SettingsDeveloper5=Show debug tool
 SettingsDeveloper6=Create 32x32 button images
+SettingsDeveloper7=Auto-switch to Alt Home
+SettingsDeveloper8=Correct install errors
+SettingsDeveloper8B=Double-click to fix errors...
 
 SettingsUpdateText1=Searching...
 SettingsUpdateText2=Droptop is up-to-date 😄

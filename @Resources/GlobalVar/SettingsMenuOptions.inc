@@ -5400,7 +5400,7 @@ SettingsMenu2.1.8.10.IconIsToggle=0
 SettingsMenu2.1.8.10.ToggleDirection=A
 SettingsMenu2.1.8.10.ToggleKey=None
 ; ---------------------------------------------------------------- ##########
-SettingsMenu3.1.8.4ItemCount=6
+SettingsMenu3.1.8.4ItemCount=8
 SettingsMenu3.1.8.4FolderCount=0
 SettingsMenu3.1.8.4DividerCount=0
 SettingsMenu3.1.8.4ModuleName=Developer
@@ -5459,23 +5459,23 @@ SettingsMenu3.1.8.4.6.IconIsToggle=0
 SettingsMenu3.1.8.4.6.ToggleDirection=A
 SettingsMenu3.1.8.4.6.ToggleKey=None
 ; ---------------------------------------------------------------- ###
-SettingsMenu3.1.8.4.8=Auto-switch to Alt Home
-SettingsMenu3.1.8.4.8.Action=#ToggleAnimation#[!SetVariable AutoAltHome ([#*AutoAltHome*]=0?1:0)][!WriteKeyValue Variables AutoAltHome ([#*AutoAltHome*]=0?1:0) "#@#GlobalVar\UserSettings.inc"]
-SettingsMenu3.1.8.4.8.Icon=#@#Icons\Fixed\#IconSize#\toggleat.png
-SettingsMenu3.1.8.4.8.IconAlpha=
-SettingsMenu3.1.8.4.8.IconFlip=[#IconFlip0[#*AutoAltHome*]]
-SettingsMenu3.1.8.4.8.IconIsToggle=1
-SettingsMenu3.1.8.4.8.ToggleDirection=A
-SettingsMenu3.1.8.4.8.ToggleKey=[#*AutoAltHome*]
+SettingsMenu3.1.8.4.7=#SettingsDeveloper7#
+SettingsMenu3.1.8.4.7.Action=#ToggleAnimation#[!SetVariable AutoAltHome ([#*AutoAltHome*]=0?1:0)][!WriteKeyValue Variables AutoAltHome ([#*AutoAltHome*]=0?1:0) "#@#GlobalVar\UserSettings.inc"]
+SettingsMenu3.1.8.4.7.Icon=#@#Icons\Fixed\#IconSize#\toggleat.png
+SettingsMenu3.1.8.4.7.IconAlpha=
+SettingsMenu3.1.8.4.7.IconFlip=[#IconFlip0[#*AutoAltHome*]]
+SettingsMenu3.1.8.4.7.IconIsToggle=1
+SettingsMenu3.1.8.4.7.ToggleDirection=A
+SettingsMenu3.1.8.4.7.ToggleKey=[#*AutoAltHome*]
 ; ---------------------------------------------------------------- ###
-SettingsMenu3.1.8.4.9=Correct install errors
-SettingsMenu3.1.8.4.9.Action=[!SetOption [#*CURRENTSECTION*] Text "Double-click to fix errors..."][!UpdateMeter [#*CURRENTSECTION*]][!Redraw]
-SettingsMenu3.1.8.4.9.Icon=#@#Icons\Fixed\#IconSize#\fix.png
-SettingsMenu3.1.8.4.9.IconAlpha=
-SettingsMenu3.1.8.4.9.IconFlip=None
-SettingsMenu3.1.8.4.9.IconIsToggle=0
-SettingsMenu3.1.8.4.9.ToggleDirection=A
-SettingsMenu3.1.8.4.9.ToggleKey=None
+SettingsMenu3.1.8.4.8=#SettingsDeveloper8#
+SettingsMenu3.1.8.4.8.Action=[!SetOption [#*CURRENTSECTION*] Text "#SettingsDeveloper8B#"][!UpdateMeter [#*CURRENTSECTION*]][!Redraw]
+SettingsMenu3.1.8.4.8.Icon=#@#Icons\Fixed\#IconSize#\fix.png
+SettingsMenu3.1.8.4.8.IconAlpha=
+SettingsMenu3.1.8.4.8.IconFlip=None
+SettingsMenu3.1.8.4.8.IconIsToggle=0
+SettingsMenu3.1.8.4.8.ToggleDirection=A
+SettingsMenu3.1.8.4.8.ToggleKey=None
 ; ---------------------------------------------------------------- ##########
 SettingsMenu3.1.7.13ItemCount=10
 SettingsMenu3.1.7.13FolderCount=0
