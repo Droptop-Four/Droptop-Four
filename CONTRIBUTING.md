@@ -155,7 +155,7 @@ Apps are not in git: every build downloads the published package of each app and
 - **Images:** `python tools/optimize_images.py check|fix|report <files>`. Lossless; `fix` also updates `tools/image-optimized.json`: commit it.
 - **`DroptopAHK.ahk`:** compile it with Ahk2Exe into `DroptopAHK.exe`, run `.\tools\check-ahk.ps1 -Update`, commit the `.ahk`, the `.exe` and `.rmskin/ahk.sha256`. A pull request only gets a warning; the release build fails on a mismatch.
 - **Default bookmarks:** edit `@Resources/Scripts/Powershell/bookmarks.json` (`folder`, `name`, `url`; optional `icon`, `"layout": "shell"` for no icon; icons are in `@Resources/Icons/Presets/Color`), run `python tools/bookmarks.py generate --prune`, then `check`. Commit the list and the `.url` files.
-- **Text:** add or change strings only in `@Resources/GlobalVar/Languages/en-US.inc`. Translations come from [Crowdin](https://docs.droptopfour.com/contribute/translate/); the check refuses a key that is not in `en-US.inc`, a key twice, or a line equal to English.
+- **Text:** add or change strings only in `@Resources/GlobalVar/Languages/en-US.inc`. Translations come from [Crowdin](https://docs.droptopfour.com/contribute/translate/); the check refuses a key that is not in `en-US.inc` or a key twice.
 - **Update is Basic without the preinstalled apps**, plus two lines patched by the build: `Page=0` to `100` in `Other/Startup/Start.ini` and `DroptopIsUpdate=0` to `1` in `@Resources/GlobalVar/Control.inc`. Commit the *Basic* values.
 - **`.rmskin/`** holds the `RMSKIN.ini` templates (`@VERSION@` is filled in by the build), the header image, the package layout (`variants.json`) and the plugin DLLs shipped in the package.
 

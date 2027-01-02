@@ -1,0 +1,32 @@
+name: Crowdin upload
+
+# Sends the English texts to Crowdin when they change on main, or by hand.
+on:
+  push:
+    branches: [main]
+    paths: ['@Resources/GlobalVar/Languages/en-US.inc']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: crowdin
+  cancel-in-progress: false
+
+jobs:
+  upload:
+    if: github.repository == 'Droptop-Four/Droptop-Four'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Upload en-US to Crowdin
+        uses: crowdin/github-action@v3
+        with:
+          upload_sources: true
+          upload_translations: false
+          download_translations: false
+        env:
+          CROWDIN_PROJECT_ID: ${{ secrets.CROWDIN_PROJECT_ID }}
+          CROWDIN_PERSONAL_TOKEN: ${{ secrets.CROWDIN_PERSONAL_TOKEN }}

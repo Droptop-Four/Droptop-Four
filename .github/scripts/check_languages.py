@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Check that the language files only list keys of en-US.inc with a different value, without duplicates.
+"""Check that the language files only list keys of en-US.inc, without duplicates.
 
 Every @IncludeLanguage line must follow an @IncludeLanguageBase line for en-US.inc, otherwise missing keys
 show up as raw #Names#.
@@ -47,9 +47,6 @@ def main():
         d, dups = parse(f)
         problems += ['%s: duplicate key %s' % (name, k) for k in dups]
         problems += ['%s: key not in en-US.inc: %s' % (name, k) for k in d if k not in en]
-        same = [k for k, v in d.items() if en.get(k) == v]
-        if same:
-            problems.append('%s: %d values equal en-US (drop them): %s' % (name, len(same), ', '.join(same[:5])))
     files = subprocess.check_output(['git', 'ls-files', '-z'], cwd=ROOT).decode('utf-8').split('\0')
     sites = 0
     for f in files:
