@@ -5,6 +5,7 @@
 	
 	<!-- Built in Holidays. Add Inactive="true" to disable. -->
 	<Event Month="{$Easter:Month}" Day="{$Easter:Day}">Domenica di Pasqua</Event>
+	<Event TimeStamp="({$Easter:Stamp}+1*{$DayNumber})">Pasquetta</Event>
 	<Event TimeStamp="({$Easter:Stamp}-46*{$DayNumber})">Mercoledì delle Ceneri</Event>
 	
 	<!-- Normal Holidays -->
@@ -25,7 +26,6 @@
 	
 	<Set Month="4">
 		<Event Day="1">Pesce d'Aprile</Event>
-		<Event Day="{$Easter:Day}+1">Pasquetta</Event>
 		<Event Day="22">Giornata della Terra</Event>
 		<Event Day="25">Festa della Liberazione</Event>
 	</Set>
