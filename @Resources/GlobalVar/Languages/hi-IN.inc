@@ -1,10 +1,25 @@
 [Variables]
-; Only the values that differ from en-US.inc are listed here. Every other key falls back to en-US (see the @IncludeLanguageBase line next to each @IncludeLanguage).
+
 
 FolderName1=एप्स
 FolderName2=गेम्स
+FolderName3=🔗
+FolderName4=🔘
+FolderName5=👤
+FolderName6=➕
+FolderName7=🧱
+FolderName8=🕹
+FolderName9=✨
+FolderName10=🍰
+FolderName11=🎵
+FolderName12=📣
 
+FolderAltTitle1=फ़ाइल
+FolderAltTitle2=संपादन
+FolderAltTitle3=देखें
 FolderAltTitle4=जाएं
+FolderAltTitle5=विंडो
+FolderAltTitle6=मदद
 
 Month1=जनवरी
 Month2=फ़रवरी
@@ -49,11 +64,20 @@ SayRecommended=अनुशंसित
 SayContinue=जारी रखें
 SayDisabled=अक्षम
 SayNoData=कोई डेटा नहीं है
+SayPictureInPicture=चित्र में चित्र
+SayConnectionError=सर्वर कनेक्शन त्रुटि
+SayPowershell=कृपया PowerShell स्क्रिप्ट के लिए परमिशन स्वीकार करें
+
+KeyboardLayoutTip=कीबोर्ड लेआउट बदलने के लिए Alt+Shift या Win+Space दबाएँ
+
+
+
 
 NotificationCopy=क्लिपबोर्ड में रक्षित हुवा...
 NotificationPlaying=अब चल रहा हैं:
 NotificationMail=नया मेल:
 NotificationAdded=आपके क्लिपबोर्ड पर कुछ जोड़ा गया...
+NotificationSupporter=अनलॉक करने के लिए सपोर्टर वर्शन ज़रूरी है
 
 FoldersItem0A=शॉर्टकट जोड़ें...
 FoldersItem0B=यह फ़ोल्डर खाली है...
@@ -62,6 +86,9 @@ PopupMenuFolders1=फ़ोल्डर स्थान खोलें
 PopupMenuFolders2=फ़ोल्डर पुनः लोड करें
 PopupMenuFolders3=नाम बदलें और आइकन बदलें
 PopupMenuFolders4=संदर्भ मेनू
+PopupMenuFolders5.0=शीर्ष पर पिन
+PopupMenuFolders5.1=पिन हटाएँ
+
 ;-------------------------------------
 ;Apps
 ;-------------------------------------
@@ -70,10 +97,26 @@ AppMenu=एक्सप्लोरर
 
 AppName1=डेस्कटॉप नेविगेटर
 AppName2=समय
+AppName3=जीमेल
+AppName4=अलार्म
+AppName5=वॉल्यूम और प्लेबैक
 AppName6=मौसम
+AppName7=वाईफ़ाई और ब्लूटूथ
+AppName8=बैटरी और बैकलाइट
 AppName9=डाउनलोडस
+AppName10=कार्य
 AppName11=पेपर क्लिप
 AppName12=एप्लिकेशन बनाने वाला
+AppName13=#CustomAppID1#
+AppName14=#CustomAppID2#
+AppName15=#CustomAppID3#
+AppName16=#CustomAppID4#
+AppName17=#CustomAppID5#
+AppName18=#CustomAppID6#
+AppName19=#CustomAppID7#
+AppName20=#CustomAppID8#
+AppName21=#CustomAppID9#
+AppName22=#CustomAppID10#
 
 ;-------------------------------------
 ;Home app
@@ -84,7 +127,7 @@ HomeItem2=ताला...
 HomeItem3=नींद...
 HomeItem4=पुनः आरंभ करें...
 HomeItem5=शटडाउन...
-HomeItem6="लॉग ऑफ़ #USER#..."
+HomeItem6=लॉग ऑफ़ #USER#...
 
 PowerMenu1=ताला
 PowerMenu2=नींद
@@ -119,10 +162,10 @@ TimeItem3=माइक्रोसॉफ्ट क्लॉक खोलें
 ;-------------------------------------
 ;Mail app
 
-MailItem1="#GmailUsername# इनबॉक्स"
+MailItem1=#GmailUsername# इनबॉक्स
 
 MailItem10=%1 अधिक संदेश
-MailItem11="#MailAuthor6# से और भी बहुत कुछ..."
+MailItem11=#MailAuthor6# से और भी बहुत कुछ...
 
 MailError1=कोई ईमेल पता निर्दिष्ट नहीं किया गया
 
@@ -137,7 +180,9 @@ AlarmItem4=पोमोडोरो फोकस टाइमर
 AlarmSub1A=अलार्म रिंगटोन
 
 AlarmSub3A=अक्षम
-AlarmSub3B="[#PomoMinutes[#*CURRENTSECTION*]] मिनट"
+AlarmSub3B=[#PomoMinutes[#*CURRENTSECTION*]] मिनट
+
+AlarmNotification=आपका [#*AlarmHour*]:[#*AlarmMinute*] अलार्म बज रहा है
 
 ;-------------------------------------
 ;Volume app
@@ -147,7 +192,7 @@ VolumeBox1A=अभी कुछ भी नहीं चल रहा है
 VolumeBox1B=कोई कलाकार नहीं
 
 
-VolumeTooltip1="वेब नाउ प्लेइंग एक्सटेंशन प्राप्त करें#CRLF#यूट्यूब, ट्विच, साउंडक्लाउड, एप्पल म्यूजिक,#CRLF# यूट्यूब म्यूजिक, पांडोरा, टाइडल#CRLF# और अधिक को चालू करने के लिए#CRLF#क्रोम, एज, या फ़ायरफ़ॉक्स वेब ब्राउज़र के माध्यम से।#CRLF##CRLF#"
+VolumeTooltip1=वेब नाउ प्लेइंग एक्सटेंशन प्राप्त करें#CRLF#यूट्यूब, ट्विच, साउंडक्लाउड, एप्पल म्यूजिक,#CRLF# यूट्यूब म्यूजिक, पांडोरा, टाइडल#CRLF# और अधिक को चालू करने के लिए#CRLF#क्रोम, एज, या फ़ायरफ़ॉक्स वेब ब्राउज़र के माध्यम से।#CRLF##CRLF#
 VolumeTooltip2=इसके लिए एक्सटेंशन प्राप्त करें:
 VolumeTooltip3=नकार देना
 
@@ -166,6 +211,14 @@ AMPMNight=आज रात
 
 WeatherNoData=कोई डेटा नहीं मिला।
 
+TempSymbol0=F
+TempSymbol1=C
+
+WindScale0=mph
+WindScale1=km/h
+
+
+
 ;-------------------------------------
 ;Wifi app
 
@@ -180,6 +233,12 @@ WifiSub1A=कनेक्शन ठीक करें
 WifiSub1B=गति परीक्षण चलाएँ
 WifiSub1C=साझा करने की सेटिंग्स
 
+WifiSub2A=डिवाइस प्रबंधित करें
+WifiSub2B=डिवाइस ढूंढ रहे हैं...
+
+
+PopupMenuWifi1.0=ब्लूटूथ चालू करें
+PopupMenuWifi1.1=ब्लूटूथ बंद करें
 
 ;-------------------------------------
 ;Battery app
@@ -231,8 +290,8 @@ CopyItem8=कबाब-केस
 
 UpdateItem1=नवीनतम संस्करण डाउनलोड करें
 
-UpdateItem2.0="[&MeasureAppName[#*CURRENTSECTION*]] यह अद्यतित है"
-UpdateItem2.1="अद्यतन [&MeasureAppName[#*CURRENTSECTION*]]"
+UpdateItem2.0=[&MeasureAppName[#*CURRENTSECTION*]] यह अद्यतित है
+UpdateItem2.1=अद्यतन [&MeasureAppName[#*CURRENTSECTION*]]
 
 UpdateItem3=अभी डाउनलोड करें
 UpdateItem4=अद्यतन अधिसूचना ख़ारिज करें
@@ -241,6 +300,20 @@ UpdateItem5=अधिसूचना आवृत्ति
 UpdateSub1A=केवल प्रमुख अपडेट
 UpdateSub1B=प्रमुख और छोटे अपडेट
 UpdateSub1C=मुझे सूचित मत करो
+
+
+;-------------------------------------
+;Restart window
+
+RestartText1=आपके बदलाव लागू करने के लिए प्रोग्राम को रीस्टार्ट करना होगा
+RestartButtonText1=प्रोग्राम पुनः आरंभ करें
+
+
+;-------------------------------------
+; Update Notification window
+
+UpdateText1=अपडेट इंस्टॉल करने से पहले ड्रॉपटॉप को बंद करना पड़ सकता है
+UpdateButtonText1=अभी बाहर निकलें
 
 ;-------------------------------------
 ;Context/Dialog menus
@@ -265,17 +338,25 @@ Context2Item2=फ़ोल्डर सेटिंग्स
 Context2Item1B=प्रारंभ बटन दिखाएँ
 Context2Item2B=अधिक विकल्प
 
+Context2Item2B.1=एप्लिकेशन मेनू दिखाएं
+Context2Item2B.3=फ़ोल्डर ओवरफ़्लो दिखाएँ
+Context2Item2B.4=होम आइकन दिखाएँ
+
 ;-------------------------------------
 ;Apps context menu
 
 Context3Item1=मेरे ऐप्स को टॉगल करें और पुनर्व्यवस्थित करें
+Context3Item2.0=[MeasureAppName0] विकल्प
 Context3Item2.2=अपडेट उपलब्ध
 
+; Community app slot with no app (Droptop_Store). Clicking it opens the community apps store.
+; Community app slot 6-10 without the Supporter version.
 Context3Item3.1=ऐप को बाईं ओर ले जाएं
 Context3Item3.2=ऐप को दाईं ओर ले जाएं
 
 PopupMenuContext3.1=सक्षम [&MeasureAppName]
 PopupMenuContext3.2=विभाजक जोड़ें
+PopupMenuContext3.3=ऐप को ओवरफ़्लो में रखें
 
 ;-------------------------------------
 ;Function dialog menu
@@ -284,13 +365,13 @@ FunctionTitle1=स्वतः छिपाने
 FunctionTitle2=केवल डेस्कटॉप
 
 FunctionTitle1A=ऑटोहाइड मोड पर स्विच करना
-FunctionTitle1B="जब आपका कर्सर स्क्रीन के शीर्ष पिक्सेल को छूता है, तो Droptop दिखाई देगा, #CRLF#और जब यह आवश्यक नहीं होता, तो यह गायब हो जाएगा।"
+FunctionTitle1B=जब आपका कर्सर स्क्रीन के शीर्ष पिक्सेल को छूता है, तो Droptop दिखाई देगा, #CRLF#और जब यह आवश्यक नहीं होता, तो यह गायब हो जाएगा।
 
 FunctionTitle2A=केवल डेस्कटॉप मोड पर स्विच करना
 FunctionTitle2B=ड्रॉपटॉप केवल डेस्कटॉप पर दिखाई देगा.
 
 FunctionTitle3A=ऑलवेज शो मोड पर स्विच किया जा रहा है
-FunctionTitle3B="ड्रॉपटॉप बार आपकी स्क्रीन के शीर्ष पर डॉक किया जाएगा,#CRLF# विंडोज़ अधिकतम होने पर भी पहुंच योग्य होगा।"
+FunctionTitle3B=ड्रॉपटॉप बार आपकी स्क्रीन के शीर्ष पर डॉक किया जाएगा,#CRLF# विंडोज़ अधिकतम होने पर भी पहुंच योग्य होगा।
 
 FunctionAction1=रद्द करें
 FunctionAction2=अभी आवेदन करें
@@ -299,22 +380,25 @@ FunctionAction2=अभी आवेदन करें
 ;Move Monitor dialog menu
 
 MoveMonitorTitle1=नीचे एक डिस्प्ले चुनें
-MoveMonitorTitle2="ड्रॉपटॉप ने [#NumberOfMonitors] मॉनिटर का पता लगाया है"
+MoveMonitorTitle2=ड्रॉपटॉप ने [#NumberOfMonitors] मॉनिटर का पता लगाया है
 
 MoveMonitorAction0=रद्द करें
 MoveMonitorAction1=नये स्थान की पुष्टि करें
+
 ;-------------------------------------
 ;Settings menu
 ;-------------------------------------
 
 ThemeName1=डिफॉल्ट
 ThemeName2=रंग मिलान
+ThemeName3=मैकओएस सिकोइया
 ThemeName4=पारदर्शी
 ThemeName5=सपाट और ठोस
 ThemeName6=कैथोड
 ThemeName7=डैपिल
 ThemeName8=उबंटू
 ThemeName9=विंडोज 95
+ThemeName10=आईपैडओएस 26
 ThemeName11=रेट्रो
 ThemeName12=क्रोम ओएस
 ThemeName13=मिनीमिलिस्ट
@@ -332,13 +416,19 @@ ThemeName99=नमूना टेम्पलेट
 
 ;---
 
+SettingsTimeFormat10A=कस्टम प्रारूप
+
+SettingsTimeFormat10B=[#*UserTimeFormat*]
+
+
 SettingsTimeFormatOption1=सेकंड पाठ दिखाएँ
 SettingsTimeFormatOption2=सेकंड बार दिखाएँ
+
 ;-------------------------------------
 ;Startup screen
 ;-------------------------------------
 
-StartP3Title1="अपनी स्क्रीन पर Droptop#CRLF#को कैसे दिखाना चाहेंगे, उसे चुनें।"
+StartP3Title1=अपनी स्क्रीन पर Droptop#CRLF#को कैसे दिखाना चाहेंगे, उसे चुनें।
 
 StartP3Option1A=हमेशा ड्रॉपटॉप दिखाएं
 StartP3Option1B=Droptop स्क्रीन पर एक हिस्सा आरक्षित करेगा, ऊपर स्थित और हमेशा दृश्यमान रहेगा। (सिफारिश किया जाता है)
@@ -356,7 +446,9 @@ StartP4Title2=जीमेल उपयोगकर्ता नाम और �
 StartP4Title3=यह डिवाइस एक...
 StartP4Title4=मौसम का स्थान दर्ज करें
 
-StartP4Notes1="प्रविष्टि टाइप करने के बाद अपनी प्रविष्टि सेट करने के लिए एंटर दबाएं।#CRLF##CRLF#* आपकी सुरक्षा के लिए, गूगल जीमेल एक्सेस के लिए एक अद्वितीय पासवर्ड की आवश्यकता है। गूगल आपके लिए एक अद्वितीय पासवर्ड बनाएगा।"
+SayPressEnter=टाइप करने के बाद अपनी एंट्री सेट करने के लिए एंटर दबाएं।
+
+StartP4Notes1=प्रविष्टि टाइप करने के बाद अपनी प्रविष्टि सेट करने के लिए एंटर दबाएं।#CRLF##CRLF#* आपकी सुरक्षा के लिए, गूगल जीमेल एक्सेस के लिए एक अद्वितीय पासवर्ड की आवश्यकता है। गूगल आपके लिए एक अद्वितीय पासवर्ड बनाएगा।
 StartP4Notes2=अभी पासवर्ड जनरेट करें
 StartP4Notes3=मेरा जनरेट किया हुआ पासवर्ड पेस्ट करें
 
@@ -365,6 +457,7 @@ StartP4Weather1=सेल्सियस
 ;-------------------------------------
 
 StartP5Title1=एक होम बटन चुनें
+StartP5Notes1=अपना खुद का आइकन इस्तेमाल करने का ऑप्शन अनलॉक करने के लिए सपोर्टर वर्शन में अपग्रेड करें
 
 
 StartP5Size1=छोटा
@@ -374,17 +467,21 @@ StartP5Size3=बड़ा
 
 ;-------------------------------------
 
+StartP5BTitle1=अपने ऐप्स चुनें
+
 ;-------------------------------------
 
 StartP6Title1=एक आरंभिक विषय चुनें
 
 ;-------------------------------------
 
-StartP7Title1="#CRLF# को समर्थक संस्करण में अपग्रेड करके इस प्रोजेक्ट का समर्थन करें"
+StartP7Title1=#CRLF# को समर्थक संस्करण में अपग्रेड करके इस प्रोजेक्ट का समर्थन करें
 
+StartP7Credit4=प्लग-इन
 
 StartP7Notes1=आज ही अनलॉक करें:
-StartP7Notes3="इसे केवल $#DroptopSalePrice# में प्राप्त करें"
+StartP7Notes2=➜ 6 अतिरिक्त फ़ोल्डर#CRLF#➜ 18 अतिरिक्त थीम#CRLF#➜ अपना खुद का होम आइकन अपलोड करें#CRLF#➜ अपडेट और नए फ़ीचर
+StartP7Notes3=इसे केवल $#DroptopSalePrice# में प्राप्त करें
 StartP7Notes4=संयुक्त राज्य अमेरिका के बाहर रह रहे हैं? स्थानीय मुद्रा और जीवन की लागत के अनुपात को ध्यान में रखते हुए स्वचालित छूट लागू की जाती है।
 
 StartP7Button1=समर्थक संस्करण प्राप्त करें
@@ -414,18 +511,23 @@ TutorialTitle5=अपनी सेटिंग्स तक पहुंचे�
 TutorialTitle6=यही मूल बातें हैं
 
 TutorialContent1=ऊपर के एप्लिकेशन आइकन पर दायाँ क्लिक करें। एप्लिकेशन को देखने से निकालें या जोड़ें, टॉप बार पर पुनः स्थानांतरित करें, या उपलब्ध विकल्पों तक पहुँचें।
-TutorialContent3="उस फ़ोल्डर सेटिंग्स तक पहुंचने के लिए किसी भी फ़ोल्डर पर राइट-क्लिक करके उसका नाम बदलें।#CRLF##CRLF#आप शीर्ष पट्टी पर फ़ोल्डरों का स्थान भी बदल सकते हैं, या उन्हें पूरी तरह से अक्षम कर सकते हैं।"
+TutorialContent2=शॉर्टकट्स को फ़ोल्डर में खींचें और छोड़ें, उसके शीर्षक पर दायाँ क्लिक करें और फोल्डर स्थान का चयन करें। वहां से आप किसी भी परिवर्तन कर सकते हैं।
+TutorialContent3=उस फ़ोल्डर सेटिंग्स तक पहुंचने के लिए किसी भी फ़ोल्डर पर राइट-क्लिक करके उसका नाम बदलें।#CRLF##CRLF#आप शीर्ष पट्टी पर फ़ोल्डरों का स्थान भी बदल सकते हैं, या उन्हें पूरी तरह से अक्षम कर सकते हैं।
+TutorialContent4=सेटिंग्स में अपना होम आइकन सेट करें। अपनी खुद की कस्टम आइकन इमेज अपलोड करने के लिए सपोर्टर वर्शन में अपग्रेड करें!
 TutorialContent5=ड्रॉपटॉप सेटिंग्स मेनू तक पहुंचने के लिए होम बटन पर क्लिक करें, जिससे आप रंग, अस्पष्टता, भाषा, ऐप विकल्प और बहुत कुछ कॉन्फ़िगर कर सकते हैं।
-TutorialContent6="अधिक विकल्प खोजने के लिए बार पर खाली स्थान पर दायाँ क्लिक करें, जैसे आकार परिवर्तन और मॉनिटर चयन।#CRLF##CRLF#सहायता की आवश्यकता हो तो, कृपया सहायता के लिए डिस्कोर्ड पर #help-forum पर जाएं।"
+TutorialContent6=अधिक विकल्प खोजने के लिए बार पर खाली स्थान पर दायाँ क्लिक करें, जैसे आकार परिवर्तन और मॉनिटर चयन।#CRLF##CRLF#सहायता की आवश्यकता हो तो, कृपया सहायता के लिए डिस्कोर्ड पर #help-forum पर जाएं।
+
+TipTitle2=ऐप सेटिंग बदलें
+TipContent2=किसी ऐप को टॉगल करने या उसकी जगह बदलने के लिए उस पर क्लिक करें। किसी ऐप को बाएँ या दाएँ ले जाने के लिए ऐरो बटन का इस्तेमाल करें।#CRLF##CRLF#डिवाइडर और आइकन स्टाइल जैसे ज़्यादा ऑप्शन एक्सेस करने के लिए किसी ऐप पर राइट-क्लिक करें।
 
 ;-------------------------------------
 ;Update screen
 
-UpdateTitleA="ड्रॉपटॉप को #SkinVersion#.#SkinVersionMini# संस्करण में अद्यतन किया गया है"
+UpdateTitleA=ड्रॉपटॉप को #SkinVersion#.#SkinVersionMini# संस्करण में अद्यतन किया गया है
 UpdateTitleB=क्या आपने समर्थक संस्करण के लिए भुगतान किया है?
 
 UpdateTextA=बदलाव नोट्स पढ़ने के लिए डिस्कॉर्ड पर 📣╏announcements चैनल देखें।
-UpdateTextB="Droptop डेवलपमेंट टीम को $#DroptopSalePrice# भुगतान करके Droptop को अद्यतित रखने में मदद करें।"
+UpdateTextB=Droptop डेवलपमेंट टीम को $#DroptopSalePrice# भुगतान करके Droptop को अद्यतित रखने में मदद करें।
 
 
 ;-------------------------------------
@@ -442,6 +544,10 @@ ErrorButtonTextB=यह पहले से ही स्थापित है
 ;Upgrade screen
 
 UpgradeTitleA=सुनो! ड्रॉपटॉप का आनंद ले रहे हैं?
+
+UpgradeTextA=Droptop को समर्थक संस्करण के लिए केवल $#DroptopSaleDiscount# USD में प्राप्त करें, डिस्काउंट कोड: #DISCOUNTCODE#। सीमित समय के लिए लागू।
+
+UpgradeButtonText=इसे $#DroptopSaleDiscount# (#DroptopSalePercent#% की छूट!) पर पाएं
 
 ;-------------------------------------
 ;New settings menu
@@ -462,10 +568,22 @@ SettingsMain9=भाषा बदलें
 
 ;-------------------------------------
 
+SetHome1=अपना खुद का आइकन अपलोड करें
+SetHome2=मोनोक्रोम आइकन
+SetHome3=बड़ा आइकन
+SetHome4=Randomize every hour
+
+SetHomeCategory1=उत्पाद लोगो
+SetHomeCategory2=जीव
+SetHomeCategory3=खाद्य एवं पेय पदार्थ
+SetHomeCategory4=सामयिक
+SetHomeCategory5=वस्तुओं
+SetHomeCategory6=प्रतीक
+
 ;-------------------------------------
 
-SettingsTheme1="[#ThemeName[#SettingsMenuIndex]] थीम सक्षम करें"
-SettingsTheme2="#CustomThemeAuthor# द्वारा बनाया गया"
+SettingsTheme1=[#ThemeName[#SettingsMenuIndex]] थीम सक्षम करें
+SettingsTheme2=#CustomThemeAuthor# द्वारा बनाया गया
 SettingsTheme3=सामुदायिक थीम प्राप्त करें
 SettingsTheme4=थीम बिल्डर लॉन्च करें
 
@@ -496,18 +614,28 @@ SettingsOptions7=धुंधला प्रभाव
 SettingsOptions8=छाया
 SettingsOptions9=ऑयकोन्स
 SettingsOptions10=विकसित
+SettingsOptions11=एनिमेशनस
 SettingsOptions12=दूसरे मॉनीटर पर जाएँ
 
 ;-------------------------------------
 
 SettingsChangeMode1=हमेशा ड्रॉपटॉप दिखाएं
+SettingsChangeMode2=टैबलेट मोड में बार छिपाएँ
 
 ;-------------------------------------
 
 SettingsAutohide1=ऑटोहाइड प्रकट विलंब सेट करें
+SettingsAutohide3=ऑटोहाइड ट्रिगर स्टाइल सेट करें
+SettingsAutohide4=फ़ुलस्क्रीन ऐप्स में एक्सेसिबल
 
 SettingsAutohideDelay1=देरी नहीं
+SettingsAutohideDelay2=0.5 सेकंड्स
+SettingsAutohideDelay3=1.0 सेकंड्स
+SettingsAutohideDelay4=1.5 सेकंड्स
 
+
+SettingsAutohideTrigger1=पूरी चौड़ाई
+SettingsAutohideTrigger2=टैब स्पर्श करें
 
 ;-------------------------------------
 
@@ -516,6 +644,7 @@ SettingsMenuOptions2=बाएं गर्म कोने की कार्�
 SettingsMenuOptions3=दाएँ गर्म कोने की क्रिया
 SettingsMenuOptions4=शीर्ष बार केन्द्रित
 SettingsMenuOptions8=सरलीकृत होम मेनू
+SettingsMenuOptions9=नकली MacOS टाइटल दिखाएँ
 
 SettingsMiddleClickOption1=फ़ाइल या फ़ोल्डर खोलता है
 SettingsMiddleClickOption2=फ़ाइल या फ़ोल्डर गुण खोलता है
@@ -527,6 +656,8 @@ SettingsHotCornerOption3=कार्य दृश्य
 SettingsHotCornerOption4=शुरुआत मैनु
 SettingsHotCornerOption5=अनुप्रयोग बन्द करें
 SettingsHotCornerOption6=विजेट्स
+SettingsHotCornerOption7=क्रिया केंद्र
+SettingsHotCornerOption8=सभी को न्यूनतम करें
 
 SettingsCenterTopbarOption0=अक्षम
 SettingsCenterTopbarOption1=5% ओफ़्सेट
@@ -610,11 +741,15 @@ SettingsShapeIcon3=चिह्न शैली 3
 SettingsShapeIcon4=चिह्न शैली 4
 SettingsShapeIcon5=चिह्न शैली 5
 SettingsShapeIcon6=चिह्न शैली 6
+SettingsShapeIcon7=चिह्न शैली 7
 
 ;-------------------------------------
 
 SettingsBlur1=शीर्ष पट्टी धुंधला
 SettingsBlur2=ड्रॉपडाउन मेनू धुंधला
+SettingsBlur3=शीर्ष पट्टी धुंधली सीमाएँ
+SettingsBlur4=ड्रॉपडाउन धुंधला बॉर्डर
+SettingsBlur5=मीका ब्लर का उपयोग करें
 
 ;-------------------------------------
 
@@ -628,15 +763,30 @@ SettingsShadows7=ड्रॉपडाउन हाइलाइट छाया
 
 ;-------------------------------------
 
+SettingsIcons1=फ़ोल्डर आइकन छिपाएँ
+SettingsIcons2=शीर्ष बार ग्रेस्केल चिह्न
+SettingsIcons3=ड्रॉपडाउन ग्रेस्केल आइकन
+
 ;-------------------------------------
 
 SettingsAdvanced2=.EXE के स्थान पर .AHK का प्रयोग करें
 SettingsAdvanced4=DPI स्केलिंग अक्षम करें
+SettingsAdvanced9=ब्लूटूथ अक्षम करें
 
 ;-------------------------------------
 
+SettingsAnimation1=शीर्ष बार एनीमेशन
+SettingsAnimation2=ड्रॉपडाउन एनीमेशन
+
+SettingsAnimationStyle1=रेखीय
+SettingsAnimationStyle2=तीखा
+SettingsAnimationStyle3=तेज
+SettingsAnimationStyle4=चिकना
+SettingsAnimationStyle5=उछालभरी
+
 ;-------------------------------------
 
+SettingsOptionsMoreFolder1=उपयोगकर्ता नाम परिवर्तन करें
 SettingsOptionsMore3=अधिक विजेट प्राप्त करें
 
 SettingsOptionsShutdown1.0=रेनमीटर पुनः आरंभ करें
@@ -656,13 +806,16 @@ SettingsCommunityApps1=सामुदायिक ऐप्स प्राप�
 SettingsCommunityApps2=नया ऐप बनाएं
 SettingsCommunityApps3=सृजन साझा करें
 
+SettingsCommunityApps1.1=स्टोर पर जाएँ @ droptopfour.com
+
 SettingsCommunityApps2.2=ऐप कैसे बनाएं
 
 ;-------------------------------------
 
-SettingsFolderOption1="नाम बदलें [#FolderTitle[#SlotFolder[#*SettingsMenuIndex2*]]]"
+SettingsFolderOption1=नाम बदलें [#FolderTitle[#SlotFolder[#*SettingsMenuIndex2*]]]
 SettingsFolderOption2=फ़ोल्डर स्थान बदलें
 SettingsFolderOption3=इसके अनुसार क्रमबद्ध करें...
+SettingsFolderOption3B=शॉर्टकट लेआउट
 SettingsFolderOption4=छोटे से बड़े क्रम में क्रमबद्ध करें
 SettingsFolderOption5=फ़ाइलें दिखाएँ
 SettingsFolderOption6=फ़ोल्डर दिखाएँ
@@ -670,6 +823,13 @@ SettingsFolderOption7=सिस्टम फ़ाइलें दिखाए�
 SettingsFolderOption8=छिपी हुई वस्तुएँ दिखाएँ
 SettingsFolderOption9=एक्सटेंशन दिखाएं
 SettingsFolderOption10=शीर्ष पट्टी पर दिखाएँ
+
+SettingsAppGridCount1=3 की ग्रिड पंक्तियाँ
+SettingsAppGridCount2=4 की ग्रिड पंक्तियाँ
+SettingsAppGridCount3=5 की ग्रिड पंक्तियाँ
+
+SettingsAppGrid1=ऐप ग्रिड के रूप में दिखाएँ
+SettingsAppGrid2=हमेशा फ़ोल्डर नाम दिखाएँ
 
 SettingsFolderSort1=नाम द्वारा क्रमबद्ध करें
 SettingsFolderSort2=प्रकार के अनुसार क्रमबद्ध करें
@@ -686,11 +846,14 @@ SettingsDesktop4=निकालना
 
 SettingsTime1=समय प्रारूप बदलें
 SettingsTime2=केंद्र समय स्वरूप बदलें
+SettingsTime1A=कस्टम समय प्रारूप
 SettingsTime3=24 घंटे का समय उपयोग करें
 SettingsTime4=केंद्र घड़ी दिखाएँ
 SettingsTime5=कैलेंडर ईवेंट दिखाएं
 SettingsTime6=सप्ताह की शुरुआत सोमवार से करें
 SettingsTime7=समय में अग्रणी शून्य का प्रयोग करें
+SettingsTime8=ऐप नोटिफिकेशन सेंटर खोलता है
+SettingsTime9=बल अपारदर्शी केंद्र घड़ी
 
 SettingsMail1=उपयोगकर्ता नाम और पासवर्ड सेट करें
 SettingsMail2=अपठित ईमेल की संख्या दिखाएँ
@@ -722,16 +885,36 @@ SettingsWeather1=मौसम का स्थान निर्धारित
 SettingsWeather2=सेल्सियस में तापमान दिखाएँ
 SettingsWeather3=तापमान प्रतीक छिपाएँ
 SettingsWeather4=तापमान छिपाएँ
+SettingsWeather5=तापमान बार दिखाएँ
+
+SettingsWeather1.2=स्थान स्वचालित रूप से सेट करें
 
 SettingsBatteryFolder1=चार्जिंग आइकन बदलें
 SettingsBatteryFolder2=बैटरी सेवर प्रतिशत
 SettingsBattery1=बैटरी प्रतिशत दिखाएँ
 SettingsBattery2=रंगीन बैटरी मीटर का प्रयोग करें
+SettingsBattery3=हमेशा बैकलाइट बार दिखाएँ
 SettingsBattery4=बैटरी की जानकारी दिखाएँ
+
+SettingsWifi1=प्रदर्शित टेक्स्ट बदलें
+
+SettingsWifi1A=एसएसआईडी
+SettingsWifi1C=कोई नहीं
 
 SettingsDownloads1=डाउनलोड स्थान बदलें
 
 SettingsRecent1=हाल की फ़ाइलें फ़िल्टर करें
+SettingsRecent2=खोज बटन विकल्प
+
+SettingsRecent2.1=विंडोज़ खोज
+SettingsRecent2.2=Alt+Space कीस्ट्रोक
+
+SettingsRecent1B=हाल ही की फ़ाइलें बटन
+SettingsRecent2B=खोज बटन
+SettingsRecent3B=वॉयस बटन
+SettingsRecent4B=सूचना बटन
+SettingsRecent5B=विजेट बटन
+SettingsRecent7B=कीबोर्ड लेआउट बटन
 
 SettingsNoAppOptions=कोई उपलब्ध ऐप विकल्प नहीं
 
@@ -752,6 +935,7 @@ SettingsDeveloper2=रेनमीटर.आईएनआई संपादि�
 SettingsDeveloper3=रेनमीटर फ़ोल्डर खोलें
 SettingsDeveloper4=वेरिएबल फ़ोल्डर खोलें
 SettingsDeveloper5=डिबग टूल दिखाएँ
+SettingsDeveloper6=32x32 बटन इमेज बनाएं
 
 SettingsUpdateText1=खोज रहे हैं..
 SettingsUpdateText2=ड्रॉपटॉप अप-टू-डेट है 😄
@@ -829,3 +1013,7 @@ control8=सिस्टम की जानकारी
 control9=टास्क प्रबंधक
 control10=किसी प्रोग्राम की स्थापना रद्द करें
 control11=उपयोगकर्ता खाते
+; Windows Defender exclusion (startup wizard page and Options > Advanced)
+
+; App Builder window
+

@@ -1,8 +1,10 @@
 [Variables]
-; Only the values that differ from en-US.inc are listed here. Every other key falls back to en-US (see the @IncludeLanguageBase line next to each @IncludeLanguage).
+
 
 FolderName1=Εφαρμογές
 FolderName2=Παιχνίδια
+FolderName5=👤
+FolderName6=➕
 
 FolderAltTitle4=Πήγαινε
 
@@ -52,6 +54,10 @@ SayNoData=Δεν υπάρχουν δεδομένα
 SayPictureInPicture=Εικόνα σε εικόνα
 SayConnectionError=Σφάλμα σύνδεσης διακομιστή
 
+
+
+
+
 NotificationCopy=αντιγράφηκε στο πρόχειρο...
 NotificationPlaying=Τώρα παίζει:
 NotificationMail=Νέο mail:
@@ -64,6 +70,7 @@ PopupMenuFolders1=Άνοιγμα τοποθεσίας φακέλου
 PopupMenuFolders2=Ανανέωση φακέλου
 PopupMenuFolders3=Μετονομασία & αλλαγή εικονιδίου
 PopupMenuFolders4=Μενού
+
 ;-------------------------------------
 ;Apps
 ;-------------------------------------
@@ -76,6 +83,16 @@ AppName6=Καιρός
 AppName9=Λήψεις
 AppName11=Συνδετήρας
 AppName12=Συρτάρι εφαρμογών
+AppName13=#CustomAppID1#
+AppName14=#CustomAppID2#
+AppName15=#CustomAppID3#
+AppName16=#CustomAppID4#
+AppName17=#CustomAppID5#
+AppName18=#CustomAppID6#
+AppName19=#CustomAppID7#
+AppName20=#CustomAppID8#
+AppName21=#CustomAppID9#
+AppName22=#CustomAppID10#
 
 ;-------------------------------------
 ;Home app
@@ -86,12 +103,12 @@ HomeItem2=Κλείδωμα...
 HomeItem3=Αναστολή λειτουργίας...
 HomeItem4=Επανεκκίνηση...
 HomeItem5=Τερματισμός λειτουργίας...
-HomeItem6="Αποσύνδεση #USER#..."
+HomeItem6=Αποσύνδεση #USER#...
 
 PowerMenu1=Κλείδωμα
-PowerMenu2="Αναστολή#CRLF#λειτουργίας"
+PowerMenu2=Αναστολή#CRLF#λειτουργίας
 PowerMenu3=Επανεκκίνηση
-PowerMenu4="Τερματισμός#CRLF#λειτουργίας"
+PowerMenu4=Τερματισμός#CRLF#λειτουργίας
 PowerMenu5=Αποσύνδεση
 
 PowerCancel=Ακύρωση
@@ -121,10 +138,10 @@ TimeItem3=Άνοιγμα Ρολογιού Microsoft
 ;-------------------------------------
 ;Mail app
 
-MailItem1="#GmailUsername# Εισερχόμενα"
+MailItem1=#GmailUsername# Εισερχόμενα
 
 MailItem10=%1 ακόμα μηνύματα
-MailItem11="Από #MailAuthor6# και άλλους..."
+MailItem11=Από #MailAuthor6# και άλλους...
 
 MailError1=Δεν έχει αντιστοιχιστεί διεύθυνση email
 
@@ -139,7 +156,8 @@ AlarmItem4=Χρονόμετρο συγκέντρωσης Pomodoro
 AlarmSub1A=Ήχος ξυπνητηριού
 
 AlarmSub3A=Απενεργοποιημένο
-AlarmSub3B="[#PomoMinutes[#*CURRENTSECTION*]] λεπτά"
+AlarmSub3B=[#PomoMinutes[#*CURRENTSECTION*]] λεπτά
+
 
 ;-------------------------------------
 ;Volume app
@@ -149,7 +167,7 @@ VolumeBox1A=Τίποτα δεν παίζει τώρα
 VolumeBox1B=Χωρίς καλλιτέχνη
 
 
-VolumeTooltip1="Κατεβάστε το WebNowPlaying extension#CRLF#για να ελέγξετε YouTube, Twitch,#CRLF#SoundCloud, Apple Music, YouTube Music,#CRLF#Pandora, Tidal και άλλα για#CRLF#Chrome, Edge, ή Firefox.#CRLF##CRLF#"
+VolumeTooltip1=Κατεβάστε το WebNowPlaying extension#CRLF#για να ελέγξετε YouTube, Twitch,#CRLF#SoundCloud, Apple Music, YouTube Music,#CRLF#Pandora, Tidal και άλλα για#CRLF#Chrome, Edge, ή Firefox.#CRLF##CRLF#
 VolumeTooltip2=Αποκτήστε την επέκταση για:
 VolumeTooltip3=Απόρριψη
 
@@ -167,8 +185,13 @@ AMPMDay=Σήμερα
 AMPMNight=Απόψε
 
 WeatherNoData=Δε βρέθηκαν δεδομένα
+
+TempSymbol0=F
+TempSymbol1=C
+
 WindScale0=μ/ω
 WindScale1=χλμ./ώρα
+
 
 
 ;-------------------------------------
@@ -179,9 +202,14 @@ WifiItem2=Ρυθμίσεις δικτύου
 WifiItem3=Περισσότερες επιλογές
 WifiItem4=Συσκευές Bluetooth
 
+WifiBox1A=Ethernet
+
 WifiSub1A=Επιδιόρθωση σύνδεσης
 WifiSub1B=Δοκιμή ταχύτητας δικτύου
 WifiSub1C=Ρυθμίσεις κοινής χρήσης
+
+
+
 
 ;-------------------------------------
 ;Battery app
@@ -212,7 +240,7 @@ DownloadsInfo1A=Διαγραφή
 
 RecentItem1=Κανένα πρόσφατο αρχείο...
 
-RecentInfo1A="Εκκαθάριση πρόσφατων στοιχείων;"
+RecentInfo1A=Εκκαθάριση πρόσφατων στοιχείων;
 
 RecentSub1A=Εκκαθάριση φίλτρων
 
@@ -233,8 +261,8 @@ CopyItem8=προτάσεις-κεμπαμπ
 
 UpdateItem1=Κατεβάστε την πιο πρόσφατη έκδοση
 
-UpdateItem2.0="Το [&MeasureAppName[#*CURRENTSECTION*]] ενημερώθηκε"
-UpdateItem2.1="Ενημέρωση [&MeasureAppName[#*CURRENTSECTION*]]"
+UpdateItem2.0=Το [&MeasureAppName[#*CURRENTSECTION*]] ενημερώθηκε
+UpdateItem2.1=Ενημέρωση [&MeasureAppName[#*CURRENTSECTION*]]
 
 UpdateItem3=Λήψη τώρα
 UpdateItem4=Παράβλεψη ειδοποίησης ενημέρωσης
@@ -250,6 +278,12 @@ UpdateSub1C=Να μην ειδοποιούμαι
 
 RestartText1=Το πρόγραμμα πρέπει να επανεκκινηθεί για να εφαρμοστούν οι αλλαγές σας
 RestartButtonText1=Επανεκκίνηση προγράμματος
+
+
+;-------------------------------------
+; Update Notification window
+
+
 ;-------------------------------------
 ;Context/Dialog menus
 ;-------------------------------------
@@ -273,12 +307,15 @@ Context2Item2=Ρυθμίσεις φακέλου
 Context2Item1B=Εμφάνιση κουμπιού έναρξης
 Context2Item2B=Περισσότερες επιλογές
 
+
 ;-------------------------------------
 ;Apps context menu
 
 Context3Item1=Εναλλαγή & αναδιάταξη των εφαρμογών μου
 Context3Item2.2=Ενημέρωση διαθέσιμη
 
+; Community app slot with no app (Droptop_Store). Clicking it opens the community apps store.
+; Community app slot 6-10 without the Supporter version.
 Context3Item3.1=Μετακίνηση εφαρμογής αριστερά
 Context3Item3.2=Μετακίνηση εφαρμογής δεξιά
 
@@ -292,13 +329,13 @@ FunctionTitle1=Αυτόματη απόκρυψη
 FunctionTitle2=Μόνο στην επιφάνεια εργασίας
 
 FunctionTitle1A=Εναλλαγή σε λειτουργία αυτόματης απόκρυψης
-FunctionTitle1B="Το Droptop θα εμφανιστεί όταν ο δρομέας σας αγγίξει το επάνω pixel#CRLF#της οθόνης σας και θα εξαφανιστεί όταν δεν χρειάζεται."
+FunctionTitle1B=Το Droptop θα εμφανιστεί όταν ο δρομέας σας αγγίξει το επάνω pixel#CRLF#της οθόνης σας και θα εξαφανιστεί όταν δεν χρειάζεται.
 
 FunctionTitle2A=Εναλλαγή σε λειτουργία μόνο επιφάνειας εργασίας
 FunctionTitle2B=Το Droptop θα εμφανιστεί στην επιφάνεια εργασίας μόνο.
 
 FunctionTitle3A=Εναλλαγή σε λειτουργία πάντα εμφάνισης
-FunctionTitle3B="Η γραμμή Droptop θα συνδεθεί στην κορυφή της οθόνης σας,#CRLF#προσβάσιμη ακόμη και όταν μεγιστοποιηθούν τα παράθυρα."
+FunctionTitle3B=Η γραμμή Droptop θα συνδεθεί στην κορυφή της οθόνης σας,#CRLF#προσβάσιμη ακόμη και όταν μεγιστοποιηθούν τα παράθυρα.
 
 FunctionAction1=Ακύρωση
 FunctionAction2=Εφαρμογή τώρα
@@ -307,10 +344,11 @@ FunctionAction2=Εφαρμογή τώρα
 ;Move Monitor dialog menu
 
 MoveMonitorTitle1=Επιλέξτε μια οθόνη παρακάτω
-MoveMonitorTitle2="Το Droptop εντόπισε [#NumberOfMonitors] οθόνες"
+MoveMonitorTitle2=Το Droptop εντόπισε [#NumberOfMonitors] οθόνες
 
 MoveMonitorAction0=Ακύρωση
 MoveMonitorAction1=Επιβεβαίωση νέας θέσης
+
 ;-------------------------------------
 ;Settings menu
 ;-------------------------------------
@@ -320,20 +358,37 @@ ThemeName2=Ταίριασμα Χρωμάτων
 ThemeName4=Διαφανές
 ThemeName5=Επίπεδο & Στερεό
 ThemeName6=Καθοδικός
+ThemeName7=Dapill
+ThemeName8=Ubuntu
+ThemeName9=Windows 95
 ThemeName11=Ρετρό
+ThemeName12=ChromeOS
 ThemeName13=Μινιμαλιστικό
+ThemeName14=Distro
+ThemeName15=Windows 12
+ThemeName16=Elementary OS
+ThemeName17=Tranquil
+ThemeName18=Macintosh
+ThemeName19=Gameboy
+ThemeName20=Terminal
+ThemeName21=Senja
+ThemeName22=Discord
 
 ThemeName99=Δείγμα Προτύπου
 
 ;---
 
+
+
+
 SettingsTimeFormatOption1=Εμφάνιση κειμένου δευτερολέπτων
 SettingsTimeFormatOption2=Εμφάνιση μπάρας δευτερολέπτων
+
 ;-------------------------------------
 ;Startup screen
 ;-------------------------------------
 
-StartP3Title1="Επιλέξτε πώς θα θέλατε #CRLF#το Droptop να εμφανίζεται στην οθόνη σας"
+StartP3Title1=Επιλέξτε πώς θα θέλατε #CRLF#το Droptop να εμφανίζεται στην οθόνη σας
 
 StartP3Option1A=Να εμφανίζεται πάντα το Droptop
 StartP3Option1B=Το Droptop θα κρατήσει ένα μέρος του χώρου της οθόνης σας και θα είναι πάντα ορατό και προσβάσιμο στο πάνω μέρος της οθόνης σας. (Προτείνεται)
@@ -351,7 +406,8 @@ StartP4Title2=Όνομα χρήστη και κωδικός πρόσβασης G
 StartP4Title3=Αυτή η συσκευή είναι...
 StartP4Title4=Εισαγωγή τοποθεσίας καιρού
 
-StartP4Notes1="Πατήστε enter για να ορίσετε την καταχώρησή σας μετά την πληκτρολόγηση.#CRLF##CRLF#* Για την ασφάλειά σας, η Google απαιτεί έναν μοναδικό κωδικό πρόσβασης για την πρόσβαση στο Gmail. Η Google θα δημιουργήσει έναν μοναδικό κωδικό πρόσβασης για εσάς."
+
+StartP4Notes1=Πατήστε enter για να ορίσετε την καταχώρησή σας μετά την πληκτρολόγηση.#CRLF##CRLF#* Για την ασφάλειά σας, η Google απαιτεί έναν μοναδικό κωδικό πρόσβασης για την πρόσβαση στο Gmail. Η Google θα δημιουργήσει έναν μοναδικό κωδικό πρόσβασης για εσάς.
 StartP4Notes2=Δημιουργία κωδικού πρόσβασης τώρα
 StartP4Notes3=Επικολλήστε τον κωδικό μου που δημιουργήθηκε
 
@@ -364,9 +420,11 @@ StartP5Title1=Επιλέξτε ένα κουμπί σπιτιού
 
 StartP5Size1=Μίνι
 StartP5Size2=Τυπικό
+StartP5Size3=XL
 
 
 ;-------------------------------------
+
 
 ;-------------------------------------
 
@@ -374,12 +432,12 @@ StartP6Title1=Επιλέξτε ένα αρχικό θέμα
 
 ;-------------------------------------
 
-StartP7Title1="Υποστηρίξτε αυτό το έργο με την αναβάθμιση#CRLF#στην έκδοση του υποστηρικτή"
+StartP7Title1=Υποστηρίξτε αυτό το έργο με την αναβάθμιση#CRLF#στην έκδοση του υποστηρικτή
 
 
 StartP7Notes1=Ξεκλειδώστε σήμερα:
-StartP7Notes3="Αποκτήστε το για μόνο: $#DroptopSalePrice#"
-StartP7Notes4="Ζείτε εκτός ΗΠΑ; Υπάρχει αυτόματη έκπτωση για να είναι σίγουρο πως η τιμή είναι ανάλογη στο τοπικό νόμισμα και κόστος ζωής."
+StartP7Notes3=Αποκτήστε το για μόνο: $#DroptopSalePrice#
+StartP7Notes4=Ζείτε εκτός ΗΠΑ; Υπάρχει αυτόματη έκπτωση για να είναι σίγουρο πως η τιμή είναι ανάλογη στο τοπικό νόμισμα και κόστος ζωής.
 
 StartP7Button1=Αποκτήστε την έκδοση υποστηρικτή
 StartP7Button2=Ίσως αργότερα
@@ -388,6 +446,7 @@ StartP7Button2=Ίσως αργότερα
 
 StartP8Title1=Είστε έτοιμοι!
 
+StartP8Button1=Droptop Discord
 StartP8Button2=Ολοκλήρωση εγκατάστασης
 
 ;-------------------------------------
@@ -407,18 +466,19 @@ TutorialTitle5=Πρόσβαση στις ρυθμίσεις σας
 TutorialTitle6=Αυτά είναι τα βασικά
 
 TutorialContent1=Κάντε δεξί κλικ στα παραπάνω εικονίδια εφαρμογών για να προσθέσετε ή να αφαιρέσετε μια εφαρμογή από την προβολή, να επανατοποθετήστε την εφαρμογή στην επάνω γραμμή ή να αποκτήστε πρόσβαση στις διαθέσιμες επιλογές της εφαρμογής.
-TutorialContent3="Μετονομασία κάθε φακέλου κάνοντας δεξί κλικ σε κάθε φάκελο για πρόσβαση στις ρυθμίσεις του φακέλου.#CRLF##CRLF#Μπορείτε επίσης να επανατοποθετήσετε τους φακέλους στη γραμμή ή να τους απενεργοποιήσετε εντελώς."
+TutorialContent3=Μετονομασία κάθε φακέλου κάνοντας δεξί κλικ σε κάθε φάκελο για πρόσβαση στις ρυθμίσεις του φακέλου.#CRLF##CRLF#Μπορείτε επίσης να επανατοποθετήσετε τους φακέλους στη γραμμή ή να τους απενεργοποιήσετε εντελώς.
 TutorialContent5=Κάντε κλικ στο κουμπί σπιτιού για να αποκτήσετε πρόσβαση στο μενού ρυθμίσεων Droptop, επιτρέποντάς σας να ρυθμίσετε το χρώμα, την αδιαφάνεια, τη γλώσσα, τις επιλογές εφαρμογών και πολλά άλλα.
-TutorialContent6="Κάντε δεξί κλικ σε ένα κενό χώρο στη γραμμή για να βρείτε περισσότερες επιλογές, συμπεριλαμβανομένης της κλίμακας μεγέθους και την επιλογή οθόνης.#CRLF##CRLF#Αν χρειάζεστε βοήθεια, παρακαλώ επισκεφθείτε το #help-forum στο Discord για υποστήριξη."
+TutorialContent6=Κάντε δεξί κλικ σε ένα κενό χώρο στη γραμμή για να βρείτε περισσότερες επιλογές, συμπεριλαμβανομένης της κλίμακας μεγέθους και την επιλογή οθόνης.#CRLF##CRLF#Αν χρειάζεστε βοήθεια, παρακαλώ επισκεφθείτε το #help-forum στο Discord για υποστήριξη.
+
 
 ;-------------------------------------
 ;Update screen
 
-UpdateTitleA="Το Droptop ενημερώθηκε στην έκδοση #SkinVersion#.#SkinVersionMini#"
-UpdateTitleB="Έχετε πληρώσει για την Έκδοση Υποστηρικτή;"
+UpdateTitleA=Το Droptop ενημερώθηκε στην έκδοση #SkinVersion#.#SkinVersionMini#
+UpdateTitleB=Έχετε πληρώσει για την Έκδοση Υποστηρικτή;
 
 UpdateTextA=Δείτε το κανάλι 📣╏announcements στο Discord για να διαβάσετε τις λεπτομέρειες ενημέρωσης.
-UpdateTextB="Βοηθήστε να ενημερώνεται το Droptop πληρώνοντας $#DroptopSalePrice# στην ομάδα ανάπτυξης του Droptop."
+UpdateTextB=Βοηθήστε να ενημερώνεται το Droptop πληρώνοντας $#DroptopSalePrice# στην ομάδα ανάπτυξης του Droptop.
 
 
 ;-------------------------------------
@@ -434,11 +494,11 @@ ErrorButtonTextB=Είναι ήδη εγκατεστημένο
 ;-------------------------------------
 ;Upgrade screen
 
-UpgradeTitleA="Γεια σας! Απολαμβάνετε το Droptop;"
+UpgradeTitleA=Γεια σας! Απολαμβάνετε το Droptop;
 
-UpgradeTextA="Αποκτήστε το Droptop: Έκδοση Υποστηρικτή για μόλις $#DroptopSaleDiscount# USD χρησιμοποιώντας εκπτωτικό κωδικό: #DISCOUNTCODE#. Προσφορά ισχύει μόνο για περιορισμένο χρονικό διάστημα."
+UpgradeTextA=Αποκτήστε το Droptop: Έκδοση Υποστηρικτή για μόλις $#DroptopSaleDiscount# USD χρησιμοποιώντας εκπτωτικό κωδικό: #DISCOUNTCODE#. Προσφορά ισχύει μόνο για περιορισμένο χρονικό διάστημα.
 
-UpgradeButtonText="Αποκτήστε το για $#DroptopSaleDiscount#  (#DroptopSalePercent#% έκπτωση!)"
+UpgradeButtonText=Αποκτήστε το για $#DroptopSaleDiscount#  (#DroptopSalePercent#% έκπτωση!)
 
 ;-------------------------------------
 ;New settings menu
@@ -459,10 +519,12 @@ SettingsMain9=Αλλαγή γλώσσας
 
 ;-------------------------------------
 
+
+
 ;-------------------------------------
 
-SettingsTheme1="Ενεργοποίηση θέματος [#ThemeName[#SettingsMenuIndex]]"
-SettingsTheme2="Δημιουργήθηκε από #CustomThemeAuthor#"
+SettingsTheme1=Ενεργοποίηση θέματος [#ThemeName[#SettingsMenuIndex]]
+SettingsTheme2=Δημιουργήθηκε από #CustomThemeAuthor#
 SettingsTheme3=Λήψη θεμάτων κοινότητας
 SettingsTheme4=Εκκίνηση Δημιουργού Θέματος
 
@@ -506,6 +568,7 @@ SettingsAutohide1=Ορισμός καθυστέρησης αυτόματης α�
 SettingsAutohideDelay1=Χωρίς καθυστερήσεις
 
 
+
 ;-------------------------------------
 
 SettingsMenuOptions1=Μεσαίο κλικ σε στοιχεία φακέλου...
@@ -536,6 +599,7 @@ SettingsCenterTopbarOption4=20% Μετατόπιση
 
 SettingsFont1=Αλλαγή γραμματοσειράς
 SettingsFont2=Προσαρμογή μεγέθους γραμματοσειράς
+SettingsFont3=Adjust font Y axis
 SettingsFont4=Προσαρμογή βάρους γραμματοσειράς
 SettingsFont5=Προσαρμογή διαστήματος χαρακτήρων
 SettingsFont6=Προσαρμογή μεγέθους κουμπιού
@@ -624,12 +688,14 @@ SettingsShadows7=Επισήμανση σκιάς αναπτυσσόμενου π
 
 ;-------------------------------------
 
+
 ;-------------------------------------
 
 SettingsAdvanced2=Χρήση .AHK αντί .EXE
 SettingsAdvanced4=Απενεργοποίηση κλιμάκωσης DPI
 
 ;-------------------------------------
+
 
 SettingsAnimationStyle3=Γρήγορη
 
@@ -646,7 +712,7 @@ SettingsOptionsShutdown2.1=Έξοδος Droptop τώρα
 
 SettingsOptionsShutdown3=Επαναφορά ρυθμίσεων Rainmeter
 SettingsOptionsShutdown4=Αφαίρεση του Droptop από το PC
-SettingsOptionsConfirm="Είστε σίγουρος/η;"
+SettingsOptionsConfirm=Είστε σίγουρος/η;
 
 
 ;-------------------------------------
@@ -655,11 +721,12 @@ SettingsCommunityApps1=Λήψη εφαρμογών κοινότητας
 SettingsCommunityApps2=Δημιουργία νέας εφαρμογής
 SettingsCommunityApps3=Κοινή χρήση δημιουργίας
 
+
 SettingsCommunityApps2.2=Πώς να φτιάξετε μια εφαρμογή
 
 ;-------------------------------------
 
-SettingsFolderOption1="Μετονομασία [#FolderTitle[#SlotFolder[#*SettingsMenuIndex2*]]]"
+SettingsFolderOption1=Μετονομασία [#FolderTitle[#SlotFolder[#*SettingsMenuIndex2*]]]
 SettingsFolderOption2=Αλλαγή τοποθεσίας φακέλου
 SettingsFolderOption3=Ταξινόμηση κατά...
 SettingsFolderOption4=Αύξουσα ταξινόμηση
@@ -669,6 +736,8 @@ SettingsFolderOption7=Εμφάνιση αρχείων συστήματος
 SettingsFolderOption8=Εμφάνιση κρυφών στοιχείων
 SettingsFolderOption9=Εμφάνιση επεκτάσεων
 SettingsFolderOption10=Εμφάνιση στην επάνω γραμμή
+
+
 
 SettingsFolderSort1=Ταξινόμηση με βάση το όνομα
 SettingsFolderSort2=Ταξινόμηση κατά τύπο
@@ -695,7 +764,7 @@ SettingsMail1=Ορισμός ονόματος χρήστη & κωδικού πρ
 SettingsMail2=Εμφάνιση αριθμού μη αναγνωσμένων email
 SettingsMail3=Εμφάνιση προεπισκοπήσεων αλληλογραφίας στην εφαρμογή
 
-SettingsMailInput1A="Το Gmail δεν λειτουργεί;"
+SettingsMailInput1A=Το Gmail δεν λειτουργεί;
 SettingsMailInput1B=Δημιουργία κωδικού πρόσβασης εφαρμογής.
 
 SettingsVolume1=Παράλειψη τραγουδιού κατά X δευτερόλεπτα
@@ -723,15 +792,20 @@ SettingsWeather3=Απόκρυψη συμβόλου θερμοκρασίας
 SettingsWeather4=Απόκρυψη θερμοκρασίας
 SettingsWeather5=Εμφάνιση γραμμής θερμοκρασίας
 
+
 SettingsBatteryFolder1=Αλλαγή εικονιδίου φόρτισης
 SettingsBatteryFolder2=Ποσοστό εξοικονόμησης μπαταρίας
 SettingsBattery1=Εμφάνιση ποσοστού μπαταρίας
 SettingsBattery2=Χρήση έγχρωμου μετρητή μπαταρίας
 SettingsBattery4=Εμφάνιση πληροφοριών μπαταρίας
 
+
+
 SettingsDownloads1=Αλλαγή τοποθεσίας λήψεων
 
 SettingsRecent1=Φιλτράρισμα πρόσφατων αρχείων
+
+
 
 SettingsNoAppOptions=Δεν υπάρχουν διαθέσιμες επιλογές εφαρμογών
 
@@ -742,6 +816,7 @@ SettingsSupport2=Μεταφραστές
 SettingsSupport3=Ιδιαίτερες ευχαριστίες στους
 SettingsSupport4=Εργαλεία προγραμματιστή
 SettingsSupport5=Έλεγχος online για ενημερώσεις
+SettingsSupport6=Droptop Discord
 SettingsSupport7=Αναφορά ενός σφάλματος
 SettingsSupport8=Λάβετε βοήθεια online
 SettingsSupport9=Δοκιμάστε το δημόσιο beta του Droptop
@@ -763,16 +838,24 @@ SettingsUpdateText4=Αποκτήστε την έκδοση υποστηρικτ�
 ;Folder names
 
 gamesfol2=Καμπάνια
+gamesfol3=Casual
+gamesfol4=Indie
 gamesfol5=Τοπικό multiplayer
+gamesfol6=Online multiplayer
 gamesfol7=Προσομοίωση
 gamesfol8=Αθλητικά & αγωνιστικά
 gamesfol9=Εικονική Πραγματικότητα
 gamescamfol1=Δράση
 gamescamfol2=Τρόμου
 gamescamfol3=Χαλαρά
+gamescamfol4=RPG
 gamescamfol5=Επιβίωσης
+gameslocfol1=Co-op
 gameslocfol2=Πάρτυ
+gameslocfol3=Versus
+gamesonlfol1=Battle Royale
 gamesonlfol2=ΜΜΟ
+gamesonlfol3=Shooter
 gamesonlfol4=Στρατηγικής
 
 newsmediafol1=Ακροαριστερά
@@ -791,6 +874,7 @@ podcastsfol7=Εκπομπές συζητήσεων
 
 bookmarksfol1=Νέα & πολυμέσα
 bookmarksfol2=Διαδικτυακά εργαλεία
+bookmarksfol3=Spotify Podcasts
 bookmarksfol4=Αγορές
 
 advanced1=Γραμμή εντολών
@@ -803,6 +887,7 @@ advanced7=Εφαρμογές στην έναρξη
 advanced8=Χώροι αποθήκευσης
 advanced9=Pυθμίσεις Συστήματος
 advanced10=Τείχος προστασίας των Windows
+advanced11=Windows PowerShell
 advanced12=Υπηρεσίες Windows
 
 controlfol1=Προχωρημένοι έλεγχοι
@@ -817,3 +902,7 @@ control8=Πληροφορίες συστήματος
 control9=Διαχειριστής εργασιών
 control10=Απεγκατάσταση ενός προγράμματος
 control11=Λογαριασμοί Χρηστών
+; Windows Defender exclusion (startup wizard page and Options > Advanced)
+
+; App Builder window
+

@@ -1,6 +1,7 @@
 [Variables]
-; Only the values that differ from en-US.inc are listed here. Every other key falls back to en-US (see the @IncludeLanguageBase line next to each @IncludeLanguage).
 
+
+FolderName1=Apps
 FolderName2=Spiele
 
 FolderAltTitle4=Los
@@ -8,10 +9,14 @@ FolderAltTitle4=Los
 Month1=Januar
 Month2=Februar
 Month3=März
+Month4=April
 Month5=Mai
 Month6=Juni
 Month7=Juli
+Month8=August
+Month9=September
 Month10=Oktober
+Month11=November
 Month12=Dezember
 
 
@@ -36,12 +41,17 @@ TimeHr=Stunden
 TimeDay=Tage
 TimeSecShorthand=Sek
 
+TimeMinShorthand=Min
 TimeHrShorthand=Std
 TimeDayShorthand=Tag
 
 SayRecommended=Empfohlen
 SayContinue=Weiter
 SayDisabled=Deaktiviert
+
+
+
+
 
 NotificationCopy=In Zwischenablage kopiert...
 NotificationPlaying=Spielt jetzt:
@@ -52,9 +62,12 @@ FoldersItem0A=Verknüpfung hinzufügen...
 FoldersItem0B=Dieser Ordner ist leer...
 
 PopupMenuFolders1=Ordnerpfad öffnen
+
 ;-------------------------------------
 ;Apps
 ;-------------------------------------
+
+AppMenu=Explorer
 
 AppName1=Desktop Navigator
 
@@ -67,7 +80,7 @@ HomeItem2=Sperren...
 HomeItem3=Energie sparen...
 HomeItem4=Neustarten...
 HomeItem5=Herunterfahren...
-HomeItem6="Abmelden #USER#..."
+HomeItem6=Abmelden #USER#...
 
 PowerMenu1=Sperren
 PowerMenu2=Schlafen
@@ -101,10 +114,10 @@ TimeItem2.0=Google Kalender einsehen
 ;-------------------------------------
 ;Mail app
 
-MailItem1="#GmailUsername# Posteingang"
+MailItem1=#GmailUsername# Posteingang
 
 MailItem10=%1 weitere Nachrichten
-MailItem11="Mehr von #MailAuthor6#..."
+MailItem11=Mehr von #MailAuthor6#...
 
 MailError1=Keine E-Mail Adresse zugewiesen
 
@@ -119,6 +132,7 @@ AlarmSub1A=Weckerton
 
 AlarmSub3A=Deaktiviert
 
+
 ;-------------------------------------
 ;Volume app
 
@@ -127,7 +141,7 @@ VolumeBox1A=Keine Medienwiedergabe
 VolumeBox1B=Kein Künstler
 
 
-VolumeTooltip1="Um die Steuerung für YouTube, Twitch,#CRLF#Soundcloud, AppleMusic, YouTube Music,#CRLF#Pandora etc. für Chrome/Edge oder#CRLF#Firefox Browser zu aktivieren,#CRLF#installiere die WebNowPlaying Erweiterung.#CRLF##CRLF#"
+VolumeTooltip1=Um die Steuerung für YouTube, Twitch,#CRLF#Soundcloud, AppleMusic, YouTube Music,#CRLF#Pandora etc. für Chrome/Edge oder#CRLF#Firefox Browser zu aktivieren,#CRLF#installiere die WebNowPlaying Erweiterung.#CRLF##CRLF#
 VolumeTooltip2=Installiere die Erweiterung für:
 VolumeTooltip3=Abbrechen
 
@@ -146,6 +160,14 @@ AMPMNight=Heute Nacht
 
 WeatherNoData=Keine Informationen gefunden
 
+TempSymbol0=F
+TempSymbol1=C
+
+WindScale0=mph
+WindScale1=km/h
+
+
+
 ;-------------------------------------
 ;Wifi app
 
@@ -153,12 +175,20 @@ WifiItem1=Verbinde mit Netzwerk
 WifiItem2=Netzwerk Einstellungen
 WifiItem3=Weitere Optionen
 
+WifiBox1A=Ethernet
 
 WifiSub1A=Verbindung reparieren
 WifiSub1B=Speedtest starten
 
+
+
+
 ;-------------------------------------
 ;Battery app
+
+
+
+
 
 ;-------------------------------------
 ;Downloads app
@@ -191,8 +221,9 @@ CopyItem8=Bindestrich-statt-Leerzeichen
 ;-------------------------------------
 ;Update app
 
-UpdateItem2.0="[&MeasureAppName[#*CURRENTSECTION*]] ist aktuell"
-UpdateItem2.1="[&MeasureAppName[#*CURRENTSECTION*]] aktualisieren"
+
+UpdateItem2.0=[&MeasureAppName[#*CURRENTSECTION*]] ist aktuell
+UpdateItem2.1=[&MeasureAppName[#*CURRENTSECTION*]] aktualisieren
 
 UpdateItem4=Update-Benachrichtigung schließen
 UpdateItem5=Benachrichtigungshäufigkeit
@@ -200,6 +231,16 @@ UpdateItem5=Benachrichtigungshäufigkeit
 UpdateSub1A=Nur Hauptupdates
 UpdateSub1B=Haupt- und Nebenupdates
 UpdateSub1C=Nicht benachrichtigen
+
+
+;-------------------------------------
+;Restart window
+
+
+
+;-------------------------------------
+; Update Notification window
+
 
 ;-------------------------------------
 ;Context/Dialog menus
@@ -223,12 +264,16 @@ Context2Item2=Ordner Eigenschaften
 Context2Item1B=Startknopf anzeigen
 Context2Item2B=Weitere Optionen
 
+
 ;-------------------------------------
 ;Apps context menu
 
 
+; Community app slot with no app (Droptop_Store). Clicking it opens the community apps store.
+; Community app slot 6-10 without the Supporter version.
 Context3Item3.1=App nach links bewegen
 Context3Item3.2=App nach rechts bewegen
+
 
 ;-------------------------------------
 ;Function dialog menu
@@ -237,13 +282,13 @@ FunctionTitle1=Automatisch ausblenden
 FunctionTitle2=Desktop-Exklusiv
 
 FunctionTitle1A=Wechsle zu Automatisch-Ausblenden Modus
-FunctionTitle1B="Droptop wird angezeigt, wenn Ihr Cursor den oberen Pixel Ihres#CRLF#Bildschirms berührt und ausgeblendet, wenn nicht."
+FunctionTitle1B=Droptop wird angezeigt, wenn Ihr Cursor den oberen Pixel Ihres#CRLF#Bildschirms berührt und ausgeblendet, wenn nicht.
 
 FunctionTitle2A=Wechsle zu Desktop-Exklusiv Modus
 FunctionTitle2B=Droptop wird nur auf dem Desktop angezeigt.
 
 FunctionTitle3A=Wechsle zu Immer-Anzeigen Modus
-FunctionTitle3B="Die Droptop-Leiste wird am oberen Bildschirmrand angedockt#CRLF#und ist auch bei maximierten Fenstern zugänglich."
+FunctionTitle3B=Die Droptop-Leiste wird am oberen Bildschirmrand angedockt#CRLF#und ist auch bei maximierten Fenstern zugänglich.
 
 FunctionAction1=Abbrechen
 FunctionAction2=Anwenden
@@ -252,32 +297,52 @@ FunctionAction2=Anwenden
 ;Move Monitor dialog menu
 
 MoveMonitorTitle1=Wählen sie unten ein Display aus
-MoveMonitorTitle2="Droptop hat Monitore erkannt"
+MoveMonitorTitle2=Droptop hat Monitore erkannt
 
 MoveMonitorAction0=Abbrechen
 MoveMonitorAction1=Bestätige die neue Position
+
 ;-------------------------------------
 ;Settings menu
 ;-------------------------------------
 
 ThemeName1=Standard
 ThemeName2=Farblich angleichen
+ThemeName4=Transparent
 ThemeName5=Glatt & Kompakt
 ThemeName6=Kathode
+ThemeName7=Dapill
+ThemeName8=Ubuntu
+ThemeName9=Windows 95
+ThemeName11=Retro
 ThemeName13=Minimalistisch
 ThemeName14=Aperture Science
+ThemeName16=Elementary OS
 ThemeName17=Ruhig
+ThemeName18=Macintosh
+ThemeName19=Gameboy
+ThemeName20=Terminal
+ThemeName21=Senja
+ThemeName22=Discord
+
+
+;---
+
+
+
+
+
 ;-------------------------------------
 ;Startup screen
 ;-------------------------------------
 
-StartP3Title1="Auswählen, wie Droptop auf dem Bildschirm angezeigt werden soll"
+StartP3Title1=Auswählen, wie Droptop auf dem Bildschirm angezeigt werden soll
 
 StartP3Option1A=Droptop immer anzeigen
 StartP3Option1B=Droptop reserviert einen Teil Ihres Bildschirms und ist immer oben auf Ihrem Bildschirm sichtbar und zugänglich. (Empfohlen)
 
 StartP3Option2A=Automatisch ausblenden
-StartP3Option2B="Droptop wird angezeigt, wenn#CRLF#der Cursor an den oberen Bildschirmrand bewegt wird, und ausgeblendet, wenn nicht benötigt."
+StartP3Option2B=Droptop wird angezeigt, wenn#CRLF#der Cursor an den oberen Bildschirmrand bewegt wird, und ausgeblendet, wenn nicht benötigt.
 
 StartP3Option3A=Desktop-Exklusiv
 StartP3Option3B=Droptop ist nur in Desktopansicht sichtbar und wird ausgeblendet, wenn Fenster maximiert sind.
@@ -288,9 +353,12 @@ StartP4Title1=Einstellungen
 StartP4Title2=Gmail Benutzername & Passwort
 StartP4Title4=Wetterstandort eingeben
 
-StartP4Notes1="Bestätige mit Enter. #CRLF##CRLF#* Zu deiner Sicherheit benötigt Gmail ein extra Passwort. Google wird ein extra Passwort für dich erstellen."
+
+StartP4Notes1=Bestätige mit Enter. #CRLF##CRLF#* Zu deiner Sicherheit benötigt Gmail ein extra Passwort. Google wird ein extra Passwort für dich erstellen.
 StartP4Notes2=Generiere jetzt ein Passwort
 StartP4Notes3=Generate a password now
+
+StartP4Weather1=Celsius
 
 ;-------------------------------------
 
@@ -304,17 +372,18 @@ StartP5Size3=Groß
 
 ;-------------------------------------
 
+
 ;-------------------------------------
 
 StartP6Title1=Thema zum starten auswählen
 
 ;-------------------------------------
 
-StartP7Title1="Unterstützen Sie dieses Projekt, indem Sie auf die Supporter-Version upgraden"
+StartP7Title1=Unterstützen Sie dieses Projekt, indem Sie auf die Supporter-Version upgraden
 
 
 StartP7Notes1=Heute freischalten:
-StartP7Notes3="Nur für $#DroptopSalePrice# erhalten"
+StartP7Notes3=Nur für $#DroptopSalePrice# erhalten
 StartP7Notes4=Sie leben außerhalb der Vereinigten Staaten? Es wird ein automatischer Rabatt gewährt, damit der Preis im Verhältnis zu Ihrer Landeswährung und Ihren Lebenshaltungskosten steht.
 
 StartP7Button1=Supporter Version kaufen
@@ -324,6 +393,7 @@ StartP7Button2=Evtl. später
 
 StartP8Title1=Sie sind bereit!
 
+StartP8Button1=Droptop Discord
 StartP8Button2=Setup beenden
 
 ;-------------------------------------
@@ -343,25 +413,32 @@ TutorialTitle5=So viele Optionen
 TutorialTitle6=Das sind die Basics
 
 TutorialContent1=Klicke mit der rechten Maustaste auf die Taskleistensymbole, um Apps zur Ansicht hinzuzufügen oder zu entfernen.
-TutorialContent3="Bennene Ordner um, sortiere sie neu oder ändere sie. Klicke mit der rechten Maustaste auf einen Ordner und wählen Ordner Eigenschaften um Änderungen vorzunehmen."
+TutorialContent3=Bennene Ordner um, sortiere sie neu oder ändere sie. Klicke mit der rechten Maustaste auf einen Ordner und wählen Ordner Eigenschaften um Änderungen vorzunehmen.
 TutorialContent5=Klicke auf den Home-Button um die Droptop Einstellungen für Farben, Deckkraft, Sprache, App Optionen und vieles Weiteres zu finden
-TutorialContent6="Klicke auf eine freie Stelle auf der Leiste um mehr Optionen, wie z.B.: Größenskalierung oder Monitor-Auswahl zu finden."
+TutorialContent6=Klicke auf eine freie Stelle auf der Leiste um mehr Optionen, wie z.B.: Größenskalierung oder Monitor-Auswahl zu finden.
+
 
 ;-------------------------------------
 ;Update screen
 
-UpdateTitleA="Auf Version #SkinVersion#.#SkinVersionMini# aktualisiert."
+UpdateTitleA=Auf Version #SkinVersion#.#SkinVersionMini# aktualisiert.
 UpdateTitleB=Haben Sie für die Droptop-Supporter version bezahlt?
 
 UpdateTextA=Seh den Discord Kanal 📣╏Ankündigungen an, um Änderungshinweise zu lesen.
-UpdateTextB="Helfe, Droptop up-to-date zu halten, durch Spenden an das Entwicklungsteam."
+UpdateTextB=Helfe, Droptop up-to-date zu halten, durch Spenden an das Entwicklungsteam.
 
 
 ;-------------------------------------
 ;Error install screen
 
+
+
+
 ;-------------------------------------
 ;Upgrade screen
+
+
+
 
 ;-------------------------------------
 ;New settings menu
@@ -377,14 +454,17 @@ SettingsMain4=Einstellungen
 SettingsMain5=Meine Ordner
 SettingsMain6=Apps
 SettingsMain7=Community Apps
+SettingsMain8=Support
 SettingsMain9=Sprache ändern
 
 ;-------------------------------------
 
+
+
 ;-------------------------------------
 
-SettingsTheme1="Aktiviere [#ThemeName[#SettingsMenuIndex]]"
-SettingsTheme2="Erstellt von #CustomThemeAuthor#"
+SettingsTheme1=Aktiviere [#ThemeName[#SettingsMenuIndex]]
+SettingsTheme2=Erstellt von #CustomThemeAuthor#
 SettingsTheme3=Erhalte Community Designs
 SettingsTheme4=Theme-Builder starten
 
@@ -428,6 +508,7 @@ SettingsAutohide1=Auto-Ausbl. Einblendeverzögerung
 SettingsAutohideDelay1=Keine Verzögerung
 
 
+
 ;-------------------------------------
 
 SettingsMenuOptions1=Mittelklick auf Ordner Inhalte
@@ -445,6 +526,7 @@ SettingsHotCornerOption2=Zeige Desktop
 SettingsHotCornerOption3=Zeige Task Ansicht
 SettingsHotCornerOption4=Zeige Startmenü
 SettingsHotCornerOption5=Aktuelles Fenster schließen
+SettingsHotCornerOption6=Widgets
 
 SettingsCenterTopbarOption0=Deaktiviert
 SettingsCenterTopbarOption1=5% Versatz
@@ -475,6 +557,7 @@ SettingsFontPosition4=Schrift Position 0
 SettingsFontPosition5=Schrift Position +1
 SettingsFontPosition6=Schrift Position +2
 SettingsFontPosition7=Schrift Position +3
+
 
 SettingsCharacterSpacing1=Zeichenabstand -3
 SettingsCharacterSpacing2=Zeichenabstand -2
@@ -535,6 +618,7 @@ SettingsShadows5=Menü Leiste verblassen
 
 ;-------------------------------------
 
+
 ;-------------------------------------
 
 SettingsAdvanced2=.AHK statt .EXE benutzen
@@ -542,7 +626,10 @@ SettingsAdvanced4=DPI Skalierung deaktivieren
 
 ;-------------------------------------
 
+
+
 ;-------------------------------------
+
 
 SettingsOptionsShutdown1.0=Rainmeter neustarten
 SettingsOptionsShutdown2.0=Beende Droptop
@@ -561,6 +648,8 @@ SettingsCommunityApps1=Gemeinschafts Apps finden
 SettingsCommunityApps2=Neue App erstellen
 SettingsCommunityApps3=Teile die Kreation
 
+
+
 ;-------------------------------------
 
 SettingsFolderOption2=Ändere Ordnerpfad
@@ -572,6 +661,8 @@ SettingsFolderOption7=System Dateien anzeigen
 SettingsFolderOption8=Versteckte Dateien anzeigen
 SettingsFolderOption9=Erweiterungen anzeigen
 SettingsFolderOption10=Auf oberer Leiste einblenden
+
+
 
 SettingsFolderSort1=Nach Name sortieren
 SettingsFolderSort2=Nach Typ sortieren
@@ -612,13 +703,21 @@ SettingsVolumeSkip5=60 Sekunden
 
 SettingsVolumeAlbumShape1=Quadrat
 SettingsVolumeAlbumShape2=Kreis
+SettingsVolumeAlbumShape3=Hexagon
+
 
 SettingsWeather1=Wetter-Standort festlegen
 SettingsWeather2=Temperatur in Celsius anzeigen
 
+
+
+
+
 SettingsDownloads1=Download Ordner ändern
 
 SettingsRecent1=Nach kürzlich verwendet filtern
+
+
 
 SettingsNoAppOptions=Keine verfügbaren Optionen
 
@@ -629,6 +728,7 @@ SettingsSupport2=Übersetzer
 SettingsSupport3=Besonderer Dank an
 SettingsSupport4=Entwickler Tools
 SettingsSupport5=Nach Updates suchen
+SettingsSupport6=Droptop Discord
 SettingsSupport7=Melde einen Fehler
 SettingsSupport8=Erhalte online Hilfe
 SettingsSupport9=Droptop Beta testen
@@ -693,3 +793,7 @@ control8=System Informationen
 control9=Task Manager
 control10=Programm deinstallieren
 control11=Benutzer Accounts
+; Windows Defender exclusion (startup wizard page and Options > Advanced)
+
+; App Builder window
+

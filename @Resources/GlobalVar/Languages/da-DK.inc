@@ -1,16 +1,22 @@
 [Variables]
-; Only the values that differ from en-US.inc are listed here. Every other key falls back to en-US (see the @IncludeLanguageBase line next to each @IncludeLanguage).
+
 
 FolderName1=Fastgjorte Apps
 FolderName2=Spil
 
+
 Month1=Januar
 Month2=Februar
 Month3=Marts
+Month4=April
 Month5=Maj
 Month6=Juni
 Month7=Juli
+Month8=August
+Month9=September
 Month10=Oktober
+Month11=November
+Month12=December
 
 
 Day0=Søndag
@@ -34,12 +40,17 @@ TimeHr=Timer
 TimeDay=Dage
 TimeSecShorthand=Sek
 
+TimeMinShorthand=Min
 TimeHrShorthand=Time
 TimeDayShorthand=Dag
 
 SayRecommended=Anbefalet
 SayContinue=Fortsæt
 SayDisabled=Deaktiveret
+
+
+
+
 
 NotificationCopy=kopieret til udklipsholder...
 NotificationPlaying=Afspiller nu:
@@ -50,6 +61,7 @@ FoldersItem0A=Tilføj genveje...
 FoldersItem0B=Denne mappe er tom...
 
 PopupMenuFolders1=Åben mappe placering
+
 ;-------------------------------------
 ;Apps
 ;-------------------------------------
@@ -67,7 +79,7 @@ HomeItem2=Lås...
 HomeItem3=Slumre...
 HomeItem4=Genstart...
 HomeItem5=Luk computeren...
-HomeItem6="Log af #USER#..."
+HomeItem6=Log af #USER#...
 
 PowerMenu1=Lås
 PowerMenu2=Slumre
@@ -101,10 +113,10 @@ TimeItem2.0=Vis Google Kalender
 ;-------------------------------------
 ;Mail app
 
-MailItem1="#GmailUsername# Indbakke"
+MailItem1=#GmailUsername# Indbakke
 
 MailItem10=%1 flere beskeder
-MailItem11="Fra #MailAuthor6# og flere..."
+MailItem11=Fra #MailAuthor6# og flere...
 
 MailError1=Ingen email adresse tildelt
 
@@ -119,6 +131,7 @@ AlarmSub1A=Alarm ringetone
 
 AlarmSub3A=Deaktiveret
 
+
 ;-------------------------------------
 ;Volume app
 
@@ -127,7 +140,7 @@ VolumeBox1A=Intet spiller lige nu
 VolumeBox1B=Ingen kunstner
 
 
-VolumeTooltip1="Hent WebNowPlaying udvidelsen#CRLF#for at aktivere kontrol af YouTube, Twitch,#CRLF#Soundcloud, Apple Music, YouTube Music, #CRLF#Pandora, Tidal med mere#CRLF#Chrome, Edge, eller Firefox webbrowsere.#CRLF##CRLF#"
+VolumeTooltip1=Hent WebNowPlaying udvidelsen#CRLF#for at aktivere kontrol af YouTube, Twitch,#CRLF#Soundcloud, Apple Music, YouTube Music, #CRLF#Pandora, Tidal med mere#CRLF#Chrome, Edge, eller Firefox webbrowsere.#CRLF##CRLF#
 VolumeTooltip2=Hent udvidelsen til:
 VolumeTooltip3=Afvis
 
@@ -145,7 +158,13 @@ AMPMDay=I dag
 AMPMNight=I aften
 
 WeatherNoData=Ingen data fundet
+
+TempSymbol0=F
+TempSymbol1=C
+
+WindScale0=mph
 WindScale1=km/t
+
 
 
 ;-------------------------------------
@@ -159,8 +178,15 @@ WifiItem3=Flere muligheder
 WifiSub1A=Fejlretter forbindelse
 WifiSub1B=Kør hastighedstest
 
+
+
+
 ;-------------------------------------
 ;Battery app
+
+
+
+
 
 ;-------------------------------------
 ;Downloads app
@@ -176,6 +202,7 @@ RecentItem1=Ingen seneste filer...
 
 RecentInfo1A=Ryd seneste filer?
 
+
 ;-------------------------------------
 ;Paperclip app
 
@@ -187,6 +214,24 @@ CopyItem5=mODSAT sKRIFT
 CopyItem6=vEkSlEnDe BoGsTaVeR
 CopyItem7=slange_bogstaver
 CopyItem8=kebab_bogstaver
+
+;-------------------------------------
+;Update app
+
+
+
+
+
+
+;-------------------------------------
+;Restart window
+
+
+
+;-------------------------------------
+; Update Notification window
+
+
 ;-------------------------------------
 ;Context/Dialog menus
 ;-------------------------------------
@@ -208,8 +253,14 @@ Context2Item2=Mappe indstillinger
 
 Context2Item2B=Flere muligheder
 
+
 ;-------------------------------------
 ;Apps context menu
+
+
+; Community app slot with no app (Droptop_Store). Clicking it opens the community apps store.
+; Community app slot 6-10 without the Supporter version.
+
 
 ;-------------------------------------
 ;Function dialog menu
@@ -218,13 +269,13 @@ FunctionTitle1=Autoskjul
 FunctionTitle2=Kun skrivebord
 
 FunctionTitle1A=Skifter til autoskjul tilstand
-FunctionTitle1B="Droptop vises, når din markør rører ved øverste pixel#CRLF# på din skærm og forsvinder, når det ikke er nødvendigt."
+FunctionTitle1B=Droptop vises, når din markør rører ved øverste pixel#CRLF# på din skærm og forsvinder, når det ikke er nødvendigt.
 
 FunctionTitle2A=Skifter til kun skrivebordstilstand
 FunctionTitle2B=Droptop vises kun på skrivebordet
 
 FunctionTitle3A=Skrifter til vis altid tilstand
-FunctionTitle3B="Droptop menubjælken vil være forankret til toppen af din skærm,#CRLF#tilgængelig selv når vinduerne er maksimeret."
+FunctionTitle3B=Droptop menubjælken vil være forankret til toppen af din skærm,#CRLF#tilgængelig selv når vinduerne er maksimeret.
 
 FunctionAction1=Annullere
 FunctionAction2=Ansøg nu
@@ -232,8 +283,10 @@ FunctionAction2=Ansøg nu
 ;-------------------------------------
 ;Move Monitor dialog menu
 
+
 MoveMonitorAction0=Annullere
 MoveMonitorAction1=Bekræft ny placering
+
 ;-------------------------------------
 ;Settings menu
 ;-------------------------------------
@@ -243,12 +296,32 @@ ThemeName2=Farvematch
 ThemeName4=Gennensigtig
 ThemeName5=Flad og solid
 ThemeName6=Katode
+ThemeName7=Dapill
+ThemeName8=Ubuntu
+ThemeName9=Windows 95
+ThemeName11=Retro
 ThemeName13=Minimalistisk
+ThemeName14=Distro
+ThemeName16=Elementary OS
+ThemeName17=Tranquil
+ThemeName18=Macintosh
+ThemeName19=Gameboy
+ThemeName20=Terminal
+ThemeName21=Senja
+ThemeName22=Discord
+
+
+;---
+
+
+
+
+
 ;-------------------------------------
 ;Startup screen
 ;-------------------------------------
 
-StartP3Title1="Vælg hvordan du ønsker, at#CRLF#Droptop skal vises på din skærm"
+StartP3Title1=Vælg hvordan du ønsker, at#CRLF#Droptop skal vises på din skærm
 
 StartP3Option1A=Vis altid Droptop
 StartP3Option1B=Droptop vil reservere en del af din skæmplads og altid være synlig og tilgængelig øverst på din skærm. (Anbefalet)
@@ -257,7 +330,7 @@ StartP3Option2A=Autoskjul
 StartP3Option2B=Droptop vises, når markøren flyttes til toppen af skærmen og forsvinder automatisk, når den ikke er nødvendig.
 
 StartP3Option3A=Kun skrivebord
-StartP3Option3B="Droptop vil kun være synlig#CRLF#når du ser skrivebordet#CRLF\og vil ikke være tilgængelig, når vinduerne er maksimeret.\""
+StartP3Option3B=Droptop vil kun være synlig#CRLF#når du ser skrivebordet#CRLF\og vil ikke være tilgængelig, når vinduerne er maksimeret.\"
 
 ;-------------------------------------
 
@@ -265,7 +338,8 @@ StartP4Title1=Konfiguration
 StartP4Title2=Gmail brugernavn og kodeord
 StartP4Title4=Indtast vejr placering
 
-StartP4Notes1="Tryk på enter for at indstille din indtastning efter tastning.#CRLF##CRLF#* For din egen sikkerhed kræver Google en unik adgangskode for Gmail adgang. Google opretter en unik adgangskode til dig."
+
+StartP4Notes1=Tryk på enter for at indstille din indtastning efter tastning.#CRLF##CRLF#* For din egen sikkerhed kræver Google en unik adgangskode for Gmail adgang. Google opretter en unik adgangskode til dig.
 StartP4Notes2=Generer et kodeord nu
 
 StartP4Weather1=Celcius
@@ -282,13 +356,15 @@ StartP5Size3=Stor
 
 ;-------------------------------------
 
+
 ;-------------------------------------
 
 StartP6Title1=Vælg en farve indstilling
 
 ;-------------------------------------
 
-StartP7Title1="Støt dette projekt, ved at opgradere#CRLF#til support versionen"
+StartP7Title1=Støt dette projekt, ved at opgradere#CRLF#til support versionen
+
 
 
 StartP7Button1=Få støtteversionen
@@ -317,18 +393,28 @@ TutorialTitle5=Så mange muligheder
 TutorialTitle6=Det er det grundlæg.
 
 TutorialContent1=Højreklik på app ikonerne for at tilføje eller fjerne apps fra visningen. Højreklik to gange på en app for at se og konfigurere dens indstillinger.
-TutorialContent3="Omdøb, sorter eller rediger mapperne. Højreklik på en mappe og vælg Mappeindstillinger for at foretage ændringer."
+TutorialContent3=Omdøb, sorter eller rediger mapperne. Højreklik på en mappe og vælg Mappeindstillinger for at foretage ændringer.
 TutorialContent5=Klik på startknappen for at få adgang til Droptop indstillingsmenuen, så du kan konfigurere farve, gennemsigtighed, sprog, app indstillinger og meget mere.
-TutorialContent6="Højreklik på en tom plads på menubjælken for at finde flere muligheder, herunder størrelsesskalering og skærmvalg."
+TutorialContent6=Højreklik på en tom plads på menubjælken for at finde flere muligheder, herunder størrelsesskalering og skærmvalg.
+
 
 ;-------------------------------------
 ;Update screen
 
+
+
+
 ;-------------------------------------
 ;Error install screen
 
+
+
+
 ;-------------------------------------
 ;Upgrade screen
+
+
+
 
 ;-------------------------------------
 ;New settings menu
@@ -348,9 +434,11 @@ SettingsMain9=Ændre sprog
 
 ;-------------------------------------
 
+
+
 ;-------------------------------------
 
-SettingsTheme1="Anvend dette tema"
+SettingsTheme1=Anvend dette tema
 SettingsTheme3=Få fællesskabs temaer
 
 ;-------------------------------------
@@ -391,6 +479,7 @@ SettingsAutohide1=Indstil autoskjul afsløringsfors
 SettingsAutohideDelay1=Ingen forsinkelse
 
 
+
 ;-------------------------------------
 
 SettingsMenuOptions1=Midtklik på mappeelementer...
@@ -414,6 +503,7 @@ SettingsCenterTopbarOption0=Deaktiveret
 
 SettingsFont2=Tilpas skrifttype størrelse
 
+
 SettingsFontSize1=Skriftstørrelse -3
 SettingsFontSize2=Skriftstørrelse -2
 SettingsFontSize3=Skriftstørrelse -1
@@ -429,6 +519,8 @@ SettingsFontPosition4=Skrifttype position 0
 SettingsFontPosition5=Skrifttype position +1
 SettingsFontPosition6=Skrifttype position +2
 SettingsFontPosition7=Skrifttype position +3
+
+
 
 SettingsButtonSize1=Knap størrelse -3
 SettingsButtonSize2=Knap størrelse -2
@@ -479,22 +571,30 @@ SettingsShadows5=Udton farveforløb på menubjælke
 
 ;-------------------------------------
 
+
 ;-------------------------------------
 
 SettingsAdvanced2=Brug .AHK i stedet for .EXE
 
 ;-------------------------------------
 
+
+
 ;-------------------------------------
+
 
 SettingsOptionsShutdown1.0=Genstart Rainmeter
 SettingsOptionsShutdown2.0=Afslut Droptop
+
+
 SettingsOptionsConfirm=Er du sikker?
 
 
 ;-------------------------------------
 
 SettingsCommunityApps1=Hent fællesskabs apps
+
+
 
 ;-------------------------------------
 
@@ -508,6 +608,8 @@ SettingsFolderOption8=Vis skjulte filer
 SettingsFolderOption9=Vis udvidelser
 SettingsFolderOption10=Vis på øverste menubjælke
 
+
+
 SettingsFolderSort1=Sorter efter navn
 SettingsFolderSort2=Sorter efter type
 SettingsFolderSort3=Sorter efter størrelse
@@ -515,6 +617,7 @@ SettingsFolderSort4=Sorter efter ændrings dato
 SettingsFolderSort5=Sorter efter oprettelses dato
 
 ;-------------------------------------
+
 
 SettingsTime1=Ændre tidsformat
 SettingsTime2=Ændre centerede tidsformat
@@ -539,12 +642,20 @@ SettingsVolumeSkip3=15 sekunder
 SettingsVolumeSkip4=30 sekunder
 SettingsVolumeSkip5=60 sekunder
 
+
+
 SettingsWeather1=Instil vejr placering
 SettingsWeather2=Vis temperaturen i celsius
+
+
+
+
 
 SettingsDownloads1=Ændre overførsels placering
 
 SettingsRecent1=Filtrer seneste filer (RegEx)
+
+
 
 SettingsNoAppOptions=Ingen tilgængelige app indstill.
 
@@ -567,4 +678,19 @@ SettingsDeveloper5=Hvis fejlfindings værktøj
 SettingsUpdateText1=Søger...
 SettingsUpdateText3=Version [NewVersionNum].[NewMiniVersionNum] er tilgængelig
 SettingsUpdateText4=Få støtteversionen
+
+
+
+;-------------------------------------
+;Folder names
+
+
+
+
+
+
+
+; Windows Defender exclusion (startup wizard page and Options > Advanced)
+
+; App Builder window
 

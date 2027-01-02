@@ -1,10 +1,19 @@
 [Variables]
-; Only the values that differ from en-US.inc are listed here. Every other key falls back to en-US (see the @IncludeLanguageBase line next to each @IncludeLanguage).
+
 
 FolderName1=Aplikasi
 FolderName2=Permainan
+FolderName5=👤
+FolderName6=➕
+FolderName7=🧱
+FolderName8=🕹
+FolderName9=✨
+FolderName10=🍰
+FolderName11=🎵
+FolderName12=📣
 
 FolderAltTitle1=Berkas
+FolderAltTitle2=Edit
 FolderAltTitle3=Lihat
 FolderAltTitle4=Mulai
 FolderAltTitle5=Jendela
@@ -13,11 +22,14 @@ FolderAltTitle6=Bantuan
 Month1=Januari
 Month2=Februari
 Month3=Maret
+Month4=April
 Month5=Mei
 Month6=Juni
 Month7=Juli
 Month8=Agustus
+Month9=September
 Month10=Oktober
+Month11=November
 Month12=Desember
 
 
@@ -53,6 +65,10 @@ SayNoData=Tidak ada data
 SayPictureInPicture=Gambar dalam gambar
 SayConnectionError=Kesalahan koneksi jaringan
 
+
+
+
+
 NotificationCopy=disalin ke papan klip...
 NotificationPlaying=Sedang diputar:
 NotificationMail=Surat baru:
@@ -66,15 +82,29 @@ PopupMenuFolders1=Buka lokasi folder
 PopupMenuFolders2=Perbarui folder
 PopupMenuFolders3=Menamai & ganti ikon
 PopupMenuFolders4=Menu konteks
+
 ;-------------------------------------
 ;Apps
 ;-------------------------------------
+
+AppMenu=Explorer
 
 AppName1=Navigasi Desktop
 AppName2=Waktu
 AppName6=Cuaca
 AppName9=Unduhan
 AppName11=Klip kertas
+AppName12=App drawer
+AppName13=#CustomAppID1#
+AppName14=#CustomAppID2#
+AppName15=#CustomAppID3#
+AppName16=#CustomAppID4#
+AppName17=#CustomAppID5#
+AppName18=#CustomAppID6#
+AppName19=#CustomAppID7#
+AppName20=#CustomAppID8#
+AppName21=#CustomAppID9#
+AppName22=#CustomAppID10#
 
 ;-------------------------------------
 ;Home app
@@ -85,7 +115,7 @@ HomeItem2=Kunci...
 HomeItem3=Tidur...
 HomeItem4=Mulai ulang...
 HomeItem5=Matikan...
-HomeItem6="Keluar #USER#..."
+HomeItem6=Keluar #USER#...
 
 PowerMenu1=Kunci
 PowerMenu2=Tidur
@@ -120,10 +150,10 @@ TimeItem3=Buka Microsoft Clock
 ;-------------------------------------
 ;Mail app
 
-MailItem1="#GmailUsername# Kotak Masuk"
+MailItem1=#GmailUsername# Kotak Masuk
 
 MailItem10=%1 pesan lagi
-MailItem11="Dari #MailAuthor6# dan banyak lagi..."
+MailItem11=Dari #MailAuthor6# dan banyak lagi...
 
 MailError1=Tidak ada email yang ditetapkan
 
@@ -138,9 +168,9 @@ AlarmItem4=Timer Fokus Pomodoro
 AlarmSub1A=Nada dering alarm
 
 AlarmSub3A=Dimatikan
-AlarmSub3B="[#PomoMinutes[#*CURRENTSECTION*]] menit"
+AlarmSub3B=[#PomoMinutes[#*CURRENTSECTION*]] menit
 
-AlarmNotification="Alarmmu [#*AlarmHour*]:[#*AlarmMinute*] sedang berbunyi"
+AlarmNotification=Alarmmu [#*AlarmHour*]:[#*AlarmMinute*] sedang berbunyi
 
 ;-------------------------------------
 ;Volume app
@@ -150,7 +180,7 @@ VolumeBox1A=Tidak ada yang diputar saat ini
 VolumeBox1B=Tidak ada artis
 
 
-VolumeTooltip1="Dapatkan ektensi WebNowPlaying#CRLF#untuk mengatur media Youtube, Twitch,#CRLF#SoundCloud, Apple Music, YouTube Music,#CRLF#Pandora, Tidal dan yang lainnya dengan #CRLF#Browser Chrome, Edge, atau Firefox.#CRLF##CRLF#"
+VolumeTooltip1=Dapatkan ektensi WebNowPlaying#CRLF#untuk mengatur media Youtube, Twitch,#CRLF#SoundCloud, Apple Music, YouTube Music,#CRLF#Pandora, Tidal dan yang lainnya dengan #CRLF#Browser Chrome, Edge, atau Firefox.#CRLF##CRLF#
 VolumeTooltip2=Dapatkan ekstensi nya di:
 VolumeTooltip3=Tutup
 
@@ -169,6 +199,14 @@ AMPMNight=Malam ini
 
 WeatherNoData=Data tidak ditemukan
 
+TempSymbol0=F
+TempSymbol1=C
+
+WindScale0=mph
+WindScale1=km/h
+
+
+
 ;-------------------------------------
 ;Wifi app
 
@@ -177,10 +215,14 @@ WifiItem2=Pengaturan jaringan
 WifiItem3=Opsi selengkapnya
 WifiItem4=Perangkat bluetooth
 
+WifiBox1A=Ethernet
 
 WifiSub1A=Perbaiki koneksi
 WifiSub1B=Jalankan tes kecepatan
 WifiSub1C=Pengaturan berbagi
+
+
+
 
 ;-------------------------------------
 ;Battery app
@@ -190,6 +232,7 @@ BatteryItem2=Ubah opsi daya
 
 BatteryInfo1=Baterai
 BatteryInfo2=Umur baterai
+BatteryInfo3=Status
 BatteryInfo4=Kapasitas
 BatteryInfo5=Jumlah siklus
 BatteryInfo6=Kesehatan Baterai
@@ -223,14 +266,16 @@ CopyItem3=Bentuk kalimat
 CopyItem4=Kapital Tiap Kata
 CopyItem5=kAPITAL tERBALIK
 CopyItem6=hUrUf bEsAr kEcIl
+CopyItem7=snake_case
+CopyItem8=kebab-case
 
 ;-------------------------------------
 ;Update app
 
 UpdateItem1=Untuh versi terbaru
 
-UpdateItem2.0="[&MeasureAppName[#*CURRENTSECTION*]] diperbaharui"
-UpdateItem2.1="Perbarui [&MeasureAppName[#*CURRENTSECTION*]]"
+UpdateItem2.0=[&MeasureAppName[#*CURRENTSECTION*]] diperbaharui
+UpdateItem2.1=Perbarui [&MeasureAppName[#*CURRENTSECTION*]]
 
 UpdateItem3=Unduh sekarang
 UpdateItem4=Tutup notifikasi perbaruan
@@ -246,6 +291,12 @@ UpdateSub1C=Jangan beri tahu saya
 
 RestartText1=Aplikasi harus di mulai ulang untuk menyimpan pengaturanmu
 RestartButtonText1=Jalankan ulang aplikasi
+
+
+;-------------------------------------
+; Update Notification window
+
+
 ;-------------------------------------
 ;Context/Dialog menus
 ;-------------------------------------
@@ -277,6 +328,8 @@ Context2Item2B.1=Tampilkan menu aplikasi
 Context3Item1=Pilih dan atur aplikasi ku
 Context3Item2.2=Pembaruan tersedia
 
+; Community app slot with no app (Droptop_Store). Clicking it opens the community apps store.
+; Community app slot 6-10 without the Supporter version.
 Context3Item3.1=Geser aplikasi ke kiri
 Context3Item3.2=Geser aplikasi ke kanan
 
@@ -290,13 +343,13 @@ FunctionTitle1=Sembunyi automatis
 FunctionTitle2=Hanya desktop
 
 FunctionTitle1A=Beralih ke mode sembunyi automatis
-FunctionTitle1B="Droptop akan muncul ketika kursormu menyentuh pixel layar#CRLF#bagian atas, dan menghilang jika tidak diperlukan."
+FunctionTitle1B=Droptop akan muncul ketika kursormu menyentuh pixel layar#CRLF#bagian atas, dan menghilang jika tidak diperlukan.
 
 FunctionTitle2A=Beralih ke mode hanya desktop
 FunctionTitle2B=Droptop akan muncul di hanya desktop
 
 FunctionTitle3A=Beralih ke mode Selalu tampilkan
-FunctionTitle3B="Bar Droptop akan ditambatkan ke bagian atas layar Anda,#CRLF#dapat diakses bahkan ketika jendela dimaksimalkan."
+FunctionTitle3B=Bar Droptop akan ditambatkan ke bagian atas layar Anda,#CRLF#dapat diakses bahkan ketika jendela dimaksimalkan.
 
 FunctionAction1=Batalkan
 FunctionAction2=Terapkan sekarang
@@ -305,10 +358,11 @@ FunctionAction2=Terapkan sekarang
 ;Move Monitor dialog menu
 
 MoveMonitorTitle1=Pilih monitor
-MoveMonitorTitle2="Droptop mendeteksi [#NumberOfMonitors] monitor"
+MoveMonitorTitle2=Droptop mendeteksi [#NumberOfMonitors] monitor
 
 MoveMonitorAction0=Batalkan
 MoveMonitorAction1=Konfirmasi lokasi baru
+
 ;-------------------------------------
 ;Settings menu
 ;-------------------------------------
@@ -318,19 +372,37 @@ ThemeName2=Warna Cocok
 ThemeName4=Transparan
 ThemeName5=Rata & Solid
 ThemeName6=Katoda
+ThemeName7=Dapill
+ThemeName8=Ubuntu
+ThemeName9=Windows 95
+ThemeName11=Retro
+ThemeName12=ChromeOS
 ThemeName13=Minimalis
+ThemeName14=Distro
+ThemeName15=Windows 12
+ThemeName16=Elementary OS
+ThemeName17=Tranquil
+ThemeName18=Macintosh
+ThemeName19=Gameboy
+ThemeName20=Terminal
+ThemeName21=Senja
+ThemeName22=Discord
 
 ThemeName99=Contoh Templat
 
 ;---
 
+
+
+
 SettingsTimeFormatOption1=Tampilkan teks detik
 SettingsTimeFormatOption2=Tampilkan garis detik
+
 ;-------------------------------------
 ;Startup screen
 ;-------------------------------------
 
-StartP3Title1="Pilih bagaimana Anda ingin#CRLF#Droptop muncul di layar anda"
+StartP3Title1=Pilih bagaimana Anda ingin#CRLF#Droptop muncul di layar anda
 
 StartP3Option1A=Selalu tampilkan Droptop
 StartP3Option1B=Droptop akan menggunakan sebagian dari ruang layar Anda, dan selalu terlihat dan dapat diakses di bagian atas layar Anda. (Direkomendasikan)
@@ -339,7 +411,7 @@ StartP3Option2A=Sembunyi automatis
 StartP3Option2B=Droptop akan muncul saat kursor dipindahkan ke bagian atas layar dan otomatis menghilang saat tidak diperlukan.
 
 StartP3Option3A=Hanya desktop
-StartP3Option3B="Droptop hanya akan terlihat#CRLF#saat melihat desktop,#CRLF#dan tidak akan tersedia saat windows dimaksimalkan."
+StartP3Option3B=Droptop hanya akan terlihat#CRLF#saat melihat desktop,#CRLF#dan tidak akan tersedia saat windows dimaksimalkan.
 
 ;-------------------------------------
 
@@ -348,9 +420,12 @@ StartP4Title2=Password & username Gmail
 StartP4Title3=Perangkat ini...
 StartP4Title4=Masukkan lokasi cuaca
 
-StartP4Notes1="Tekan enter untuk mengatur entri anda setelah mengetik.#CRLF##CRLF#* Demi keamanan anda, Google memerlukan sandi unik untuk akses Gmail. Google akan membuatkan sandi unik untuk anda."
+
+StartP4Notes1=Tekan enter untuk mengatur entri anda setelah mengetik.#CRLF##CRLF#* Demi keamanan anda, Google memerlukan sandi unik untuk akses Gmail. Google akan membuatkan sandi unik untuk anda.
 StartP4Notes2=Buat kata sandi sekarang
 StartP4Notes3=Tempel kata sandi saya
+
+StartP4Weather1=Celsius
 
 ;-------------------------------------
 
@@ -358,10 +433,13 @@ StartP5Title1=Pilih tombol home
 StartP5Notes1=Tingkatkan ke versi Supporter untuk dapat menggunakan ikon kustom
 
 
+StartP5Size1=Mini
 StartP5Size2=Standar
+StartP5Size3=XL
 
 
 ;-------------------------------------
+
 
 ;-------------------------------------
 
@@ -369,13 +447,13 @@ StartP6Title1=Pilih tema awal
 
 ;-------------------------------------
 
-StartP7Title1="Dukung proyek ini dengan meningkatkan#CRLF#ke versi supporter"
+StartP7Title1=Dukung proyek ini dengan meningkatkan#CRLF#ke versi supporter
 
 StartP7Credit4=Tambahan
 
 StartP7Notes1=Buka sekarang:
-StartP7Notes2="➜ 6 folder tambahan#CRLF#➜ 18 tema tambahan#CRLF#➜ Unggah ikon kustom mu#CRLF#➜ Pembaharuan & fitur-fitur baru"
-StartP7Notes3="Dapatkan hanya: $#DroptopSalePrice# USD"
+StartP7Notes2=➜ 6 folder tambahan#CRLF#➜ 18 tema tambahan#CRLF#➜ Unggah ikon kustom mu#CRLF#➜ Pembaharuan & fitur-fitur baru
+StartP7Notes3=Dapatkan hanya: $#DroptopSalePrice# USD
 StartP7Notes4=Domisili diluar Amerika Serikat? Diskon otomatis telah diterapkan agar harga sesuai dengan mata uang lokal dan biaya hidup kamu.
 
 StartP7Button1=Dapatkan versi Supporter
@@ -405,19 +483,20 @@ TutorialTitle5=Akses opsi anda
 TutorialTitle6=Itulah dasarnya
 
 TutorialContent1=Klik kanan pada ikon baki sistem untuk menambah atau menghapus aplikasi dari tampilan.
-TutorialContent3="Ganti nama, urutkan, atau ubah folder. Klik kanan pada folder mana saja dan pilih Pengaturan folder untuk membuat perubahan."
+TutorialContent3=Ganti nama, urutkan, atau ubah folder. Klik kanan pada folder mana saja dan pilih Pengaturan folder untuk membuat perubahan.
 TutorialContent4=Atur ikon beranda di Pengaturan. Tingkatkan ke versi Supporter untuk dapat mengunggah ikon kustom mu!
 TutorialContent5=Klik tombol beranda untuk mengakses menu pengaturan Droptop yang memungkinkan Anda mengonfigurasi warna, kegelapan, bahasa, opsi aplikasi, dan banyak lagi.
-TutorialContent6="Klik kanan pada ruang kosong di bar untuk menemukan lebih banyak opsi, termasuk penskalaan ukuran dan pemilihan monitor."
+TutorialContent6=Klik kanan pada ruang kosong di bar untuk menemukan lebih banyak opsi, termasuk penskalaan ukuran dan pemilihan monitor.
+
 
 ;-------------------------------------
 ;Update screen
 
-UpdateTitleA="Droptop telah diperbarui ke versi #SkinVersion#.#SkinVersionMini#"
+UpdateTitleA=Droptop telah diperbarui ke versi #SkinVersion#.#SkinVersionMini#
 UpdateTitleB=Apakah kamu telah membayar versi Supporter?
 
 UpdateTextA=Lihat 📣╏announcements channel di discord untuk membaca list perubahan.
-UpdateTextB="Bantu Droptop selalu terupdate dengan bayar ke team pengembangan Droptop"
+UpdateTextB=Bantu Droptop selalu terupdate dengan bayar ke team pengembangan Droptop
 
 
 ;-------------------------------------
@@ -435,9 +514,9 @@ ErrorButtonTextB=Sudah diinstal
 
 UpgradeTitleA=Halo! Menikmati aplikasi Droptop?
 
-UpgradeTextA="Dapatkan Droptop versi Supporter hanya $#DroptopSaleDiscount# USD menggunakan kode diskon: #DISCOUNTCODE#. Penawaran terbatas."
+UpgradeTextA=Dapatkan Droptop versi Supporter hanya $#DroptopSaleDiscount# USD menggunakan kode diskon: #DISCOUNTCODE#. Penawaran terbatas.
 
-UpgradeButtonText="Dapatkan seharga $#DroptopSaleDiscount# (diskon #DroptopSalePercent#%!)"
+UpgradeButtonText=Dapatkan seharga $#DroptopSaleDiscount# (diskon #DroptopSalePercent#%!)
 
 ;-------------------------------------
 ;New settings menu
@@ -472,8 +551,8 @@ SetHomeCategory6=Simbol-simbol
 
 ;-------------------------------------
 
-SettingsTheme1="Pilih tema [#ThemeName[#SettingsMenuIndex]]"
-SettingsTheme2="Dibuat oleh #CustomThemeAuthor#"
+SettingsTheme1=Pilih tema [#ThemeName[#SettingsMenuIndex]]
+SettingsTheme2=Dibuat oleh #CustomThemeAuthor#
 SettingsTheme3=Dapatkan tema komunitas
 SettingsTheme4=Jalankan Theme Builder
 
@@ -498,6 +577,7 @@ SettingsOptions1=Ganti mode
 SettingsOptions2=Pengaturan sembunyi automatis
 SettingsOptions3=Atur kebesaran
 SettingsOptions4=Opsi menu
+SettingsOptions5=Font
 SettingsOptions6=Bentuk
 SettingsOptions7=Efek blur
 SettingsOptions8=Bayangan
@@ -656,6 +736,7 @@ SettingsAdvanced4=Matikan DPI scaling
 
 ;-------------------------------------
 
+
 SettingsAnimationStyle3=Cepat
 
 ;-------------------------------------
@@ -680,11 +761,12 @@ SettingsCommunityApps1=Dapatkan aplikasi komunitas
 SettingsCommunityApps2=Buat aplikasi baru
 SettingsCommunityApps3=Bagikan kreasi
 
+
 SettingsCommunityApps2.2=Bagaimana cara bikin app
 
 ;-------------------------------------
 
-SettingsFolderOption1="Ganti nama [#FolderTitle[#SlotFolder[#*SettingsMenuIndex2*]]]"
+SettingsFolderOption1=Ganti nama [#FolderTitle[#SlotFolder[#*SettingsMenuIndex2*]]]
 SettingsFolderOption2=Ganti lokasi folder
 SettingsFolderOption3=Urutkan...
 SettingsFolderOption4=Urutkan naik
@@ -694,6 +776,8 @@ SettingsFolderOption7=Tampilkan berkas sistem
 SettingsFolderOption8=Tampilkan item tersembunyi
 SettingsFolderOption9=Tampilkan ekstensi
 SettingsFolderOption10=Tampilkan di bar atas
+
+
 
 SettingsFolderSort1=Urut berdasarkan nama
 SettingsFolderSort2=Urut berdasarkan tipe
@@ -757,9 +841,13 @@ SettingsBattery2=Gunakan meter baterai berwarna
 SettingsBattery3=Selalu tampilkan lampu latar
 SettingsBattery4=Tampilkan informasi baterai
 
+
+
 SettingsDownloads1=Ganti lokasi download
 
 SettingsRecent1=Saring berkas terkini (RegEx)
+
+
 
 SettingsNoAppOptions=Opsi aplikasi tidak tersedia
 
@@ -794,6 +882,7 @@ SettingsUpdateText4=Dapatkan versi Supporter
 
 gamesfol2=Kampanye
 gamesfol3=Kasual
+gamesfol4=Indie
 gamesfol5=Multiplayer lokal
 gamesfol6=Multiplayer daring
 gamesfol7=Simulasi
@@ -802,10 +891,13 @@ gamesfol9=Realitas virtual
 gamescamfol1=Aksi
 gamescamfol2=Horor
 gamescamfol3=Santai
+gamescamfol4=RPG
 gamescamfol5=Bertahan hidup
 gameslocfol1=Kerjasama
 gameslocfol2=Pesta
 gameslocfol3=Lawan
+gamesonlfol1=Battle Royale
+gamesonlfol2=MMO
 gamesonlfol3=Tembak-tembakan
 gamesonlfol4=Strategi
 
@@ -838,6 +930,7 @@ advanced7=Aplikasi startup
 advanced8=Ruang penyimpanan
 advanced9=Konfigurasi sistem
 advanced10=Windows Firewall
+advanced11=Windows PowerShell
 advanced12=Layanan windows
 
 controlfol1=Kontrol lanjutan
@@ -852,3 +945,7 @@ control8=Informasi sistem
 control9=Pengelola tugas
 control10=Copot pemasangan program
 control11=Akun pengguna
+; Windows Defender exclusion (startup wizard page and Options > Advanced)
+
+; App Builder window
+

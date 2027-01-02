@@ -1,5 +1,5 @@
 [Variables]
-; Only the values that differ from en-US.inc are listed here. Every other key falls back to en-US (see the @IncludeLanguageBase line next to each @IncludeLanguage).
+
 
 FolderName1=Program
 FolderName2=Spill
@@ -9,10 +9,14 @@ FolderAltTitle4=Utfør
 Month1=Januar
 Month2=Februar
 Month3=Mars
+Month4=April
 Month5=Mai
 Month6=Juni
 Month7=Juli
+Month8=August
+Month9=September
 Month10=Oktober
+Month11=November
 Month12=Desember
 
 
@@ -37,6 +41,7 @@ TimeHr=Timer
 TimeDay=Dager
 TimeSecShorthand=Sek
 
+TimeMinShorthand=Min
 TimeHrShorthand=Tim
 TimeDayShorthand=Dag
 
@@ -45,6 +50,10 @@ SayContinue=Fortsett
 SayDisabled=Deaktivert
 SayNoData=Ingen data
 SayPictureInPicture=Bilde-i-bilde (PiP)
+
+
+
+
 
 NotificationCopy=kopiert til utklippstavlen...
 NotificationPlaying=Spiller nå:
@@ -58,6 +67,7 @@ PopupMenuFolders1=Åpne mappe
 PopupMenuFolders2=Oppdater mappen
 PopupMenuFolders3=Endre navn/ikon
 PopupMenuFolders4=Innholdsmeny
+
 ;-------------------------------------
 ;Apps
 ;-------------------------------------
@@ -68,7 +78,18 @@ AppName1=Desktop-navigator
 AppName2=Tid
 AppName6=Vær
 AppName9=Nedlastinger
+AppName11=Paperclip
 AppName12=Alle apper
+AppName13=#CustomAppID1#
+AppName14=#CustomAppID2#
+AppName15=#CustomAppID3#
+AppName16=#CustomAppID4#
+AppName17=#CustomAppID5#
+AppName18=#CustomAppID6#
+AppName19=#CustomAppID7#
+AppName20=#CustomAppID8#
+AppName21=#CustomAppID9#
+AppName22=#CustomAppID10#
 
 ;-------------------------------------
 ;Home app
@@ -77,11 +98,13 @@ AppName12=Alle apper
 HomeItem1=Droptop innstillinger
 HomeItem2=Lås...
 HomeItem3=Hvile...
+HomeItem4=Restart...
 HomeItem5=Slå av...
-HomeItem6="Logg av #USER#..."
+HomeItem6=Logg av #USER#...
 
 PowerMenu1=Lås
 PowerMenu2=Hvile
+PowerMenu3=Restart
 PowerMenu4=Slå av
 PowerMenu5=Logg av
 
@@ -112,10 +135,10 @@ TimeItem3=Åpne Microsoft Klokke
 ;-------------------------------------
 ;Mail app
 
-MailItem1="#GmailUsername# Innboks"
+MailItem1=#GmailUsername# Innboks
 
 MailItem10=%1 flere beskjeder
-MailItem11="Fra #MailAuthor6# og flere..."
+MailItem11=Fra #MailAuthor6# og flere...
 
 MailError1=Ingen e-post adresse definert
 
@@ -130,7 +153,8 @@ AlarmItem4=Pomodoro fokus tidtaker
 AlarmSub1A=Alarm ringetone
 
 AlarmSub3A=Deaktivert
-AlarmSub3B="[#PomoMinutes[#*CURRENTSECTION*]] minutter"
+AlarmSub3B=[#PomoMinutes[#*CURRENTSECTION*]] minutter
+
 
 ;-------------------------------------
 ;Volume app
@@ -140,7 +164,7 @@ VolumeBox1A=Ingenting spiller akkurat nå
 VolumeBox1B=Ingen artist
 
 
-VolumeTooltip1="Få WebNowPlaying utvidelsen#CRLF#for å aktivere kontroll av YouTube, Twitch,#CRLF#SoundCloud, Apple Music, YouTube musikk,#CRLF#Pandora, tidevann og mer gjennom#CRLF#Chrome, Edge, eller Firefox-nettlesere.#CRLF##CRLF#"
+VolumeTooltip1=Få WebNowPlaying utvidelsen#CRLF#for å aktivere kontroll av YouTube, Twitch,#CRLF#SoundCloud, Apple Music, YouTube musikk,#CRLF#Pandora, tidevann og mer gjennom#CRLF#Chrome, Edge, eller Firefox-nettlesere.#CRLF##CRLF#
 VolumeTooltip2=Hent utvidelsen for:
 VolumeTooltip3=Avvise
 
@@ -158,7 +182,13 @@ AMPMDay=I dag
 AMPMNight=I kveld
 
 WeatherNoData=Ingen data funnet
+
+TempSymbol0=F
+TempSymbol1=C
+
+WindScale0=mph
 WindScale1=km/t
+
 
 
 ;-------------------------------------
@@ -169,10 +199,14 @@ WifiItem2=Nettverksinnstillinger
 WifiItem3=Flere alternativer
 WifiItem4=Bluetooth-enheter
 
+WifiBox1A=Ethernet
 
 WifiSub1A=Reparer tilkobling
 WifiSub1B=Utfør hastighetstest
 WifiSub1C=Delingsinnstillinger
+
+
+
 
 ;-------------------------------------
 ;Battery app
@@ -182,6 +216,7 @@ BatteryItem2=Endre strømalternativer
 
 BatteryInfo1=Batteri
 BatteryInfo2=Levetid
+BatteryInfo3=Status
 BatteryInfo4=Kapasitet
 BatteryInfo5=Antall sykluser
 BatteryInfo6=Batterihelse
@@ -215,14 +250,16 @@ CopyItem3=Stor forbokstav
 CopyItem4=Stor Bokstav
 CopyItem5=mOTSATT sTOR bOKSTAV
 CopyItem6=aLtErNaTiNg BoKsTaVeR
+CopyItem7=snake_case
+CopyItem8=kebab-case
 
 ;-------------------------------------
 ;Update app
 
 UpdateItem1=Last ned siste versjon
 
-UpdateItem2.0="[&MeasureAppName[#*CURRENTSECTION*]] er oppdatert"
-UpdateItem2.1="Oppdater [&MeasureAppName[#*CURRENTSECTION*]]"
+UpdateItem2.0=[&MeasureAppName[#*CURRENTSECTION*]] er oppdatert
+UpdateItem2.1=Oppdater [&MeasureAppName[#*CURRENTSECTION*]]
 
 UpdateItem3=Last ned nå
 UpdateItem4=Avvis oppdateringsvarsel
@@ -237,6 +274,13 @@ UpdateSub1C=Ikke varsle meg
 ;Restart window
 
 RestartText1=Restart program for å aktivere endringer
+RestartButtonText1=Restart program
+
+
+;-------------------------------------
+; Update Notification window
+
+
 ;-------------------------------------
 ;Context/Dialog menus
 ;-------------------------------------
@@ -260,12 +304,15 @@ Context2Item2=Mappe innstillinger
 Context2Item1B=Vis Startknapp
 Context2Item2B=Flere alternativer
 
+
 ;-------------------------------------
 ;Apps context menu
 
 Context3Item1=Veksle og omorganiser appene mine
 Context3Item2.2=Oppdatering tilgjengelig
 
+; Community app slot with no app (Droptop_Store). Clicking it opens the community apps store.
+; Community app slot 6-10 without the Supporter version.
 Context3Item3.1=Flytt app mot venstre
 Context3Item3.2=Flytt app mot høyre
 
@@ -286,7 +333,7 @@ FunctionTitle2A=Endrer til kun skrivebord
 FunctionTitle2B=Droptop vil kun vises i skrivebordsmodus.
 
 FunctionTitle3A=Endrer til Vis alltid modus
-FunctionTitle3B="Droptop bar vil bli plassert øverst på skjermen din,#CRLF#tilgjengelig selv når vinduene er maksimerte."
+FunctionTitle3B=Droptop bar vil bli plassert øverst på skjermen din,#CRLF#tilgjengelig selv når vinduene er maksimerte.
 
 FunctionAction1=Avbryt
 FunctionAction2=Kom i gang
@@ -295,10 +342,11 @@ FunctionAction2=Kom i gang
 ;Move Monitor dialog menu
 
 MoveMonitorTitle1=Velg en skjerm nedenfor
-MoveMonitorTitle2="Droptop har oppdaget [#NumberOfMonitors] skjermer"
+MoveMonitorTitle2=Droptop har oppdaget [#NumberOfMonitors] skjermer
 
 MoveMonitorAction0=Avbryt
 MoveMonitorAction1=Bekreft ny plassering
+
 ;-------------------------------------
 ;Settings menu
 ;-------------------------------------
@@ -306,20 +354,39 @@ MoveMonitorAction1=Bekreft ny plassering
 ThemeName1=Standard
 ThemeName2=Farge Match
 ThemeName4=Gjennomsiktig
+ThemeName5=Flat & Solid
+ThemeName6=Cathode
+ThemeName7=Dapill
+ThemeName8=Ubuntu
+ThemeName9=Windows 95
+ThemeName11=Retro
+ThemeName12=ChromeOS
 ThemeName13=Minimalistisk
+ThemeName14=Distro
+ThemeName15=Windows 12
+ThemeName16=Elementary OS
+ThemeName17=Tranquil
 ThemeName18=Makintosh
+ThemeName19=Gameboy
+ThemeName20=Terminal
+ThemeName21=Senja
+ThemeName22=Discord
 
 ThemeName99=Eksempel Mal
 
 ;---
 
+
+
+
 SettingsTimeFormatOption1=Vis sekunder
 SettingsTimeFormatOption2=Vis sekunder
+
 ;-------------------------------------
 ;Startup screen
 ;-------------------------------------
 
-StartP3Title1="Velg hvordan du ønsker at#CRLF#Droptop skal vises på skjermen"
+StartP3Title1=Velg hvordan du ønsker at#CRLF#Droptop skal vises på skjermen
 
 StartP3Option1A=Vis alltid Droptop
 StartP3Option1B=Droptop vil reservere en del av dn skjerm, og være alltid synlig og tilgjengelig øverst på skjermen. (anbefales)
@@ -337,17 +404,25 @@ StartP4Title2=Gmail brukernavn og passord
 StartP4Title3=Denne enheten er en...
 StartP4Title4=Angi værposisjon
 
-StartP4Notes1="Trykk på enter for å angi oppføringen etter å ha skrevet inn.#CRLF##CRLF#* For din sikkerhet trenger Google å ha et unikt passord for tilgang til Gmail. Google vil lage et unikt passord for deg."
+
+StartP4Notes1=Trykk på enter for å angi oppføringen etter å ha skrevet inn.#CRLF##CRLF#* For din sikkerhet trenger Google å ha et unikt passord for tilgang til Gmail. Google vil lage et unikt passord for deg.
 StartP4Notes2=Generer et passord nå
 StartP4Notes3=Lim inn mitt genererte passord
+
+StartP4Weather1=Celsius
 
 ;-------------------------------------
 
 StartP5Title1=Velg en hjem-knapp
 
 
+StartP5Size1=Mini
+StartP5Size2=Standard
+StartP5Size3=XL
+
 
 ;-------------------------------------
+
 
 ;-------------------------------------
 
@@ -355,11 +430,11 @@ StartP6Title1=Velg et starttema
 
 ;-------------------------------------
 
-StartP7Title1="Støtt prosjektet med å oppgrader #CRLF# til supporter versjon"
+StartP7Title1=Støtt prosjektet med å oppgrader #CRLF# til supporter versjon
 
 
 StartP7Notes1=Lås opp i dag:
-StartP7Notes3="Få det bare for $#DroptopSalePrice#"
+StartP7Notes3=Få det bare for $#DroptopSalePrice#
 StartP7Notes4=Bor du utenfor Usa? En automatisk rabatt brukes for å sikre at prisen er proporsjonal med din lokale valuta og levekostnad.
 
 StartP7Button1=Få supporter versjonen
@@ -369,6 +444,7 @@ StartP7Button2=Kanskje senere
 
 StartP8Title1=Alt er klart!
 
+StartP8Button1=Droptop Discord
 StartP8Button2=Fullfør oppsettet
 
 ;-------------------------------------
@@ -388,18 +464,19 @@ TutorialTitle5=Tilgang til dine innstillinger
 TutorialTitle6=Det er det grunnleggende
 
 TutorialContent1=Høyreklikk på app-ikonene ovenfor for å legge til eller fjerne en app fra visningen. Flytte appen på topplinjen, eller få tilgang til innstillinger.
-TutorialContent3="Gi nytt navn til en mappe ved og høyreklikk på en mappe for tilgang til mappe innstillinger. #CRLF##CRLF# Du kan også flytt mapper på verktøylinjen, eller fjerne de helt."
+TutorialContent3=Gi nytt navn til en mappe ved og høyreklikk på en mappe for tilgang til mappe innstillinger. #CRLF##CRLF# Du kan også flytt mapper på verktøylinjen, eller fjerne de helt.
 TutorialContent5=Klikk på Start-knappen for å få tilgang til Droptop innstillingsmenyen slik at du kan konfigurere farge, ugjennomsiktighet, språk, appalternativer og mye mer.
-TutorialContent6="Høyreklikk på en tom plass på linjen for å finne flere alternativer, inkludert størrelsesskalering og skjermvalg. #CRLF##CRLF# Hvis du trenger hjelp, vennligst besøk #hjelpeforumet på Discord for støtte."
+TutorialContent6=Høyreklikk på en tom plass på linjen for å finne flere alternativer, inkludert størrelsesskalering og skjermvalg. #CRLF##CRLF# Hvis du trenger hjelp, vennligst besøk #hjelpeforumet på Discord for støtte.
+
 
 ;-------------------------------------
 ;Update screen
 
-UpdateTitleA="Droptop er oppdatert til versjon #SkinVersion#.#SkinVersionMini#"
+UpdateTitleA=Droptop er oppdatert til versjon #SkinVersion#.#SkinVersionMini#
 UpdateTitleB=Har du betalt for support-versjonen?
 
 UpdateTextA=Se 📣╏kunngjøringskanal på Discord for å lese endringsnotater.
-UpdateTextB="Hjelp å holde Droptop oppdatert ved å betale $#DroptopSalePrice# til Droptop utviklingsteam."
+UpdateTextB=Hjelp å holde Droptop oppdatert ved å betale $#DroptopSalePrice# til Droptop utviklingsteam.
 
 
 ;-------------------------------------
@@ -416,6 +493,8 @@ ErrorButtonTextB=Den er allerede installert
 ;Upgrade screen
 
 UpgradeTitleA=Hei der! Liker du Droptop?
+
+
 
 ;-------------------------------------
 ;New settings menu
@@ -436,10 +515,12 @@ SettingsMain9=Endre språk
 
 ;-------------------------------------
 
+
+
 ;-------------------------------------
 
-SettingsTheme1="Aktiver [#ThemeName[#SettingsMenuIndex]] tema"
-SettingsTheme2="Laget av #CustomThemeAuthor#"
+SettingsTheme1=Aktiver [#ThemeName[#SettingsMenuIndex]] tema
+SettingsTheme2=Laget av #CustomThemeAuthor#
 SettingsTheme3=Skaff deg fellesskapstemer
 SettingsTheme4=Start Tema Builder
 
@@ -483,6 +564,7 @@ SettingsAutohide1=Angi autohide synlig forsinkelse
 SettingsAutohideDelay1=Ingen forsinkelse
 
 
+
 ;-------------------------------------
 
 SettingsMenuOptions1=Mellomklikk på mappeelementer...
@@ -500,6 +582,7 @@ SettingsHotCornerOption2=Vis skrivebordet
 SettingsHotCornerOption3=Vis oppgaver
 SettingsHotCornerOption4=Startmeny
 SettingsHotCornerOption5=Lukk program
+SettingsHotCornerOption6=Widgets
 
 SettingsCenterTopbarOption0=Deaktivert
 SettingsCenterTopbarOption1=5% forskyvning
@@ -518,6 +601,22 @@ SettingsFont5=Endre tekstavstand
 SettingsFont6=Endre knappstørrelse
 
 SettingsFontSelect1=Legg til ny font
+
+SettingsFontSize1=Font size -3
+SettingsFontSize2=Font size -2
+SettingsFontSize3=Font size -1
+SettingsFontSize4=Font size 0
+SettingsFontSize5=Font size +1
+SettingsFontSize6=Font size +2
+SettingsFontSize7=Font size +3
+
+SettingsFontPosition1=Font position -3
+SettingsFontPosition2=Font position -2
+SettingsFontPosition3=Font position -1
+SettingsFontPosition4=Font position 0
+SettingsFontPosition5=Font position +1
+SettingsFontPosition6=Font position +2
+SettingsFontPosition7=Font position +3
 
 SettingsFontWeight1=Tynn
 SettingsFontWeight2=Standard
@@ -585,6 +684,7 @@ SettingsShadows7=Nedtrekksmeny uthevet skygge
 
 ;-------------------------------------
 
+
 ;-------------------------------------
 
 SettingsAdvanced2=Bruk .AHK i stedet for .EXE
@@ -592,10 +692,13 @@ SettingsAdvanced4=Deaktiver DPI-skalering
 
 ;-------------------------------------
 
+
+
 ;-------------------------------------
 
 SettingsOptionsMore3=Hent flere widgets
 
+SettingsOptionsShutdown1.0=Restart Rainmeter
 SettingsOptionsShutdown2.0=Avslutt Droptop
 
 SettingsOptionsShutdown1.1=Restart Rainmeter nå
@@ -612,11 +715,12 @@ SettingsCommunityApps1=Hent samfunnsapper
 SettingsCommunityApps2=Lag ny app
 SettingsCommunityApps3=Del app
 
+
 SettingsCommunityApps2.2=Hvordan lage en app
 
 ;-------------------------------------
 
-SettingsFolderOption1="Endre navn på [#FolderTitle[#SlotFolder[#*SettingsMenuIndex2*]]]"
+SettingsFolderOption1=Endre navn på [#FolderTitle[#SlotFolder[#*SettingsMenuIndex2*]]]
 SettingsFolderOption2=Endre mappeplassering
 SettingsFolderOption3=Sorter etter...
 SettingsFolderOption4=Sorter stigende
@@ -626,6 +730,8 @@ SettingsFolderOption7=Vis systemfiler
 SettingsFolderOption8=Vis skjulte elementer
 SettingsFolderOption9=Vis utvidelser
 SettingsFolderOption10=Vis på topplinjen
+
+
 
 SettingsFolderSort1=Sorter etter navn
 SettingsFolderSort2=Sortert etter type
@@ -680,15 +786,20 @@ SettingsWeather3=Skjul temperatur symbol
 SettingsWeather4=Skjul temperatur
 SettingsWeather5=Vis temperaturbar
 
+
 SettingsBatteryFolder1=Endre ladeikon
 SettingsBatteryFolder2=Batteri Sparer prosent
 SettingsBattery1=Vis batteri prosent
 SettingsBattery2=Bruk farget batterimåler
 SettingsBattery4=Vis batteri informasjon
 
+
+
 SettingsDownloads1=Endre mappeplassering
 
 SettingsRecent1=Filtrer nylige filer
+
+
 
 SettingsNoAppOptions=Ingen tilgjengelige app-alternativer
 
@@ -699,6 +810,7 @@ SettingsSupport2=Oversettere
 SettingsSupport3=Spesiell takk til
 SettingsSupport4=Utviklerverktøy
 SettingsSupport5=Se etter oppdateringer
+SettingsSupport6=Droptop Discord
 SettingsSupport7=Rapporter en feil
 SettingsSupport8=Få hjelp på nett
 SettingsSupport9=Prøv Droptop public beta
@@ -721,14 +833,22 @@ SettingsUpdateText4=Få supporter versjonen
 
 gamesfol2=Kampanje
 gamesfol3=Uformell
+gamesfol4=Indie
 gamesfol5=Lokal flerspiller
 gamesfol6=Online flerspiller
 gamesfol7=Simulering
 gamesfol8=Sport & racing
 gamesfol9=Virtuell virkelighet
+gamescamfol1=Action
 gamescamfol2=Skrekk
 gamescamfol3=Avslappet
+gamescamfol4=RPG
 gamescamfol5=Overlevelse
+gameslocfol1=Co-op
+gameslocfol2=Party
+gameslocfol3=Versus
+gamesonlfol1=Battle Royale
+gamesonlfol2=MMO
 gamesonlfol3=Skytespill
 gamesonlfol4=Strategi
 
@@ -749,6 +869,7 @@ podcastsfol7=Talkshow
 bookmarksfol1=Nyheter og medier
 bookmarksfol2=Online verktøy
 bookmarksfol3=Spotify Podcaster
+bookmarksfol4=Shopping
 
 advanced1=Kommando ledetekst
 advanced2=Enhetsbehandler
@@ -760,6 +881,7 @@ advanced7=Oppstartsprogram
 advanced8=Lagringsplass
 advanced9=Systemkonfigurasjon
 advanced10=Windows brannmur
+advanced11=Windows PowerShell
 advanced12=Windows tjenester
 
 controlfol1=Avansert innstillinger
@@ -774,3 +896,7 @@ control8=Systeminformasjon
 control9=Oppgavebehandler
 control10=Avinstaller et program
 control11=Brukerkontoer
+; Windows Defender exclusion (startup wizard page and Options > Advanced)
+
+; App Builder window
+

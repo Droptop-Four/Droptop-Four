@@ -1,8 +1,18 @@
 [Variables]
-; Only the values that differ from en-US.inc are listed here. Every other key falls back to en-US (see the @IncludeLanguageBase line next to each @IncludeLanguage).
+
 
 FolderName1=التطبيقات
 FolderName2=الألعاب
+FolderName3=🔗
+FolderName4=🔘
+FolderName5=👤
+FolderName6=➕
+FolderName7=🧱
+FolderName8=🕹
+FolderName9=✨
+FolderName10=🍰
+FolderName11=🎵
+FolderName12=📣
 
 FolderAltTitle1=ملف
 FolderAltTitle2=تعديل
@@ -60,6 +70,9 @@ SayPowershell=الرجاء قبول أذونات برنامج PowerShell
 
 KeyboardLayoutTip=اضغط على Alt+Shift أو Win+Space لتغيير تخطيط لوحة المفاتيح
 
+
+
+
 NotificationCopy=...تم النسخ إلى الحافظة
 NotificationPlaying=:قيد التشغيل الان
 NotificationMail=:بريد جديد
@@ -73,6 +86,9 @@ PopupMenuFolders1=افتح موقع المجلد
 PopupMenuFolders2=حدث المجلد
 PopupMenuFolders3=إعادة تسمية وتغيير الرمز
 PopupMenuFolders4=قائمة السياق
+PopupMenuFolders5.0=تثبيت في الأعلى
+PopupMenuFolders5.1=إزالة التثبيت
+
 ;-------------------------------------
 ;Apps
 ;-------------------------------------
@@ -81,6 +97,7 @@ AppMenu=مستكشف الملفات
 
 AppName1=منظم اسطح المكتب
 AppName2=الوقت
+AppName3=Gmail
 AppName4=المنبه
 AppName5=الصوت والتشغيل
 AppName6=الطقس
@@ -90,6 +107,16 @@ AppName9=التنزيلات
 AppName10=المهام
 AppName11=الحافظة
 AppName12=درج التطبيقات
+AppName13=#CustomAppID1#
+AppName14=#CustomAppID2#
+AppName15=#CustomAppID3#
+AppName16=#CustomAppID4#
+AppName17=#CustomAppID5#
+AppName18=#CustomAppID6#
+AppName19=#CustomAppID7#
+AppName20=#CustomAppID8#
+AppName21=#CustomAppID9#
+AppName22=#CustomAppID10#
 
 ;-------------------------------------
 ;Home app
@@ -100,7 +127,7 @@ HomeItem2=...قفل
 HomeItem3=...وضع السكون
 HomeItem4=...إعادة تشغيل
 HomeItem5=...اطفاء
-HomeItem6="...#USER# تسجيل الخروج"
+HomeItem6=...#USER# تسجيل الخروج
 
 PowerMenu1=قفل
 PowerMenu2=وضع السكون
@@ -135,10 +162,10 @@ TimeItem3=افتح ساعة مايكروسوفت
 ;-------------------------------------
 ;Mail app
 
-MailItem1="#GmailUsername# الوارد"
+MailItem1=#GmailUsername# الوارد
 
 MailItem10=%1 رسائل جديدة
-MailItem11="#MailAuthor6# من"
+MailItem11=#MailAuthor6# من
 
 MailError1=لم يتم تعيين عنوان بريد إلكتروني
 
@@ -153,9 +180,9 @@ AlarmItem4=مؤقت تركيز بومودورو
 AlarmSub1A=نغمة المنبه
 
 AlarmSub3A=معطل
-AlarmSub3B="دقائق [#PomoMinutes[#*CURRENTSECTION*]]"
+AlarmSub3B=دقائق [#PomoMinutes[#*CURRENTSECTION*]]
 
-AlarmNotification="منبه [#*AlarmHour*]:[#*AlarmMinute*] يرن"
+AlarmNotification=منبه [#*AlarmHour*]:[#*AlarmMinute*] يرن
 
 ;-------------------------------------
 ;Volume app
@@ -165,7 +192,7 @@ VolumeBox1A=لا شيء يتم تشغيله الان
 VolumeBox1B=لا يوجد فنان
 
 
-VolumeTooltip1="WebNowPlaying احصل على إضافة لتتمكن #CRLF#YouTube و Twitch و SoundCloud من التحكم في#CRLF#Apple Music و YouTube Music و Pandora و#CRLF#من خلال متصفحات الويب Spotify و Tidal و#CRLF#.Chrome أو Edge أو Firefox#CRLF#"
+VolumeTooltip1=WebNowPlaying احصل على إضافة لتتمكن #CRLF#YouTube و Twitch و SoundCloud من التحكم في#CRLF#Apple Music و YouTube Music و Pandora و#CRLF#من خلال متصفحات الويب Spotify و Tidal و#CRLF#.Chrome أو Edge أو Firefox#CRLF#
 VolumeTooltip2=: احصل على الاضافة لـ
 VolumeTooltip3=تجاهل
 
@@ -186,8 +213,10 @@ WeatherNoData=لم يتم العثور على بيانات
 
 TempSymbol0=ف
 TempSymbol1=س
+
 WindScale0=م/س
 WindScale1=كم/س
+
 
 
 ;-------------------------------------
@@ -197,6 +226,8 @@ WifiItem1=اتصل بشبكة
 WifiItem2=اعدادات الشبكة
 WifiItem3=المزيد من الخيارات
 WifiItem4=أجهزة البلوتوث
+
+WifiBox1A=Ethernet
 
 WifiSub1A=أصلح الاتصال
 WifiSub1B=اختبر السرعة
@@ -245,13 +276,22 @@ RecentSub1A=امسح التصفية
 ;-------------------------------------
 ;Paperclip app
 
+CopyItem1=lower case
+CopyItem2=UPPER CASE
+CopyItem3=Sentence case
+CopyItem4=Capitalized Case
+CopyItem5=oPPOSITE cASE
+CopyItem6=aLtErNaTiNg CaSe
+CopyItem7=snake_case
+CopyItem8=kebab-case
+
 ;-------------------------------------
 ;Update app
 
 UpdateItem1=تحميل أحدث إصدار
 
-UpdateItem2.0="لديك أحدث اصدار من [&MeasureAppName[#*CURRENTSECTION*]]"
-UpdateItem2.1="حدث  [&MeasureAppName[#*CURRENTSECTION*]]"
+UpdateItem2.0=لديك أحدث اصدار من [&MeasureAppName[#*CURRENTSECTION*]]
+UpdateItem2.1=حدث  [&MeasureAppName[#*CURRENTSECTION*]]
 
 UpdateItem3=تحميل الآن
 UpdateItem4=اغلاق إشعار التحديث
@@ -268,11 +308,13 @@ UpdateSub1C=لا تنبهني
 RestartText1=.يحتاج  التطبيق إلى إعادة التشغيل لتطبيق التغييرات الخاصة بك 
 RestartButtonText1=اعد تشغيل التطبيق
 
+
 ;-------------------------------------
 ; Update Notification window
 
 UpdateText1=قد يلزم إغلاق Droptop قبل تثبيت التحديث
 UpdateButtonText1=اخرج الآن
+
 ;-------------------------------------
 ;Context/Dialog menus
 ;-------------------------------------
@@ -307,6 +349,8 @@ Context3Item1=تبديل وإعادة ترتيب التطبيقات
 Context3Item2.0=[MeasureAppName0] الخيارات
 Context3Item2.2=هناك تحديث متاح
 
+; Community app slot with no app (Droptop_Store). Clicking it opens the community apps store.
+; Community app slot 6-10 without the Supporter version.
 Context3Item3.1=انقل التطبيق إلى اليسار
 Context3Item3.2=انقل التطبيق إلى اليمين
 
@@ -321,13 +365,13 @@ FunctionTitle1=إخفاء تلقائي
 FunctionTitle2=على سطح المكتب فقط
 
 FunctionTitle1A=تحويل لوضع الإخفاء التلقائي
-FunctionTitle1B=".سيظهر دروب توب عندما يلمس المؤشر الجزء العلوي من الشاشة ، ويختفي عند عدم الحاجة إليه"
+FunctionTitle1B=.سيظهر دروب توب عندما يلمس المؤشر الجزء العلوي من الشاشة ، ويختفي عند عدم الحاجة إليه
 
 FunctionTitle2A=التبديل إلى وضع سطح المكتب فقط
 FunctionTitle2B=سيظهر دروب توب على سطح المكتب فقط.
 
 FunctionTitle3A=التبديل إلى وضع العرض دائمًا
-FunctionTitle3B=".سيتم تثبيت شريط دروب توب في الجزء العلوي من شاشتك ، #CRLF#ويمكن الوصول إليه حتى عند تكبير النوافذ"
+FunctionTitle3B=.سيتم تثبيت شريط دروب توب في الجزء العلوي من شاشتك ، #CRLF#ويمكن الوصول إليه حتى عند تكبير النوافذ
 
 FunctionAction1=إلغاء
 FunctionAction2=طبق التغييرات
@@ -336,23 +380,36 @@ FunctionAction2=طبق التغييرات
 ;Move Monitor dialog menu
 
 MoveMonitorTitle1=حدد شاشة العرض
-MoveMonitorTitle2="دروب توب اكتشف [#NumberOfMonitors] أجهزة عرض"
+MoveMonitorTitle2=دروب توب اكتشف [#NumberOfMonitors] أجهزة عرض
 
 MoveMonitorAction0=إلغاء
 MoveMonitorAction1=تأكيد المكان الجديد
+
 ;-------------------------------------
 ;Settings menu
 ;-------------------------------------
 
 ThemeName1=الافتراضي
 ThemeName2=تطابق الألوان
+ThemeName3=MacOS Sequoia
 ThemeName4=شفاف
 ThemeName5=مسطحة وصلبة
+ThemeName6=Cathode
+ThemeName7=Dapill
+ThemeName8=Ubuntu
 ThemeName9=ويندوز 95
+ThemeName10=iPadOS 26
 ThemeName11=ريترو
+ThemeName12=ChromeOS
 ThemeName13=الحد الأدنى
+ThemeName14=Distro
 ThemeName15=ويندوز 12
+ThemeName16=Elementary OS
 ThemeName17=هادئ
+ThemeName18=Macintosh
+ThemeName19=Gameboy
+ThemeName20=Terminal
+ThemeName21=Senja
 ThemeName22=ديسكورد
 
 ThemeName99=قالب نموذجي
@@ -361,15 +418,19 @@ ThemeName99=قالب نموذجي
 
 SettingsTimeFormat10A=تنسيق مخصص
 
+SettingsTimeFormat10B=[#*UserTimeFormat*]
+
+
 SettingsTimeFormatOption1=أظهر الثواني
 SettingsTimeFormatOption2=أظهر شريط الثواني
+
 ;-------------------------------------
 ;Startup screen
 ;-------------------------------------
 
-StartP3Title1="اختر الطريقة التي تريد أن يظهر#CRLF#بها دروب توب على شاشتك"
+StartP3Title1=اختر الطريقة التي تريد أن يظهر#CRLF#بها دروب توب على شاشتك
 
-StartP3Option1A=اعرض دروب توب دائمًا
+StartP3Option1A=أظهر دروب توب دائمًا
 StartP3Option1B=سيحتفظ تطبيق دروب توب بجزء من مساحة شاشتك ، وسيكون دائمًا مرئيًا ويمكن الوصول إليه في الجزء العلوي من الشاشة. (موصى به)
 
 StartP3Option2A=إخفاء تلقائي
@@ -385,9 +446,9 @@ StartP4Title2=اسم مستخدم وكلمة مرور Gmail
 StartP4Title3= ...هذا الجهاز هو
 StartP4Title4=ادخل الموقع من اجل الطقس
 
-SayPressEnter="اضغط على مفتاح الإدخال بعد الكتابة للتأكيد."
+SayPressEnter=اضغط على مفتاح الإدخال بعد الكتابة للتأكيد.
 
-StartP4Notes1="اضغط على مفتاح الإدخال بعد الكتابة. #CRLF##CRLF# * من أجل أمانك ، تتطلب Google كلمة مرور فريدة للوصول إلى Gmail. ستقوم Google بإنشاء كلمة مرور فريدة لك."
+StartP4Notes1=اضغط على مفتاح الإدخال بعد الكتابة. #CRLF##CRLF# * من أجل أمانك ، تتطلب Google كلمة مرور فريدة للوصول إلى Gmail. ستقوم Google بإنشاء كلمة مرور فريدة لك.
 StartP4Notes2=قم بإنشاء كلمة مرور الآن
 StartP4Notes3=ألصق كلمة المرور التي تم إنشاؤها
 
@@ -414,13 +475,13 @@ StartP6Title1=اختر سمة البداية
 
 ;-------------------------------------
 
-StartP7Title1="ادعم هذا المشروع #CRLF#بالترقية إلى إصدار الداعم"
+StartP7Title1=ادعم هذا المشروع #CRLF#بالترقية إلى إصدار الداعم
 
 StartP7Credit4=الإضافات
 
 StartP7Notes1=: افتح اليوم
-StartP7Notes2="6🠘 مجلدات إضافية #CRLF# 🠘 18 سمة إضافية #CRLF# 🠘 الأيقونة الرئيسة الخاص بك #CRLF# 🠘 تحديثات وميزات جديدة"
-StartP7Notes3="احصل عليه مقابل #DroptopSalePrice# دولارات أمريكية"
+StartP7Notes2=6🠘 مجلدات إضافية #CRLF# 🠘 18 سمة إضافية #CRLF# 🠘 الأيقونة الرئيسة الخاص بك #CRLF# 🠘 تحديثات وميزات جديدة
+StartP7Notes3=احصل عليه مقابل #DroptopSalePrice# دولارات أمريكية
 StartP7Notes4=هل تعيش خارج الولايات المتحدة؟ يتم تطبيق خصم تلقائي لضمان تناسب السعر مع العملة المحلية وتكلفة المعيشة.
 
 StartP7Button1=احصل على إصدار الداعم
@@ -450,23 +511,23 @@ TutorialTitle5=الوصول إلى إعداداتك
 TutorialTitle6=هذه هي الأساسيات
 
 TutorialContent1=انقر بزر الماوس الأيمن على أيقونات التطبيقات أعلاه لإضافة تطبيق أو إزالته من العرض، أو تغيير موضع التطبيق على الشريط العلوي، أو للوصول إلى الخيارات المتاحة لهذا التطبيق.
-TutorialContent2=اسحب وأفلت الاختصارات داخل مجلد بالنقر بزر الماوس الأيمن على عنوانه واختيار "فتح موقع المجلد"، ومن هناك يمكنك إجراء أي تغييرات تريدها.
-TutorialContent3="أعد تسمية أي مجلد عن طريق النقر بزر الماوس الأيمن على أي مجلد للوصول إلى إعدادات هذا المجلد.#CRLF##CRLF#يمكنك أيضًا تغيير موضع المجلدات على الشريط العلوي، أو تعطيلها بالكامل."
+TutorialContent2=اسحب وأفلت الاختصارات داخل مجلد بالنقر بزر الماوس الأيمن على عنوانه واختيار فتح موقع المجلد، ومن هناك يمكنك إجراء أي تغييرات تريدها.
+TutorialContent3=أعد تسمية أي مجلد عن طريق النقر بزر الماوس الأيمن على أي مجلد للوصول إلى إعدادات هذا المجلد.#CRLF##CRLF#يمكنك أيضًا تغيير موضع المجلدات على الشريط العلوي، أو تعطيلها بالكامل.
 TutorialContent4=اختر الأيقونة الرئيسة في الإعدادات. قم بالترقية إلى إصدار الداعم لاستخدام الأيقونة الخاص بك!
 TutorialContent5=انقر بزر الماوس الأيمن على زر الصفحة الرئيسة للاختيار من قائمة الأيقونات المتاحة ، ويمكنك الاختيار من 300 أيقونة رئيسية من خلال الترقية إلى إصدار الداعم.
-TutorialContent6=".انقر بزر الماوس الأيمن فوق مساحة فارغة على الشريط للعثور على المزيد من الخيارات ، بما في ذلك قياس الحجم واختيار الشاشة#CRLF##CRLF#إذا كنت بحاجة إلى مساعدة، يرجى زيارة #help-forum على ديسكورد للحصول على الدعم."
+TutorialContent6=.انقر بزر الماوس الأيمن فوق مساحة فارغة على الشريط للعثور على المزيد من الخيارات ، بما في ذلك قياس الحجم واختيار الشاشة#CRLF##CRLF#إذا كنت بحاجة إلى مساعدة، يرجى زيارة #help-forum على ديسكورد للحصول على الدعم.
 
 TipTitle2=تغيير إعدادات التطبيق
-TipContent2="انقر على أحد التطبيقات لتبديله أو تغيير موضعه. استخدم أزرار الأسهم لتحريك التطبيق إلى اليسار أو اليمين.#CRLF##CRLF#انقر بزر الماوس الأيمن على التطبيق للوصول إلى المزيد من الخيارات، مثل الفواصل وأنماط الأيقونات."
+TipContent2=انقر على أحد التطبيقات لتبديله أو تغيير موضعه. استخدم أزرار الأسهم لتحريك التطبيق إلى اليسار أو اليمين.#CRLF##CRLF#انقر بزر الماوس الأيمن على التطبيق للوصول إلى المزيد من الخيارات، مثل الفواصل وأنماط الأيقونات.
 
 ;-------------------------------------
 ;Update screen
 
-UpdateTitleA="تم التحديث إلى الإصدار #SkinVersion#.#SkinVersionMini#"
+UpdateTitleA=تم التحديث إلى الإصدار #SkinVersion#.#SkinVersionMini#
 UpdateTitleB=هل دفعت مقابل إصدار الداعم؟
 
 UpdateTextA=.شاهد قناة 📣╏الإعلانات على ديسكورد لقراءة ملاحظات التغيير
-UpdateTextB=". ساعد في إبقاء دروب توب محدثًا عن طريق دفع $#DroptopSalePrice# لفريق تطوير"
+UpdateTextB=. ساعد في إبقاء دروب توب محدثًا عن طريق دفع $#DroptopSalePrice# لفريق تطوير
 
 
 ;-------------------------------------
@@ -484,9 +545,9 @@ ErrorButtonTextB=تم تثبيته مسبقاً
 
 UpgradeTitleA=مرحبًا! هل تستمتع بدروب توب؟
 
-UpgradeTextA="احصل على دروب توب: إصدار الداعم ب $#DroptopSaleDiscount# دولار فقط باستخدام رمز الخصم: #DISCOUNTCODE#. العرض صالح لفترة محدودة فقط."
+UpgradeTextA=احصل على دروب توب: إصدار الداعم ب $#DroptopSaleDiscount# دولار فقط باستخدام رمز الخصم: #DISCOUNTCODE#. العرض صالح لفترة محدودة فقط.
 
-UpgradeButtonText="احصل عليه مقابل $#DroptopSaleDiscount#  (خصم #DroptopSalePercent#٪!)"
+UpgradeButtonText=احصل عليه مقابل $#DroptopSaleDiscount#  (خصم #DroptopSalePercent#٪!)
 
 ;-------------------------------------
 ;New settings menu
@@ -521,8 +582,8 @@ SetHomeCategory6=رموز
 
 ;-------------------------------------
 
-SettingsTheme1="تفعيل سمة [#ThemeName[#SettingsMenuIndex]]"
-SettingsTheme2="#CustomThemeAuthor# تم إنشاؤه بواسطة"
+SettingsTheme1=تفعيل سمة [#ThemeName[#SettingsMenuIndex]]
+SettingsTheme2=#CustomThemeAuthor# تم إنشاؤه بواسطة
 SettingsTheme3=احصل على سمات إضافية
 SettingsTheme4=تشغيل منشئ السمات
 
@@ -558,7 +619,7 @@ SettingsOptions12=انتقل إلى شاشة أخرى
 
 ;-------------------------------------
 
-SettingsChangeMode1=اعرض دروب توب دائمًا
+SettingsChangeMode1=أظهر دروب توب دائمًا
 SettingsChangeMode2=إخفاء الشريط في وضع الجهاز اللوحي
 
 ;-------------------------------------
@@ -751,9 +812,10 @@ SettingsCommunityApps2.2=كيفية إنشاء تطبيق
 
 ;-------------------------------------
 
-SettingsFolderOption1="[#FolderTitle[#SlotFolder[#*SettingsMenuIndex2*]]] إعادة تسمية"
+SettingsFolderOption1=[#FolderTitle[#SlotFolder[#*SettingsMenuIndex2*]]] إعادة تسمية
 SettingsFolderOption2=تغيير موقع المجلد
 SettingsFolderOption3=... رتب حسب
+SettingsFolderOption3B=تخطيط الاختصارات
 SettingsFolderOption4=رتب تصاعدي
 SettingsFolderOption5=أظهر الملفات
 SettingsFolderOption6=أظهر المجلدات
@@ -761,6 +823,13 @@ SettingsFolderOption7=أظهر ملفات النظام
 SettingsFolderOption8=أظهر العناصر المخفية
 SettingsFolderOption9=أظهر الامتدادات
 SettingsFolderOption10=أظهر في الشريط العلوي
+
+SettingsAppGridCount1=صفوف الشبكة 3
+SettingsAppGridCount2=صفوف الشبكة 4
+SettingsAppGridCount3=صفوف الشبكة 5
+
+SettingsAppGrid1=عرض كشبكة تطبيقات
+SettingsAppGrid2=عرض أسماء المجلد دائما
 
 SettingsFolderSort1=رتب حسب الاسم
 SettingsFolderSort2=رتب حسب النوع
@@ -784,6 +853,7 @@ SettingsTime5=أظهر الأحداث على التقويم
 SettingsTime6=ابدأ الأسبوع يوم الإثنين
 SettingsTime7=استخدم الأصفار الأولية عند عرض الوقت
 SettingsTime8=يفتح التطبيق مركز الإشعارات
+SettingsTime9=فرض ساعة وسطية معتمة
 
 SettingsMail1=وضع اسم المستخدم وكلمة المرور
 SettingsMail2=أظهر عدد البريد غير المقروء
@@ -828,6 +898,7 @@ SettingsBattery4=أظهر معلومات البطارية
 
 SettingsWifi1=تغيير النص المعروض
 
+SettingsWifi1A=SSID
 SettingsWifi1C=لا شيء
 
 SettingsDownloads1=تغيير موقع مجلد التنزيلات
@@ -941,3 +1012,7 @@ control8=معلومات النظام
 control9=مدير المهام
 control10=إزالة تثبيت التطبيق
 control11=حسابات المستخدم
+; Windows Defender exclusion (startup wizard page and Options > Advanced)
+
+; App Builder window
+

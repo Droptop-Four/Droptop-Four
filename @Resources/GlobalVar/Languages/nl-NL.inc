@@ -1,22 +1,37 @@
 [Variables]
-; Only the values that differ from en-US.inc are listed here. Every other key falls back to en-US (see the @IncludeLanguageBase line next to each @IncludeLanguage).
 
+
+FolderName1=Apps
 FolderName2=Spellen
+FolderName4=🔘
+FolderName5=👤
+FolderName6=➕
+FolderName7=🧱
+FolderName8=🕹
+FolderName9=✨
+FolderName10=🍰
+FolderName11=🎵
+FolderName12=📣
 
 FolderAltTitle1=Bestand
 FolderAltTitle2=Bewerken
 FolderAltTitle3=Weergave
 FolderAltTitle4=Ga
 FolderAltTitle5=Venster
+FolderAltTitle6=Help
 
 Month1=Januari
 Month2=Februari
 Month3=Maart
+Month4=April
 Month5=Mei
 Month6=Juni
 Month7=Juli
 Month8=Augustus
+Month9=September
 Month10=Oktober
+Month11=November
+Month12=December
 
 
 Day0=Zondag
@@ -38,7 +53,9 @@ Day7Shorthand=Za
 TimeMin=Minuten
 TimeHr=Uren
 TimeDay=Dagen
+TimeSecShorthand=Sec
 
+TimeMinShorthand=Min
 TimeHrShorthand=Uur
 TimeDayShorthand=Dag
 
@@ -48,6 +65,10 @@ SayDisabled=Uitgeschakeld
 SayNoData=Geen gegevens
 SayPictureInPicture=Picture in Picture
 SayConnectionError=Fout met verbinding van server
+
+
+
+
 
 NotificationCopy=gekopieerd naar het klembord…
 NotificationPlaying=Nu aan het spelen:
@@ -61,6 +82,8 @@ FoldersItem0B=Deze map is leeg...
 PopupMenuFolders1=Map locatie openen
 PopupMenuFolders2=Map verversen
 PopupMenuFolders3=Hernoem & Verander icoon
+PopupMenuFolders4=Context menu
+
 ;-------------------------------------
 ;Apps
 ;-------------------------------------
@@ -70,7 +93,19 @@ AppMenu=Verkenner
 AppName1=Bureaubladen
 AppName2=Tijd
 AppName6=Weer
+AppName9=Downloads
+AppName11=Paperclip
 AppName12=App lade
+AppName13=#CustomAppID1#
+AppName14=#CustomAppID2#
+AppName15=#CustomAppID3#
+AppName16=#CustomAppID4#
+AppName17=#CustomAppID5#
+AppName18=#CustomAppID6#
+AppName19=#CustomAppID7#
+AppName20=#CustomAppID8#
+AppName21=#CustomAppID9#
+AppName22=#CustomAppID10#
 
 ;-------------------------------------
 ;Home app
@@ -81,7 +116,7 @@ HomeItem2=Vergrendelen...
 HomeItem3=Slaapstand...
 HomeItem4=Opnieuw opstarten...
 HomeItem5=Afsluiten...
-HomeItem6="#USER# afmelden..."
+HomeItem6=#USER# afmelden...
 
 PowerMenu1=Vergrendelen
 PowerMenu2=Slaapstand
@@ -116,9 +151,10 @@ TimeItem3=Open Microsoft Klok
 ;-------------------------------------
 ;Mail app
 
+MailItem1=#GmailUsername# Inbox
 
 MailItem10=Nog %1 berichten
-MailItem11="Van #MailAuthor6# en meer..."
+MailItem11=Van #MailAuthor6# en meer...
 
 MailError1=Geen e-mailadres ingesteld
 
@@ -128,13 +164,14 @@ MailError1=Geen e-mailadres ingesteld
 AlarmItem1=Zet alarm aan/uit
 AlarmItem2=Verander alarmgeluid
 AlarmItem3=Weekdagen instellen
+AlarmItem4=Pomodoro focus timer
 
 AlarmSub1A=Alarm beltoon
 
 AlarmSub3A=Uitgeschakeld
-AlarmSub3B="[#PomoMinutes[#*CURRENTSECTION*]] minuten"
+AlarmSub3B=[#PomoMinutes[#*CURRENTSECTION*]] minuten
 
-AlarmNotification="Je [#*AlarmHour*]:[#*AlarmMinute*] alarm gaat af"
+AlarmNotification=Je [#*AlarmHour*]:[#*AlarmMinute*] alarm gaat af
 
 ;-------------------------------------
 ;Volume app
@@ -144,7 +181,7 @@ VolumeBox1A=Er wordt nu niets afgespeeld
 VolumeBox1B=Geen artiest
 
 
-VolumeTooltip1="Download de WebNowPlaying-browserextensie om#CRLF#YouTube, Twitch, SoundCloud, Apple Music,#CRLF#YouTube Music, Pandora, Spotify, en Tidal#CRLF#via Chrome, Edge, of Firefox te#CRLF#kunnen besturen.#CRLF##CRLF#"
+VolumeTooltip1=Download de WebNowPlaying-browserextensie om#CRLF#YouTube, Twitch, SoundCloud, Apple Music,#CRLF#YouTube Music, Pandora, Spotify, en Tidal#CRLF#via Chrome, Edge, of Firefox te#CRLF#kunnen besturen.#CRLF##CRLF#
 VolumeTooltip2=Download de extensie voor:
 VolumeTooltip3=Negeren
 
@@ -162,8 +199,13 @@ AMPMDay=Vandaag
 AMPMNight=Vanavond
 
 WeatherNoData=Geen gegevens beschikbaar
+
+TempSymbol0=F
+TempSymbol1=C
+
 WindScale0=m/u
 WindScale1=km/u
+
 
 
 ;-------------------------------------
@@ -174,10 +216,14 @@ WifiItem2=Netwerkinstellingen
 WifiItem3=Meer opties
 WifiItem4=Bluetooth apparaten
 
+WifiBox1A=Ethernet
 
 WifiSub1A=Verbindingsproblemen oplossen
 WifiSub1B=Voer snelheidstest uit
 WifiSub1C=Deel instellingen
+
+
+
 
 ;-------------------------------------
 ;Battery app
@@ -187,6 +233,7 @@ BatteryItem2=Energieopties wijzigen
 
 BatteryInfo1=Batterij
 BatteryInfo2=Levensduur
+BatteryInfo3=Status
 BatteryInfo4=Capaciteit
 BatteryInfo5=Cyclustelling
 BatteryInfo6=Batterijconditie
@@ -216,13 +263,20 @@ RecentSub1A=Filter wissen
 
 CopyItem1=kleine letters
 CopyItem2=HOOFDLETTERS
+CopyItem3=Sentence case
+CopyItem4=Capitalized Case
+CopyItem5=oPPOSITE cASE
+CopyItem6=aLtErNaTiNg CaSe
+CopyItem7=snake_case
+CopyItem8=kebab-case
 
 ;-------------------------------------
 ;Update app
 
 UpdateItem1=Download de nieuwste versie
 
-UpdateItem2.0="[&MeasureAppName[#*CURRENTSECTION*]] is bijgewerkt"
+UpdateItem2.0=[&MeasureAppName[#*CURRENTSECTION*]] is bijgewerkt
+UpdateItem2.1=Update [&MeasureAppName[#*CURRENTSECTION*]]
 
 UpdateItem3=Nu downloaden
 UpdateItem4=Negeer update notificatie
@@ -238,6 +292,12 @@ UpdateSub1C=Waarschuw mij niet
 
 RestartText1=Het programma moet opnieuw opstarten om uw wijzigingen toe te passen
 RestartButtonText1=Programma herstarten
+
+
+;-------------------------------------
+; Update Notification window
+
+
 ;-------------------------------------
 ;Context/Dialog menus
 ;-------------------------------------
@@ -271,6 +331,8 @@ Context3Item1=Mijn apps in-/uitschakelen en opnieuw rangschikken
 Context3Item2.0=[MeasureAppName0] opties
 Context3Item2.2=Update beschikbaar
 
+; Community app slot with no app (Droptop_Store). Clicking it opens the community apps store.
+; Community app slot 6-10 without the Supporter version.
 Context3Item3.1=App naar links verplaatsen
 Context3Item3.2=App naar rechts verplaatsen
 
@@ -285,13 +347,13 @@ FunctionTitle1=Automatisch verbergen
 FunctionTitle2=Alleen op bureaublad
 
 FunctionTitle1A=Automatisch verbergen-modus aanzetten
-FunctionTitle1B="Droptop verschijnt wanneer de cursor de bovenste pixel#CRLF#van het scherm raakt en verdwijnt wanneer hij niet gebruikt wordt."
+FunctionTitle1B=Droptop verschijnt wanneer de cursor de bovenste pixel#CRLF#van het scherm raakt en verdwijnt wanneer hij niet gebruikt wordt.
 
 FunctionTitle2A=Alleen bureaublad-modus aanzetten
 FunctionTitle2B=Droptop verschijnt alleen op het bureaublad.
 
 FunctionTitle3A=Altijd zichtbaar-modus aanzetten
-FunctionTitle3B="De Droptop-balk blijft aan de bovenkant van het scherm,#CRLF#zelfs wanneer er vensters zijn gemaximaliseerd."
+FunctionTitle3B=De Droptop-balk blijft aan de bovenkant van het scherm,#CRLF#zelfs wanneer er vensters zijn gemaximaliseerd.
 
 FunctionAction1=Annuleren
 FunctionAction2=Toepassen
@@ -300,10 +362,11 @@ FunctionAction2=Toepassen
 ;Move Monitor dialog menu
 
 MoveMonitorTitle1=Selecteer hieronder een beeldscherm
-MoveMonitorTitle2="Droptop heeft [#NumberOfMonitors] monitors gedetecteerd"
+MoveMonitorTitle2=Droptop heeft [#NumberOfMonitors] monitors gedetecteerd
 
 MoveMonitorAction0=Annuleren
 MoveMonitorAction1=Bevestig nieuwe locatie
+
 ;-------------------------------------
 ;Settings menu
 ;-------------------------------------
@@ -313,28 +376,46 @@ ThemeName2=Adaptieve kleur
 ThemeName4=Transparant
 ThemeName5=Vlak & Effen
 ThemeName6=Kathode
+ThemeName7=Dapill
+ThemeName8=Ubuntu
+ThemeName9=Windows 95
+ThemeName11=Retro
+ThemeName12=ChromeOS
+ThemeName13=Minimalist
+ThemeName14=Distro
+ThemeName15=Windows 12
+ThemeName16=Elementary OS
 ThemeName17=Rustig
+ThemeName18=Macintosh
+ThemeName19=Gameboy
+ThemeName20=Terminal
+ThemeName21=Senja
+ThemeName22=Discord
 
 ThemeName99=Voorbeeld template
 
 ;---
 
+
+
+
 SettingsTimeFormatOption1=Toon seconden tekst
 SettingsTimeFormatOption2=Toon seconden balk
+
 ;-------------------------------------
 ;Startup screen
 ;-------------------------------------
 
-StartP3Title1="Kies hoe je Droptop op#CRLF#het scherm wilt hebben"
+StartP3Title1=Kies hoe je Droptop op#CRLF#het scherm wilt hebben
 
 StartP3Option1A=Droptop altijd laten zien
 StartP3Option1B=Droptop is altijd zichtbaar bovenaan het scherm. (Aanbevolen)
 
 StartP3Option2A=Automatisch verbergen
-StartP3Option2B="Droptop verschijnt wanneer de cursor naar de bovenkant van het scherm wordt verplaatst en verdwijnt wanneer hij#CRLF#niet gebruikt wordt."
+StartP3Option2B=Droptop verschijnt wanneer de cursor naar de bovenkant van het scherm wordt verplaatst en verdwijnt wanneer hij#CRLF#niet gebruikt wordt.
 
 StartP3Option3A=Alleen op bureaublad
-StartP3Option3B="Droptop is alleen zichtbaar#CRLF#op het bureaublad."
+StartP3Option3B=Droptop is alleen zichtbaar#CRLF#op het bureaublad.
 
 ;-------------------------------------
 
@@ -343,7 +424,8 @@ StartP4Title2=Gmail-gebruikersnaam & -wachtwoord
 StartP4Title3=Dit apparaat is een...
 StartP4Title4=Voer je locatie in
 
-StartP4Notes1="Druk op enter om uw invoer in te stellen na typen.#CRLF##CRLF#* Voor uw veiligheid heeft Google een uniek wachtwoord nodig voor Gmail-toegang. Google maakt een uniek wachtwoord voor u."
+
+StartP4Notes1=Druk op enter om uw invoer in te stellen na typen.#CRLF##CRLF#* Voor uw veiligheid heeft Google een uniek wachtwoord nodig voor Gmail-toegang. Google maakt een uniek wachtwoord voor u.
 StartP4Notes2=Wachtwoord genereren
 StartP4Notes3=Plak mijn gegenereerde wachtwoord
 
@@ -362,18 +444,20 @@ StartP5Size3=Groot
 
 ;-------------------------------------
 
+
 ;-------------------------------------
 
 StartP6Title1=Kies een startthema
 
 ;-------------------------------------
 
-StartP7Title1="Steun dit project door de#CRLF#Supporter-versie te kopen"
+StartP7Title1=Steun dit project door de#CRLF#Supporter-versie te kopen
 
+StartP7Credit4=Plugins
 
 StartP7Notes1=Ontgrendel vandaag:
-StartP7Notes2="➜ 6 extra mappen#CRLF#➜ 18 extra thema's#CRLF#➜ Upload je eigen thuis pictogram#CRLF#➜ Updates & nieuwe functies"
-StartP7Notes3="Krijg het voor slechts: $#DroptopSalePrice#"
+StartP7Notes2=➜ 6 extra mappen#CRLF#➜ 18 extra thema's#CRLF#➜ Upload je eigen thuis pictogram#CRLF#➜ Updates & nieuwe functies
+StartP7Notes3=Krijg het voor slechts: $#DroptopSalePrice#
 StartP7Notes4=Woont u buiten de Verenigde Staten? Er wordt een automatische korting toegepast om ervoor te zorgen dat de prijs evenredig is met uw lokale munt en de kosten van het leven.
 
 StartP7Button1=Koop de supporter-versie
@@ -403,19 +487,20 @@ TutorialTitle5=Toegang tot uw instellingen
 TutorialTitle6=Dat zijn de basics
 
 TutorialContent1=Klik met de rechtermuisknop op een systeemvakpictogram om apps toe te voegen of te verwijderen.
-TutorialContent3="Hernoem, sorteer of wijzig de toolbar. Klik met de rechtermuisknop op een toolbar en selecteer Toolbar eigenschappen om wijzigingen aan te brengen."
+TutorialContent3=Hernoem, sorteer of wijzig de toolbar. Klik met de rechtermuisknop op een toolbar en selecteer Toolbar eigenschappen om wijzigingen aan te brengen.
 TutorialContent4=Stel je startpictogram in in instellingen. Upgrade naar de Supporter versie om je eigen aangepaste icoon te uploaden!
 TutorialContent5=Druk op de startknop om Droptop-instellingen aan te passen, zoals kleur, doorzichtigheid, taal, app-instellingen en meer.
-TutorialContent6="Klik met de rechtermuisknop op een lege ruimte op de balk om meer opties te vinden, waaronder schaal- en monitorselectie.#CRLF##CRLF#Als je hulp nodig hebt, bezoek dan het #help-forum op Discord voor ondersteuning."
+TutorialContent6=Klik met de rechtermuisknop op een lege ruimte op de balk om meer opties te vinden, waaronder schaal- en monitorselectie.#CRLF##CRLF#Als je hulp nodig hebt, bezoek dan het #help-forum op Discord voor ondersteuning.
+
 
 ;-------------------------------------
 ;Update screen
 
-UpdateTitleA="Droptop is bijgewerkt naar versie #SkinVersion#.#SkinVersionMini#"
+UpdateTitleA=Droptop is bijgewerkt naar versie #SkinVersion#.#SkinVersionMini#
 UpdateTitleB=Heb je de Supporter versie gekocht?
 
 UpdateTextA=Zie het 📣╏ aankondigingskanaal op Discord om veranderingsnotities te lezen.
-UpdateTextB="Help Droptop up-to-date te houden door $#DroptopSalePrice# te betalen aan het Droptop ontwikkelteam."
+UpdateTextB=Help Droptop up-to-date te houden door $#DroptopSalePrice# te betalen aan het Droptop ontwikkelteam.
 
 
 ;-------------------------------------
@@ -433,9 +518,9 @@ ErrorButtonTextB=Het is al geïnstalleerd
 
 UpgradeTitleA=Hallo daar! Tevreden over Droptop?
 
-UpgradeTextA="Krijg de Droptop: Supporter versie voor slechts $#DroptopSaleDiscount# USD met kortingscode: #DISCOUNTCODE#. Aanbieding is slechts tijdelijk geldig."
+UpgradeTextA=Krijg de Droptop: Supporter versie voor slechts $#DroptopSaleDiscount# USD met kortingscode: #DISCOUNTCODE#. Aanbieding is slechts tijdelijk geldig.
 
-UpgradeButtonText="Krijg het voor $#DroptopSaleDiscount#  (#DroptopSalePercent#% korting!)"
+UpgradeButtonText=Krijg het voor $#DroptopSaleDiscount#  (#DroptopSalePercent#% korting!)
 
 ;-------------------------------------
 ;New settings menu
@@ -450,6 +535,7 @@ SettingsMain3=Kleur & doorzichtigheid
 SettingsMain4=Opties
 SettingsMain5=Mijn mappen
 SettingsMain6=App instellingen
+SettingsMain7=Community apps
 SettingsMain8=Ondersteuning
 SettingsMain9=Verander taal
 
@@ -469,8 +555,8 @@ SetHomeCategory6=Symbolen
 
 ;-------------------------------------
 
-SettingsTheme1="[#ThemeName[#SettingsMenuIndex]] thema inschakelen"
-SettingsTheme2="Gemaakt door #CustomThemeAuthor#"
+SettingsTheme1=[#ThemeName[#SettingsMenuIndex]] thema inschakelen
+SettingsTheme2=Gemaakt door #CustomThemeAuthor#
 SettingsTheme3=Communitythema's downloaden
 SettingsTheme4=Start Thema Bouwer
 
@@ -501,7 +587,7 @@ SettingsOptions7=Blur-effecten
 SettingsOptions8=Schaduwen
 SettingsOptions9=Icoontjes
 SettingsOptions10=Geavanceerd
-SettingsOptions12=Verplaats naar beeldscherm
+SettingsOptions12=Verplaats naar ander beeldscherm
 
 ;-------------------------------------
 
@@ -519,6 +605,7 @@ SettingsAutohideDelay4=1.5 seconden
 
 
 SettingsAutohideTrigger1=Volledige breedte
+SettingsAutohideTrigger2=Touch tab
 
 ;-------------------------------------
 
@@ -538,6 +625,7 @@ SettingsHotCornerOption2=Laat bureaublad zien
 SettingsHotCornerOption3=Laat taakweergave zien
 SettingsHotCornerOption4=Open het startmenu
 SettingsHotCornerOption5=Sluit applicatie
+SettingsHotCornerOption6=Widgets
 
 SettingsCenterTopbarOption0=Uitgeschakeld
 SettingsCenterTopbarOption1=5% afstand
@@ -653,6 +741,7 @@ SettingsAdvanced4=DPI schaling uitschakelen
 
 ;-------------------------------------
 
+
 SettingsAnimationStyle3=Snel
 
 ;-------------------------------------
@@ -683,7 +772,7 @@ SettingsCommunityApps2.2=Hoe maak je een app
 
 ;-------------------------------------
 
-SettingsFolderOption1="Hernoem [#FolderTitle[#SlotFolder[#*SettingsMenuIndex2*]]]"
+SettingsFolderOption1=Hernoem [#FolderTitle[#SlotFolder[#*SettingsMenuIndex2*]]]
 SettingsFolderOption2=Verander locatie van map
 SettingsFolderOption3=Sorteer op...
 SettingsFolderOption4=Soorter oplopend
@@ -693,6 +782,8 @@ SettingsFolderOption7=Laat systeembestanden zien
 SettingsFolderOption8=Laat verborgen bestanden zien
 SettingsFolderOption9=Laat bestandsextensies zien
 SettingsFolderOption10=Laat zien op balk
+
+
 
 SettingsFolderSort1=Sorteer op naam
 SettingsFolderSort2=Sorteer op type
@@ -756,9 +847,13 @@ SettingsBattery2=Gekleurde batterijmeter gebruiken
 SettingsBattery3=Achtergrondverlichting altijd weergeven
 SettingsBattery4=Toon batterij informatie
 
+
+
 SettingsDownloads1=Verander downloads-locatie
 
 SettingsRecent1=Filter recente bestanden (RegEx)
+
+
 
 SettingsNoAppOptions=Geen app opties beschikbaar
 
@@ -782,6 +877,7 @@ SettingsDeveloper5=Debug-prgramma tonen
 SettingsDeveloper6=Maak 32x32 knop afbeeldingen
 
 SettingsUpdateText1=Zoeken..
+SettingsUpdateText2=Droptop is up-to-date 😄
 SettingsUpdateText3=Versie [NewVersionNum].[NewMiniVersionNum] is beschikbaar
 SettingsUpdateText4=Koop de supporter-versie
 
@@ -794,16 +890,20 @@ gamesfol2=Een speler
 gamesfol3=Gewoontjes
 gamesfol4=Onafhankelijk
 gamesfol5=Lokale multiplayer
+gamesfol6=Online multiplayer
 gamesfol7=Simulatie
 gamesfol8=Sport en racen
 gamesfol9=Virtuele realiteit
 gamescamfol1=Actie
 gamescamfol2=Verschrikking
 gamescamfol3=Ontspannen
+gamescamfol4=RPG
 gamescamfol5=Overleving
 gameslocfol1=Coöperatief
 gameslocfol2=Partij
+gameslocfol3=Versus
 gamesonlfol1=Vecht tegen koninklijk
+gamesonlfol2=MMO
 gamesonlfol3=Schutter
 gamesonlfol4=Strategie
 
@@ -823,6 +923,7 @@ podcastsfol7=Talkshows
 
 bookmarksfol1=Nieuws en media
 bookmarksfol2=Online hulpmiddelen
+bookmarksfol3=Spotify Podcasts
 bookmarksfol4=Winkelen
 
 advanced1=Commandoprompt
@@ -834,7 +935,9 @@ advanced6=Bronnenmonitor
 advanced7=Opstart-apps
 advanced8=Opslagruimtes
 advanced9=Systeemconfiguratie
+advanced10=Windows firewall
 advanced11=Windows Powershell
+advanced12=Windows services
 
 controlfol1=Geavanceerde opties
 control1=Bureaublad achtergrond
@@ -848,3 +951,7 @@ control8=Systeem informatie
 control9=Taak beheer
 control10=Programma verwijderen
 control11=Gebruikers accounts
+; Windows Defender exclusion (startup wizard page and Options > Advanced)
+
+; App Builder window
+

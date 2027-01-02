@@ -1,5 +1,5 @@
 [Variables]
-; Only the values that differ from en-US.inc are listed here. Every other key falls back to en-US (see the @IncludeLanguageBase line next to each @IncludeLanguage).
+
 
 FolderName1=Застосунки
 FolderName2=Ігри
@@ -49,6 +49,10 @@ SayRecommended=Рекомендоване
 SayContinue=Далі
 SayDisabled=Вимкнено
 
+
+
+
+
 NotificationCopy=скопійовано в буфер обміну...
 NotificationPlaying=Зараз грає:
 NotificationMail=Нова ел. адреса:
@@ -58,6 +62,7 @@ FoldersItem0A=Додати ярлики...
 FoldersItem0B=Ця папка порожня...
 
 PopupMenuFolders1=Відкрити розташування папки
+
 ;-------------------------------------
 ;Apps
 ;-------------------------------------
@@ -69,6 +74,16 @@ AppName2=Час
 AppName6=Погода
 AppName9=Завантаження
 AppName11=Скріпка
+AppName13=#CustomAppID1#
+AppName14=#CustomAppID2#
+AppName15=#CustomAppID3#
+AppName16=#CustomAppID4#
+AppName17=#CustomAppID5#
+AppName18=#CustomAppID6#
+AppName19=#CustomAppID7#
+AppName20=#CustomAppID8#
+AppName21=#CustomAppID9#
+AppName22=#CustomAppID10#
 
 ;-------------------------------------
 ;Home app
@@ -79,7 +94,7 @@ HomeItem2=Заблокувати...
 HomeItem3=Сон...
 HomeItem4=Перезавантаження...
 HomeItem5=Вимкнути...
-HomeItem6="Вийти з #USER#..."
+HomeItem6=Вийти з #USER#...
 
 PowerMenu1=Заблокувати
 PowerMenu2=Сон
@@ -114,10 +129,10 @@ TimeItem3=Відкрити годинник Microsoft
 ;-------------------------------------
 ;Mail app
 
-MailItem1="#GmailUsername# Вхідні"
+MailItem1=#GmailUsername# Вхідні
 
 MailItem10=%1 Нових повідомлень
-MailItem11="Від #MailAuthor6# та більше..."
+MailItem11=Від #MailAuthor6# та більше...
 
 MailError1=Електронну адресу не вказано
 
@@ -132,7 +147,8 @@ AlarmItem4=Таймер фокусування Pomodoro
 AlarmSub1A=Мелодія будильника
 
 AlarmSub3A=Вимкнено
-AlarmSub3B="[#PomoMinutes[#*CURRENTSECTION*]] хвилин"
+AlarmSub3B=[#PomoMinutes[#*CURRENTSECTION*]] хвилин
+
 
 ;-------------------------------------
 ;Volume app
@@ -142,7 +158,7 @@ VolumeBox1A=Зараз нічого не грає
 VolumeBox1B=Немає виконавця
 
 
-VolumeTooltip1="Отримайте розширення WebNowPlaying#CRLF#для управління YouTube, Twitch,#CRLF#SoundCloud, Apple Music, YouTube Music,#CRLF#Pandora, Tidal і багато іншого через#CRLF#Chrome, Edge, або Firefox-браузери.#CRLF##CRLF#"
+VolumeTooltip1=Отримайте розширення WebNowPlaying#CRLF#для управління YouTube, Twitch,#CRLF#SoundCloud, Apple Music, YouTube Music,#CRLF#Pandora, Tidal і багато іншого через#CRLF#Chrome, Edge, або Firefox-браузери.#CRLF##CRLF#
 VolumeTooltip2=Завантажити розширення для:
 VolumeTooltip3=Відхилити
 
@@ -160,8 +176,13 @@ AMPMDay=Сьогодні
 AMPMNight=Ввечері
 
 WeatherNoData=Дані не знайдено
+
+TempSymbol0=F
+TempSymbol1=C
+
 WindScale0=миль/год
 WindScale1=км/год
+
 
 
 ;-------------------------------------
@@ -171,12 +192,20 @@ WifiItem1=Підключитися до мережі
 WifiItem2=Налаштування мережі
 WifiItem3=Додаткові параметри
 
+WifiBox1A=Ethernet
 
 WifiSub1A=Виправити зв'язок
 WifiSub1B=Тест швидкості
 
+
+
+
 ;-------------------------------------
 ;Battery app
+
+
+
+
 
 ;-------------------------------------
 ;Downloads app
@@ -203,14 +232,16 @@ CopyItem3=Регістр речень
 CopyItem4=Заголовний регістр
 CopyItem5=пРОТИЛЕЖНИЙ рЕГІСТР
 CopyItem6=чЕрГуВаНнЯ РеГіСтРу
+CopyItem7=snake_case
+CopyItem8=kebab-case
 
 ;-------------------------------------
 ;Update app
 
 UpdateItem1=Завантажити останню версію
 
-UpdateItem2.0="[&MeasureAppName[#*CURRENTSECTION*]] оновлено"
-UpdateItem2.1="Оновити [&MeasureAppName[#*CURRENTSECTION*]]"
+UpdateItem2.0=[&MeasureAppName[#*CURRENTSECTION*]] оновлено
+UpdateItem2.1=Оновити [&MeasureAppName[#*CURRENTSECTION*]]
 
 UpdateItem3=Завантажити зараз
 UpdateItem4=Пропустити оновлення
@@ -219,6 +250,16 @@ UpdateItem5=Частота сповіщень
 UpdateSub1A=Тільки головні оновлення
 UpdateSub1B=Основні & незначні оновлення
 UpdateSub1C=Не сповіщати
+
+
+;-------------------------------------
+;Restart window
+
+
+
+;-------------------------------------
+; Update Notification window
+
 
 ;-------------------------------------
 ;Context/Dialog menus
@@ -243,14 +284,18 @@ Context2Item2=Налаштування папки
 Context2Item1B=Кнопка «Пуск»
 Context2Item2B=Додаткові параметри
 
+
 ;-------------------------------------
 ;Apps context menu
 
 Context3Item1=Перемикати та впорядковувати мої програми
 Context3Item2.2=Доступне оновлення
 
+; Community app slot with no app (Droptop_Store). Clicking it opens the community apps store.
+; Community app slot 6-10 without the Supporter version.
 Context3Item3.1=Перемістити ліворуч
 Context3Item3.2=Перемістити праворуч
+
 
 ;-------------------------------------
 ;Function dialog menu
@@ -259,13 +304,13 @@ FunctionTitle1=Автоприховування
 FunctionTitle2=Тільки на робочому столі
 
 FunctionTitle1A=Перемикання на режим автоприховування
-FunctionTitle1B="Droptop буде з'являтися, коли курсор торкнеться верхнього пікселя#CRLF#вашого екрану і зникне коли він не буде потрібний."
+FunctionTitle1B=Droptop буде з'являтися, коли курсор торкнеться верхнього пікселя#CRLF#вашого екрану і зникне коли він не буде потрібний.
 
 FunctionTitle2A=Перемкнути в режим робочого стола
 FunctionTitle2B=Droptop з'являтиметься лише на робочому столі.
 
-FunctionTitle3A=Перемикання на режим "Завжди відображати"
-FunctionTitle3B="Droptop Bar буде закріплений у верхній частині вашого екрану,#CRLF#він буде доступним навіть коли вікна максимізуються."
+FunctionTitle3A=Перемикання на режим Завжди відображати
+FunctionTitle3B=Droptop Bar буде закріплений у верхній частині вашого екрану,#CRLF#він буде доступним навіть коли вікна максимізуються.
 
 FunctionAction1=Скасувати
 FunctionAction2=Застосувати
@@ -274,10 +319,11 @@ FunctionAction2=Застосувати
 ;Move Monitor dialog menu
 
 MoveMonitorTitle1=Виберіть дисплей
-MoveMonitorTitle2="Droptop виявив [#NumberOfMonitors] моніторів"
+MoveMonitorTitle2=Droptop виявив [#NumberOfMonitors] моніторів
 
 MoveMonitorAction0=Скасувати
 MoveMonitorAction1=Підтвердити нове розташування
+
 ;-------------------------------------
 ;Settings menu
 ;-------------------------------------
@@ -285,18 +331,38 @@ MoveMonitorAction1=Підтвердити нове розташування
 ThemeName1=За замовчуванням
 ThemeName2=Гармонія кольорів
 ThemeName4=Прозора
+ThemeName5=Flat & Solid
+ThemeName6=Cathode
+ThemeName7=Dapill
+ThemeName8=Ubuntu
+ThemeName9=Windows 95
+ThemeName11=Retro
+ThemeName13=Minimalist
+ThemeName14=Distro
+ThemeName15=Windows 12
+ThemeName16=Elementary OS
+ThemeName17=Tranquil
+ThemeName18=Macintosh
+ThemeName19=Gameboy
+ThemeName20=Terminal
+ThemeName21=Senja
+ThemeName22=Discord
 
 ThemeName99=Зразок шаблону
 
 ;---
 
+
+
+
 SettingsTimeFormatOption1=Показувати секунди
 SettingsTimeFormatOption2=Показувати рядок секунд
+
 ;-------------------------------------
 ;Startup screen
 ;-------------------------------------
 
-StartP3Title1="Виберіть спосіб відображення#CRLF#Droptop на вашому екрані"
+StartP3Title1=Виберіть спосіб відображення#CRLF#Droptop на вашому екрані
 
 StartP3Option1A=Завжди показувати Droptop
 StartP3Option1B=Droptop буде резервувати частину місця на вашому екрані та завжди буде видимим та доступним зверху екрана. (Рекомендовано)
@@ -314,7 +380,8 @@ StartP4Title2=Логін та пароль Gmail
 StartP4Title3=Цей пристрій...
 StartP4Title4=Введіть розташування
 
-StartP4Notes1="Натисніть Enter, щоб зберегти свій запис після введення.#CRLF##CRLF#* для вашої безпеки, Google вимагає унікального пароля для доступу до Gmail. Google створить унікальний пароль для вас."
+
+StartP4Notes1=Натисніть Enter, щоб зберегти свій запис після введення.#CRLF##CRLF#* для вашої безпеки, Google вимагає унікального пароля для доступу до Gmail. Google створить унікальний пароль для вас.
 StartP4Notes2=Згенерувати пароль
 StartP4Notes3=Вставити згенерований пароль
 
@@ -332,17 +399,18 @@ StartP5Size3=Велика
 
 ;-------------------------------------
 
+
 ;-------------------------------------
 
 StartP6Title1=Виберіть початкову тему
 
 ;-------------------------------------
 
-StartP7Title1="Підтримайте цей проєкт, підвищивши#CRLF#до версії Supporter"
+StartP7Title1=Підтримайте цей проєкт, підвищивши#CRLF#до версії Supporter
 
 
 StartP7Notes1=Розблокуйте сьогодні:
-StartP7Notes3="Отримайте лише за: $#DroptopSalePrice#"
+StartP7Notes3=Отримайте лише за: $#DroptopSalePrice#
 StartP7Notes4=Живете за межами США? Застосовується автоматична знижка, щоб ціна відповідала вашій місцевій валюті та вартості життя.
 
 StartP7Button1=Отримати Supporter версію
@@ -352,6 +420,7 @@ StartP7Button2=Не зараз
 
 StartP8Title1=Все готово!
 
+StartP8Button1=Droptop Discord
 StartP8Button2=Завершити
 
 ;-------------------------------------
@@ -366,32 +435,38 @@ ThankyouTitleB=Ви розблокували функції версії Support
 TutorialTitle1=Додати або видалити
 TutorialTitle2=Просто перетягніть
 TutorialTitle3=Перейменовуйте папки
-TutorialTitle4=Змінюй кнопку "додому"
+TutorialTitle4=Змінюй кнопку додому
 TutorialTitle5=Доступ до налаштувань
 TutorialTitle6=Це були основи
 
 TutorialContent1=Натисніть правою кнопкою миші на піктограми додатків, щоб додати чи видалити програму з перегляду, переміщувати додаток у верхній панелі або доступ до параметрів додатка.
-TutorialContent3="Перейменуйте будь-яку папку, клацнувши правою кнопкою миші на будь-якій папці для доступу до параметрів цієї папки.#CRLF##CRLF#Ви також можете перемістити папки на верхній панелі, або вимкнути їх повністю."
-TutorialContent5=Натисніть на кнопку "Додому" для доступу до меню налаштувань Droptop, яке дозволить вам налаштувати колір, переклад, параметри програми та багато-багато іншого.
-TutorialContent6="Клацніть правою кнопкою миші на порожньому просторі для пошуку додаткових параметрів, включаючи масштабування розміру та відображення екрану.#CRLF##CRLF#Якщо вам потрібна допомога, будь ласка, відвідайте форум #help-forum в Discord для підтримки."
+TutorialContent3=Перейменуйте будь-яку папку, клацнувши правою кнопкою миші на будь-якій папці для доступу до параметрів цієї папки.#CRLF##CRLF#Ви також можете перемістити папки на верхній панелі, або вимкнути їх повністю.
+TutorialContent5=Натисніть на кнопку Додому для доступу до меню налаштувань Droptop, яке дозволить вам налаштувати колір, переклад, параметри програми та багато-багато іншого.
+TutorialContent6=Клацніть правою кнопкою миші на порожньому просторі для пошуку додаткових параметрів, включаючи масштабування розміру та відображення екрану.#CRLF##CRLF#Якщо вам потрібна допомога, будь ласка, відвідайте форум #help-forum в Discord для підтримки.
+
 
 ;-------------------------------------
 ;Update screen
 
-UpdateTitleA="Droptop був оновлений до версії #SkinVersion#.#SkinVersionMini#"
+UpdateTitleA=Droptop був оновлений до версії #SkinVersion#.#SkinVersionMini#
 UpdateTitleB=Ви заплатили за версію Supporter?
 
 UpdateTextA=Перегляньте 📣╏announcements в Discord, щоб ознайомитися зі змінами.
-UpdateTextB="Допоможіть підтримувати Droptop в актуальному стані, заплативши $#DroptopSalePrice# команді розробників Droptop."
+UpdateTextB=Допоможіть підтримувати Droptop в актуальному стані, заплативши $#DroptopSalePrice# команді розробників Droptop.
 
 
 ;-------------------------------------
 ;Error install screen
 
+
+
 ErrorButtonTextA=Завантажити зараз
 
 ;-------------------------------------
 ;Upgrade screen
+
+
+
 
 ;-------------------------------------
 ;New settings menu
@@ -412,10 +487,12 @@ SettingsMain9=Змінити мову
 
 ;-------------------------------------
 
+
+
 ;-------------------------------------
 
-SettingsTheme1="Застосувати тему"
-SettingsTheme2="Створено #CustomThemeAuthor#"
+SettingsTheme1=Застосувати тему
+SettingsTheme2=Створено #CustomThemeAuthor#
 SettingsTheme3=Отримати теми спільноти
 SettingsTheme4=Запустити конструктор тем
 
@@ -457,6 +534,7 @@ SettingsChangeMode1=Завжди показувати Droptop
 SettingsAutohide1=Затримка приховування
 
 SettingsAutohideDelay1=Без затримки
+
 
 
 ;-------------------------------------
@@ -578,6 +656,7 @@ SettingsShadows7=Тінь підсвітки меню Droptop
 
 ;-------------------------------------
 
+
 ;-------------------------------------
 
 SettingsAdvanced2=Використання .AHK замість .EXE
@@ -585,7 +664,10 @@ SettingsAdvanced4=Вимкнути масштабування DPI
 
 ;-------------------------------------
 
+
+
 ;-------------------------------------
+
 
 SettingsOptionsShutdown1.0=Перезавантажити Rainmeter
 SettingsOptionsShutdown2.0=Вийти з Droptop
@@ -604,11 +686,12 @@ SettingsCommunityApps1=Отримати додатки спільноти
 SettingsCommunityApps2=Створити новий додаток
 SettingsCommunityApps3=Поділитися додатком
 
+
 SettingsCommunityApps2.2=Як створити додаток
 
 ;-------------------------------------
 
-SettingsFolderOption1="Перейменувати [#FolderTitle[#SlotFolder[#*SettingsMenuIndex2*]]]"
+SettingsFolderOption1=Перейменувати [#FolderTitle[#SlotFolder[#*SettingsMenuIndex2*]]]
 SettingsFolderOption2=Змінити місце розташування папки
 SettingsFolderOption3=Сортувати за...
 SettingsFolderOption4=Сортування за зростанням
@@ -618,6 +701,8 @@ SettingsFolderOption7=Показувати системні файли
 SettingsFolderOption8=Показувати приховані елементи
 SettingsFolderOption9=Показувати розширення
 SettingsFolderOption10=Показати зверху
+
+
 
 SettingsFolderSort1=Сортувати за назвою
 SettingsFolderSort2=Сортувати за типом
@@ -663,17 +748,23 @@ SettingsVolumeAlbumShape1=Квадрат
 SettingsVolumeAlbumShape2=Коло
 SettingsVolumeAlbumShape3=Шестикутник
 
+
 SettingsWeather1=Встановити розташування
 SettingsWeather2=Показувати температуру в °C
+
 
 SettingsBatteryFolder1=Змінити піктограму зарядки
 SettingsBatteryFolder2=Відсотки економії заряду батареї
 SettingsBattery1=Показувати відсотки батареї
 SettingsBattery2=Кольоровий індикатор батареї
 
+
+
 SettingsDownloads1=Змінити директорію завантажень
 
 SettingsRecent1=Фільтрувати нещодавні файли
+
+
 
 SettingsNoAppOptions=Немає доступних параметрів
 
@@ -684,6 +775,7 @@ SettingsSupport2=Перекладачі
 SettingsSupport3=Особлива подяка
 SettingsSupport4=Інструменти розробника
 SettingsSupport5=Перевірити наявність оновлень
+SettingsSupport6=Droptop Discord
 SettingsSupport7=Повідомити про помилку
 SettingsSupport8=Отримати допомогу онлайн
 SettingsSupport9=Спробуйте Droptop Beta
@@ -715,11 +807,13 @@ gamesfol9=Віртуальна реальність
 gamescamfol1=Бойовик
 gamescamfol2=Жахи
 gamescamfol3=Релаксовані
+gamescamfol4=RPG
 gamescamfol5=Виживання
 gameslocfol1=Кооперативні
 gameslocfol2=Командні
 gameslocfol3=Протистояння
 gamesonlfol1=Королівська битва
+gamesonlfol2=MMO
 gamesonlfol3=Шутер
 gamesonlfol4=Стратегія
 
@@ -752,6 +846,7 @@ advanced7=Автозапуск програм
 advanced8=Простір сховища
 advanced9=Конфігурація системи
 advanced10=Брандмауер Windows
+advanced11=Windows PowerShell
 advanced12=Служби Windows
 
 controlfol1=Просунуті налаштування
@@ -766,3 +861,7 @@ control8=Про систему
 control9=Диспетчер завдань
 control10=Видалення програми
 control11=Облікові записи
+; Windows Defender exclusion (startup wizard page and Options > Advanced)
+
+; App Builder window
+
