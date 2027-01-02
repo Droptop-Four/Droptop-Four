@@ -1,5 +1,5 @@
 [Variables]
-; Only the values that differ from en-US.inc are listed here. Every other key falls back to en-US (see the @IncludeLanguageBase line next to each @IncludeLanguage).
+
 
 FolderName1=アプリ
 FolderName2=ゲーム
@@ -49,6 +49,10 @@ SayRecommended=推奨
 SayContinue=続行する
 SayDisabled=無効
 
+
+
+
+
 NotificationCopy=クリップボードにコピー…
 NotificationPlaying=現在再生中：
 NotificationMail=新着メール：
@@ -58,6 +62,7 @@ FoldersItem0A=ショートカットを追加…
 FoldersItem0B=このフォルダは空です…
 
 PopupMenuFolders1=フォルダの場所を開く
+
 ;-------------------------------------
 ;Apps
 ;-------------------------------------
@@ -75,7 +80,7 @@ HomeItem2=ロック...
 HomeItem3=スリープ...
 HomeItem4=再起動...
 HomeItem5=シャットダウン...
-HomeItem6="#USER#からサインアウト..."
+HomeItem6=#USER#からサインアウト...
 
 PowerMenu1=ロック
 PowerMenu2=スリープ
@@ -109,10 +114,10 @@ TimeItem2.0=Googleカレンダーを表示
 ;-------------------------------------
 ;Mail app
 
-MailItem1="#GmailUsername#受信箱"
+MailItem1=#GmailUsername#受信箱
 
 MailItem10=%1件のメッセージ
-MailItem11="#MailAuthor6#より"
+MailItem11=#MailAuthor6#より
 
 MailError1=メールアドレスが設定されていません
 
@@ -127,6 +132,7 @@ AlarmSub1A=アラーム音
 
 AlarmSub3A=無効
 
+
 ;-------------------------------------
 ;Volume app
 
@@ -135,7 +141,7 @@ VolumeBox1A=再生停止中
 VolumeBox1B=アーティストなし
 
 
-VolumeTooltip1="WebNowPlaying拡張機能を入手して、#CRLF#YouTube、Twitch、SoundCloud、Google#CRLF#の制御を有効にします。#CRLF##CRLF#"
+VolumeTooltip1=WebNowPlaying拡張機能を入手して、#CRLF#YouTube、Twitch、SoundCloud、Google#CRLF#の制御を有効にします。#CRLF##CRLF#
 VolumeTooltip2=拡張技能を取得：
 VolumeTooltip3=無効
 
@@ -154,6 +160,14 @@ AMPMNight=今夜
 
 WeatherNoData=データが見つかりませんでした
 
+TempSymbol0=F
+TempSymbol1=C
+
+WindScale0=mph
+WindScale1=km/h
+
+
+
 ;-------------------------------------
 ;Wifi app
 
@@ -166,8 +180,15 @@ WifiBox1A=イーサネット
 WifiSub1A=接続を修正
 WifiSub1B=スピードテストを実行
 
+
+
+
 ;-------------------------------------
 ;Battery app
+
+
+
+
 
 ;-------------------------------------
 ;Downloads app
@@ -200,8 +221,9 @@ CopyItem8=空白部にハイフンを挿入
 ;-------------------------------------
 ;Update app
 
-UpdateItem2.0="[&MeasureAppName[#*CURRENTSECTION*]] が更新されました"
-UpdateItem2.1="[&MeasureAppName[#*CURRENTSECTION*]] を更新"
+
+UpdateItem2.0=[&MeasureAppName[#*CURRENTSECTION*]] が更新されました
+UpdateItem2.1=[&MeasureAppName[#*CURRENTSECTION*]] を更新
 
 UpdateItem4=アップデート通知を無視
 UpdateItem5=通知頻度
@@ -209,6 +231,16 @@ UpdateItem5=通知頻度
 UpdateSub1A=メジャーアップデートのみ
 UpdateSub1B=メジャーおよびマイナーアップデート
 UpdateSub1C=通知しない
+
+
+;-------------------------------------
+;Restart window
+
+
+
+;-------------------------------------
+; Update Notification window
+
 
 ;-------------------------------------
 ;Context/Dialog menus
@@ -232,12 +264,16 @@ Context2Item2=フォルダ設定
 Context2Item1B=ホームボタンを表示
 Context2Item2B=詳細オプション
 
+
 ;-------------------------------------
 ;Apps context menu
 
 
+; Community app slot with no app (Droptop_Store). Clicking it opens the community apps store.
+; Community app slot 6-10 without the Supporter version.
 Context3Item3.1=アプリを左へ移動
 Context3Item3.2=アプリを右へ移動
+
 
 ;-------------------------------------
 ;Function dialog menu
@@ -246,13 +282,13 @@ FunctionTitle1=自動で隠す
 FunctionTitle2=デスクトップのみ
 
 FunctionTitle1A=自動で隠す
-FunctionTitle1B="Droptopは、カーソルが画面の一番上に触れると表示され、不要になると消えます。"
+FunctionTitle1B=Droptopは、カーソルが画面の一番上に触れると表示され、不要になると消えます。
 
 FunctionTitle2A=デスクトップにのみ表示
 FunctionTitle2B=Droptopは、デスクトップにのみ表示されます。
 
 FunctionTitle3A=常に表示
-FunctionTitle3B="Droptopバーは画面の上部に常に表示され、ウィンドウが最大化されている場合でもアクセスできます。"
+FunctionTitle3B=Droptopバーは画面の上部に常に表示され、ウィンドウが最大化されている場合でもアクセスできます。
 
 FunctionAction1=キャンセル
 FunctionAction2=変更を反映
@@ -261,21 +297,47 @@ FunctionAction2=変更を反映
 ;Move Monitor dialog menu
 
 MoveMonitorTitle1=以下のディスプレイを選択
-MoveMonitorTitle2="Droptop は [#NumberOfMonitors] 個のモニターを検出しました"
+MoveMonitorTitle2=Droptop は [#NumberOfMonitors] 個のモニターを検出しました
 
 MoveMonitorAction0=キャンセル
 MoveMonitorAction1=新しい場所を確認
+
 ;-------------------------------------
 ;Settings menu
 ;-------------------------------------
 
 ThemeName1=デフォルト
 ThemeName2=Colour Match
+ThemeName4=Transparent
+ThemeName5=Flat & Solid
+ThemeName6=Cathode
+ThemeName7=Dapill
+ThemeName8=Ubuntu
+ThemeName9=Windows 95
+ThemeName11=Retro
+ThemeName13=Minimalist
+ThemeName14=Distro
+ThemeName15=Windows 12
+ThemeName16=Elementary OS
+ThemeName17=Tranquil
+ThemeName18=Macintosh
+ThemeName19=Gameboy
+ThemeName20=Terminal
+ThemeName21=Senja
+ThemeName22=Discord
+
+
+;---
+
+
+
+
+
 ;-------------------------------------
 ;Startup screen
 ;-------------------------------------
 
-StartP3Title1="Droptopをどのように画面に表示させるか選択してください。"
+StartP3Title1=Droptopをどのように画面に表示させるか選択してください。
 
 StartP3Option1A=Droptopを常に表示
 StartP3Option1B=Droptopは、画面空間の一部を確保し、画面の上部に常に表示、アクセスできるようになります。 （推奨）
@@ -292,7 +354,8 @@ StartP4Title1=設定
 StartP4Title2=Gmailのユーザーネームとパスワード
 StartP4Title4=天気の場所を入力
 
-StartP4Notes1="入力後にエンターを押して設定します。セキュリティのため、GoogleではGmailへのアクセスに独自のパスワードが必要です。 Googleが独自のパスワードを作成します。"
+
+StartP4Notes1=入力後にエンターを押して設定します。セキュリティのため、GoogleではGmailへのアクセスに独自のパスワードが必要です。 Googleが独自のパスワードを作成します。
 StartP4Notes2=今すぐパスワードを設定
 StartP4Notes3=生成されたパスワードを貼り付け
 
@@ -310,17 +373,18 @@ StartP5Size3=大
 
 ;-------------------------------------
 
+
 ;-------------------------------------
 
 StartP6Title1=カラーオプションを選択します。
 
 ;-------------------------------------
 
-StartP7Title1="サポーターバージョンにアップグレードして、このプロジェクトをサポートしてください"
+StartP7Title1=サポーターバージョンにアップグレードして、このプロジェクトをサポートしてください
 
 
 StartP7Notes1=本日のロック解除：
-StartP7Notes3="$#DroptopSalePrice# USD で手に入ります"
+StartP7Notes3=$#DroptopSalePrice# USD で手に入ります
 StartP7Notes4=アメリカ国外に住んでいますか？価格が現地通貨と生活費に比例するように、自動割引が適用されます。
 
 StartP7Button1=サポーターバージョンを購入
@@ -330,6 +394,7 @@ StartP7Button2=また後で
 
 StartP8Title1=準備完了です！
 
+StartP8Button1=Droptop Discord
 StartP8Button2=設定を終了
 
 ;-------------------------------------
@@ -349,25 +414,32 @@ TutorialTitle5=非常に多くのオプション
 TutorialTitle6=さあ、始めましょう
 
 TutorialContent1=ビューからアプリケーションを追加または削除するには、システムトレイのアイコンを右クリックします。
-TutorialContent3="ツールバーの名前を変更、並べ替え、または変更します。ツールバーを右クリックし、「フォルダ設定」を選択して変更できます。"
+TutorialContent3=ツールバーの名前を変更、並べ替え、または変更します。ツールバーを右クリックし、「フォルダ設定」を選択して変更できます。
 TutorialContent5=色や不透明度、言語、オプション、その他の設定を変更するには、ホームボタンをクリックして設定に進みます。
-TutorialContent6="バーの空白部分を右クリックすることで、大きさの調整とモニタの選択など、より多くのオプションを設定できます。"
+TutorialContent6=バーの空白部分を右クリックすることで、大きさの調整とモニタの選択など、より多くのオプションを設定できます。
+
 
 ;-------------------------------------
 ;Update screen
 
-UpdateTitleA="Droptopはバージョン #SkinVersion#に更新されました。#SkinVersionMini#"
+UpdateTitleA=Droptopはバージョン #SkinVersion#に更新されました。#SkinVersionMini#
 UpdateTitleB=サポーター版のお支払いが完了していますか？
 
 UpdateTextA=リリースノートを読むにはDiscordの 📣╏announcementsチャンネルをご覧ください
-UpdateTextB="Droptop開発チームに$#DroptopSalePrice#を支払うことで、Droptopが常に最新版を提供することを支援できます。"
+UpdateTextB=Droptop開発チームに$#DroptopSalePrice#を支払うことで、Droptopが常に最新版を提供することを支援できます。
 
 
 ;-------------------------------------
 ;Error install screen
 
+
+
+
 ;-------------------------------------
 ;Upgrade screen
+
+
+
 
 ;-------------------------------------
 ;New settings menu
@@ -388,10 +460,12 @@ SettingsMain9=言語の変更
 
 ;-------------------------------------
 
+
+
 ;-------------------------------------
 
-SettingsTheme1="このテーマを適用"
-SettingsTheme2="#CustomThemeAuthor# によって作成"
+SettingsTheme1=このテーマを適用
+SettingsTheme2=#CustomThemeAuthor# によって作成
 SettingsTheme3=コミュニティアプリを入手
 SettingsTheme4=テーマビルダーを起動
 
@@ -433,6 +507,7 @@ SettingsChangeMode1=Droptopを常に表示
 SettingsAutohide1=自動非表示の遅延の設定
 
 SettingsAutohideDelay1=遅延なし
+
 
 
 ;-------------------------------------
@@ -483,6 +558,7 @@ SettingsFontPosition4=フォントの位置 0
 SettingsFontPosition5=フォントの位置 +1
 SettingsFontPosition6=フォントの位置 +2
 SettingsFontPosition7=フォントの位置 +3
+
 
 SettingsCharacterSpacing1=文字感覚 -3
 SettingsCharacterSpacing2=文字感覚 -2
@@ -543,6 +619,7 @@ SettingsShadows5=バーにグラデーションを適用
 
 ;-------------------------------------
 
+
 ;-------------------------------------
 
 SettingsAdvanced2=.EXEの代わりに.AHKを使用
@@ -550,7 +627,10 @@ SettingsAdvanced4=DPIスケーリングを無効にする
 
 ;-------------------------------------
 
+
+
 ;-------------------------------------
+
 
 SettingsOptionsShutdown1.0=Rainmaterを再起動
 SettingsOptionsShutdown2.0=Droptopを終了
@@ -569,6 +649,8 @@ SettingsCommunityApps1=コミュニティアプリを取得
 SettingsCommunityApps2=新規アプリを作成
 SettingsCommunityApps3=作品をシェア
 
+
+
 ;-------------------------------------
 
 SettingsFolderOption2=フォルダの場所を変更
@@ -580,6 +662,8 @@ SettingsFolderOption7=システムファイルを表示
 SettingsFolderOption8=隠れたアイテムを表示
 SettingsFolderOption9=拡張機能を表示
 SettingsFolderOption10=バーに表示
+
+
 
 SettingsFolderSort1=名前で並び替え
 SettingsFolderSort2=種類で並び替え
@@ -622,12 +706,19 @@ SettingsVolumeAlbumShape1=四角
 SettingsVolumeAlbumShape2=円
 SettingsVolumeAlbumShape3=六角形
 
+
 SettingsWeather1=天気の場所を設定
 SettingsWeather2=セルシウス温度(℃)で気温を表示
+
+
+
+
 
 SettingsDownloads1=ダウンロードファイルの場所を変更
 
 SettingsRecent1=最近のファイルをフィルター表示
+
+
 
 SettingsNoAppOptions=利用可能なアプリがありません
 
@@ -638,6 +729,7 @@ SettingsSupport2=翻訳者
 SettingsSupport3=特別協力
 SettingsSupport4=開発者ツール
 SettingsSupport5=オンラインでアップデートを確認
+SettingsSupport6=Droptop Discord
 SettingsSupport7=バグを報告
 SettingsSupport8=オンラインでヘルプを取得
 SettingsSupport9=Droptopのパブリックベータを取得
@@ -717,3 +809,7 @@ control8=システム情報
 control9=タスクマネージャー
 control10=プログラムのアンインストール
 control11=ユーザーアカウント
+; Windows Defender exclusion (startup wizard page and Options > Advanced)
+
+; App Builder window
+

@@ -1,8 +1,17 @@
 [Variables]
-; Only the values that differ from en-US.inc are listed here. Every other key falls back to en-US (see the @IncludeLanguageBase line next to each @IncludeLanguage).
+
 
 FolderName1=Ứng dụng
 FolderName2=Trò chơi
+FolderName4=🔘
+FolderName5=👤
+FolderName6=➕
+FolderName7=🧱
+FolderName8=🕹
+FolderName9=✨
+FolderName10=🍰
+FolderName11=🎵
+FolderName12=📣
 
 FolderAltTitle1=Tệp tin
 FolderAltTitle2=Sửa
@@ -60,6 +69,9 @@ SayPowershell=Vui lòng chấp nhận quyền cho lệnh PowerShell
 
 KeyboardLayoutTip=Bấm Alt+Shift hoặc Win+Space để đổi bàn phím
 
+
+
+
 NotificationCopy=đã sao chép vào bảng tạm...
 NotificationPlaying=Đang phát:
 NotificationMail=Thư mới:
@@ -73,9 +85,12 @@ PopupMenuFolders1=Mở vị trí thư mục
 PopupMenuFolders2=Làm mới thư mục
 PopupMenuFolders3=Đổi tên & icon
 PopupMenuFolders4=Menu ngữ cảnh
+
 ;-------------------------------------
 ;Apps
 ;-------------------------------------
+
+AppMenu=Explorer
 
 AppName1=Điều hướng desktop
 AppName2=Giờ
@@ -83,6 +98,16 @@ AppName6=Thời tiết
 AppName9=Tải xuống
 AppName11=Ghi chú
 AppName12=Khay ứng dụng
+AppName13=#CustomAppID1#
+AppName14=#CustomAppID2#
+AppName15=#CustomAppID3#
+AppName16=#CustomAppID4#
+AppName17=#CustomAppID5#
+AppName18=#CustomAppID6#
+AppName19=#CustomAppID7#
+AppName20=#CustomAppID8#
+AppName21=#CustomAppID9#
+AppName22=#CustomAppID10#
 
 ;-------------------------------------
 ;Home app
@@ -93,7 +118,7 @@ HomeItem2=Khóa...
 HomeItem3=Ngủ...
 HomeItem4=Khởi động lại...
 HomeItem5=Tắt nguồn...
-HomeItem6="Đăng xuất #USER#..."
+HomeItem6=Đăng xuất #USER#...
 
 PowerMenu1=Khóa
 PowerMenu2=Ngủ
@@ -128,10 +153,10 @@ TimeItem3=Mở ứng dụng Đồng hồ
 ;-------------------------------------
 ;Mail app
 
-MailItem1="Hộp thư đến của #GmailUsername#"
+MailItem1=Hộp thư đến của #GmailUsername#
 
 MailItem10=Còn %1 tin nhắn
-MailItem11="Từ #MailAuthor6# và nhiều người khác..."
+MailItem11=Từ #MailAuthor6# và nhiều người khác...
 
 MailError1=Ko có địa chỉ mail nào được gán
 
@@ -146,9 +171,9 @@ AlarmItem4=Hẹn giờ tập trung Pomodoro
 AlarmSub1A=Nhạc chuông báo thức
 
 AlarmSub3A=Vô hiệu hóa
-AlarmSub3B="[#PomoMinutes[#*CURRENTSECTION*]] phút"
+AlarmSub3B=[#PomoMinutes[#*CURRENTSECTION*]] phút
 
-AlarmNotification="Chuông của bạn đang rung [#*AlarmHour*]:[#*AlarmMinute*]"
+AlarmNotification=Chuông của bạn đang rung [#*AlarmHour*]:[#*AlarmMinute*]
 
 ;-------------------------------------
 ;Volume app
@@ -158,7 +183,7 @@ VolumeBox1A=Không phát
 VolumeBox1B=Không có nghệ sĩ
 
 
-VolumeTooltip1="Nhận tiện ích WebNowPlaying#CRLF#để điều khiển YouTube, Twitch,#CRLF#SoundCloud, Apple Music, YouTube Music,#CRLF#Pandora, Tidal và hơn nữa qua#CRLF#Chrome, Edge, hoặc Firefox.#CRLF##CRLF#"
+VolumeTooltip1=Nhận tiện ích WebNowPlaying#CRLF#để điều khiển YouTube, Twitch,#CRLF#SoundCloud, Apple Music, YouTube Music,#CRLF#Pandora, Tidal và hơn nữa qua#CRLF#Chrome, Edge, hoặc Firefox.#CRLF##CRLF#
 VolumeTooltip2=Nhận tiện ích cho:
 VolumeTooltip3=Bỏ qua
 
@@ -177,6 +202,14 @@ AMPMNight=Tối nay
 
 WeatherNoData=Không tìm thấy dữ liệu
 
+TempSymbol0=F
+TempSymbol1=C
+
+WindScale0=mph
+WindScale1=km/h
+
+
+
 ;-------------------------------------
 ;Wifi app
 
@@ -193,6 +226,7 @@ WifiSub1C=Cài đặt chia sẻ
 
 WifiSub2A=Quản lý thiết bị
 WifiSub2B=Đang tìm thiết bị...
+
 
 PopupMenuWifi1.0=Bật Bluetooth
 PopupMenuWifi1.1=Tắt Bluetooth
@@ -247,8 +281,8 @@ CopyItem8=chữ-gạch-đầu-hàng
 
 UpdateItem1=Tải xuống phiên bản mới nhất
 
-UpdateItem2.0="[&MeasureAppName[#*CURRENTSECTION*]] đã cập nhật"
-UpdateItem2.1="Cập nhật [&MeasureAppName[#*CURRENTSECTION*]]"
+UpdateItem2.0=[&MeasureAppName[#*CURRENTSECTION*]] đã cập nhật
+UpdateItem2.1=Cập nhật [&MeasureAppName[#*CURRENTSECTION*]]
 
 UpdateItem3=Tải về ngay
 UpdateItem4=Tắt thông báo cập nhật
@@ -265,11 +299,13 @@ UpdateSub1C=Không thông báo
 RestartText1=Hãy khởi động lại để thay đổi lựa chọn của bạn
 RestartButtonText1=Khởi động lại chương trình
 
+
 ;-------------------------------------
 ; Update Notification window
 
 UpdateText1=Droptop cần được đóng trước khi cập nhật
 UpdateButtonText1=Thoát ngay
+
 ;-------------------------------------
 ;Context/Dialog menus
 ;-------------------------------------
@@ -303,6 +339,8 @@ Context3Item1=Di chuyển & sắp xếp lại ứng dụng
 Context3Item2.0=[MeasureAppName0] tùy chọn
 Context3Item2.2=Bản cập nhật có sẵn
 
+; Community app slot with no app (Droptop_Store). Clicking it opens the community apps store.
+; Community app slot 6-10 without the Supporter version.
 Context3Item3.1=Di chuyển sang trái
 Context3Item3.2=Di chuyển sang phải
 
@@ -317,13 +355,13 @@ FunctionTitle1=Tự động ẩn
 FunctionTitle2=Chỉ hiện trên màn hình chính
 
 FunctionTitle1A=Chuyển sang chế độ tự động ẩn
-FunctionTitle1B="Droptop sẽ hiển thị khi trỏ chuột được đưa lên trên cùng#CRLF#màn hình, và ẩn đi khi không sử dụng."
+FunctionTitle1B=Droptop sẽ hiển thị khi trỏ chuột được đưa lên trên cùng#CRLF#màn hình, và ẩn đi khi không sử dụng.
 
 FunctionTitle2A=Chuyển sang chế độ chỉ hiện trên màn hình chính
 FunctionTitle2B=Droptop sẽ chỉ hiển thị trên màn hình chính.
 
 FunctionTitle3A=Chuyển sang chế độ luôn hiện
-FunctionTitle3B="Droptop sẽ luôn hiển thị trên cùng màn hình,#CRLF#ngay cả khi cửa sổ được phóng to."
+FunctionTitle3B=Droptop sẽ luôn hiển thị trên cùng màn hình,#CRLF#ngay cả khi cửa sổ được phóng to.
 
 FunctionAction1=Đóng
 FunctionAction2=Áp dụng ngay
@@ -332,20 +370,37 @@ FunctionAction2=Áp dụng ngay
 ;Move Monitor dialog menu
 
 MoveMonitorTitle1=Chọn một màn hình
-MoveMonitorTitle2="Đã phát hiện [#NumberOfMonitors] màn hình"
+MoveMonitorTitle2=Đã phát hiện [#NumberOfMonitors] màn hình
 
 MoveMonitorAction0=Đóng
 MoveMonitorAction1=Xác nhận vị trí mới
+
 ;-------------------------------------
 ;Settings menu
 ;-------------------------------------
 
 ThemeName1=Mặc định
 ThemeName2=Phối màu
+ThemeName3=MacOS Sequoia
 ThemeName4=Trong suốt
 ThemeName5=Phẳng & rắn
+ThemeName6=Cathode
+ThemeName7=Dapill
+ThemeName8=Ubuntu
+ThemeName9=Windows 95
+ThemeName10=iPadOS 26
 ThemeName11=Cổ điển
+ThemeName12=ChromeOS
 ThemeName13=Tối giản
+ThemeName14=Distro
+ThemeName15=Windows 12
+ThemeName16=Elementary OS
+ThemeName17=Tranquil
+ThemeName18=Macintosh
+ThemeName19=Gameboy
+ThemeName20=Terminal
+ThemeName21=Senja
+ThemeName22=Discord
 
 ThemeName99=Mẫu
 
@@ -353,13 +408,17 @@ ThemeName99=Mẫu
 
 SettingsTimeFormat10A=Định dạng tuỳ chỉnh
 
+SettingsTimeFormat10B=[#*UserTimeFormat*]
+
+
 SettingsTimeFormatOption1=Hiện giây
 SettingsTimeFormatOption2=Hiện thanh giây
+
 ;-------------------------------------
 ;Startup screen
 ;-------------------------------------
 
-StartP3Title1="Chọn cách#CRLF#Droptop hiển thị trên màn hình"
+StartP3Title1=Chọn cách#CRLF#Droptop hiển thị trên màn hình
 
 StartP3Option1A=Luôn hiện
 StartP3Option1B=Droptop sẽ chiếm một phần màn hình và luôn hiển thị cũng như có thể truy cập được ở đầu màn hình của bạn. (Đề xuất)
@@ -377,9 +436,9 @@ StartP4Title2=Tên người dùng & mật khẩu Gmail
 StartP4Title3=Thiết bị này là...
 StartP4Title4=Nhập vị trí thời tiết
 
-SayPressEnter="Nhấn nhập để lựa chọn sau khi bạn bấm xong."
+SayPressEnter=Nhấn nhập để lựa chọn sau khi bạn bấm xong.
 
-StartP4Notes1="Nhấn Enter sau khi nhập xong.#CRLF##CRLF#* Để bảo mật, Google yêu cầu một mật khẩu duy nhất để truy cập Gmail. Google sẽ tạo mật khẩu đó cho bạn."
+StartP4Notes1=Nhấn Enter sau khi nhập xong.#CRLF##CRLF#* Để bảo mật, Google yêu cầu một mật khẩu duy nhất để truy cập Gmail. Google sẽ tạo mật khẩu đó cho bạn.
 StartP4Notes2=Tạo mật khẩu ngay
 StartP4Notes3=Dán mật khẩu đã tạo của tôi
 
@@ -406,13 +465,13 @@ StartP6Title1=Chọn một chủ đề
 
 ;-------------------------------------
 
-StartP7Title1="Mua Gói Cao Cấp#CRLF#để hỗ trợ dự án này"
+StartP7Title1=Mua Gói Cao Cấp#CRLF#để hỗ trợ dự án này
 
 StartP7Credit4=Ứng dụng nhúng
 
 StartP7Notes1=Mở khóa ngay:
-StartP7Notes2="➜ 6 thư mục bổ sung#CRLF#➜ 18 chủ đề bổ sung#CRLF#➜ icon Home#CRLF#➜ Cập nhật & tính năng mới"
-StartP7Notes3="Mua chỉ với: $#DroptopSalePrice#"
+StartP7Notes2=➜ 6 thư mục bổ sung#CRLF#➜ 18 chủ đề bổ sung#CRLF#➜ icon Home#CRLF#➜ Cập nhật & tính năng mới
+StartP7Notes3=Mua chỉ với: $#DroptopSalePrice#
 StartP7Notes4=Không sống ở Mỹ? Mã giảm giá sẽ được áp dụng tự động để đảm bảo giá tỷ lệ thuận với nội tệ và chi phí sinh hoạt của bạn.
 
 StartP7Button1=Nhận Phiên bản Cao cấp
@@ -442,19 +501,20 @@ TutorialTitle5=Truy cập vào cài đặt
 TutorialTitle6=Bạn đã xong
 
 TutorialContent1=Nhấp chuột phải vào các icon ứng dụng ở trên để thêm hoặc xóa ứng dụng khỏi thanh, di chuyển ứng dụng hoặc truy cập các tùy chọn có sẵn của chúng.
-TutorialContent3="Đổi tên, sắp xếp hoặc sửa đổi các thư mục.#CRLF##CRLF#Nhấp chuột phải vào bất kỳ thư mục nào và chọn Cài đặt thư mục để thực hiện thay đổi."
+TutorialContent3=Đổi tên, sắp xếp hoặc sửa đổi các thư mục.#CRLF##CRLF#Nhấp chuột phải vào bất kỳ thư mục nào và chọn Cài đặt thư mục để thực hiện thay đổi.
 TutorialContent4=Đặt biểu tượng trang chủ của bạn trong phần cài đặt. Nâng cấp lên Phiên bản Supporter để tải lên hình ảnh biểu tượng tùy chỉnh của riêng bạn!
 TutorialContent5=Nhấn nút Home để mở Cài đặt Droptop cho phép bạn thay đổi màu sắc, độ mờ, ngôn ngữ, tùy chọn ứng dụng và nhiều hơn nữa.
-TutorialContent6="Nhấp chuột phải vào phần trống trên thanh để xem thêm tùy chọn, bao gồm chia tỷ lệ kích thước và lựa chọn màn hình.#CRLF##CRLF#Nếu cần trợ giúp, tham gia Discord để nhận hỗ trợ."
+TutorialContent6=Nhấp chuột phải vào phần trống trên thanh để xem thêm tùy chọn, bao gồm chia tỷ lệ kích thước và lựa chọn màn hình.#CRLF##CRLF#Nếu cần trợ giúp, tham gia Discord để nhận hỗ trợ.
+
 
 ;-------------------------------------
 ;Update screen
 
-UpdateTitleA="Đã cập nhật phiên bản #SkinVersion#.#SkinVersionMini#"
+UpdateTitleA=Đã cập nhật phiên bản #SkinVersion#.#SkinVersionMini#
 UpdateTitleB=Bạn đã mua Gói Cao cấp chưa?
 
 UpdateTextA=Xem kênh 📣╏announcements trên Discord để xem các thay đổi.
-UpdateTextB="Giữ cho Droptop luôn cập nhật bằng cách hỗ trợ $#DroptopSalePrice# cho nhóm phát triển Droptop."
+UpdateTextB=Giữ cho Droptop luôn cập nhật bằng cách hỗ trợ $#DroptopSalePrice# cho nhóm phát triển Droptop.
 
 
 ;-------------------------------------
@@ -472,9 +532,9 @@ ErrorButtonTextB=Đã được cài đặt
 
 UpgradeTitleA=Thích Droptop không?
 
-UpgradeTextA="Mua Gói Supporter chỉ với $#DroptopSaleDiscount# với mã giảm giá: #DISCOUNTCODE#. Ưu đãi có hạn."
+UpgradeTextA=Mua Gói Supporter chỉ với $#DroptopSaleDiscount# với mã giảm giá: #DISCOUNTCODE#. Ưu đãi có hạn.
 
-UpgradeButtonText="Mua với giá #DroptopSaleDiscount# (giảm giá #DroptopSalePercent#%)"
+UpgradeButtonText=Mua với giá #DroptopSaleDiscount# (giảm giá #DroptopSalePercent#%)
 
 ;-------------------------------------
 ;New settings menu
@@ -509,8 +569,8 @@ SetHomeCategory6=Ký hiệu
 
 ;-------------------------------------
 
-SettingsTheme1="Bật chủ đề [#ThemeName[#SettingsMenuIndex]]"
-SettingsTheme2="Phát triển bởi #CustomThemeAuthor#"
+SettingsTheme1=Bật chủ đề [#ThemeName[#SettingsMenuIndex]]
+SettingsTheme2=Phát triển bởi #CustomThemeAuthor#
 SettingsTheme3=Nhận chủ đề cộng đồng
 SettingsTheme4=Mở trình tạo chủ đề
 
@@ -697,6 +757,7 @@ SettingsAdvanced9=Tắt Bluetooth
 
 ;-------------------------------------
 
+
 SettingsAnimationStyle3=Nhanh
 
 ;-------------------------------------
@@ -727,7 +788,7 @@ SettingsCommunityApps2.2=Cách tạo một ứng dụng
 
 ;-------------------------------------
 
-SettingsFolderOption1="Đổi tên [#FolderTitle[#SlotFolder[#*SettingsMenuIndex2*]]]"
+SettingsFolderOption1=Đổi tên [#FolderTitle[#SlotFolder[#*SettingsMenuIndex2*]]]
 SettingsFolderOption2=Đổi vị trí thư mục
 SettingsFolderOption3=Lọc...
 SettingsFolderOption4=Sắp xếp tăng dần
@@ -737,6 +798,8 @@ SettingsFolderOption7=Hiện tệp hệ thống
 SettingsFolderOption8=Hiện mục ẩn
 SettingsFolderOption9=Hiện phần mở rộng tệp
 SettingsFolderOption10=Hiện trên thanh
+
+
 
 SettingsFolderSort1=Lọc bằng tên
 SettingsFolderSort2=Lọc bằng loại
@@ -800,9 +863,13 @@ SettingsBattery2=Màu sắc icon pin
 SettingsBattery3=Luôn hiện dòng đèn
 SettingsBattery4=Hiện thông tin pin
 
+
+
 SettingsDownloads1=Đổi vị trí tải về
 
 SettingsRecent1=Lọc tệp gần đây
+
+
 
 SettingsNoAppOptions=Ko có tùy chọn khả dụng
 
@@ -837,6 +904,7 @@ SettingsUpdateText4=Mua Gói Cao cấp
 
 gamesfol2=Chiến dịch
 gamesfol3=Giải trí
+gamesfol4=Indie
 gamesfol5=Nhiều người chơi cục bộ
 gamesfol6=Nhiều người chơi trực tuyến
 gamesfol7=Mô phỏng
@@ -845,11 +913,13 @@ gamesfol9=Thực tế ảo
 gamescamfol1=Hành động
 gamescamfol2=Kinh dị
 gamescamfol3=Thư giãn
+gamescamfol4=RPG
 gamescamfol5=Sinh tồn
 gameslocfol1=Phối hợp
 gameslocfol2=Bữa tiệc
 gameslocfol3=Đấu với
 gamesonlfol1=Trận chiến sinh tử
+gamesonlfol2=MMO
 gamesonlfol3=Bắn súng
 gamesonlfol4=Chiến Lược
 
@@ -869,16 +939,20 @@ podcastsfol7=Tọa đàm
 
 bookmarksfol1=Tin tức & Truyền thông
 bookmarksfol2=Công cụ trực tuyến
+bookmarksfol3=Spotify Podcasts
 bookmarksfol4=Mua sắm
 
 advanced1=Command Prompt
 advanced2=Quản lý thiết bị
 advanced3=Dọn dẹp ổ đĩa
 advanced4=Quản lý ổ đĩa
+advanced5=Registry editor
+advanced6=Resource monitor
 advanced7=Ứng dụng khởi động
 advanced8=Không gian lưu trữ
 advanced9=Cấu hình hệ thống
 advanced10=Tường lửa
+advanced11=Windows PowerShell
 advanced12=Dịch vụ Windows
 
 controlfol1=Điều khiển nâng cao
@@ -893,3 +967,7 @@ control8=Thông tin hệ thống
 control9=Trình quản lý tác vụ
 control10=Gỡ cài đặt chương trình
 control11=Tài khoản người dùng
+; Windows Defender exclusion (startup wizard page and Options > Advanced)
+
+; App Builder window
+

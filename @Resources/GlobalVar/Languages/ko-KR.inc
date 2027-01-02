@@ -1,8 +1,17 @@
 [Variables]
-; Only the values that differ from en-US.inc are listed here. Every other key falls back to en-US (see the @IncludeLanguageBase line next to each @IncludeLanguage).
+
 
 FolderName1=앱
 FolderName2=게임
+FolderName4=🔘
+FolderName5=👤
+FolderName6=➕
+FolderName7=🧱
+FolderName8=🕹
+FolderName9=✨
+FolderName10=🍰
+FolderName11=🎵
+FolderName12=📣
 
 FolderAltTitle1=파일
 FolderAltTitle2=편집
@@ -57,6 +66,10 @@ SayNoData=데이터 없음
 SayPictureInPicture=화면 속 화면
 SayConnectionError=서버 연결 오류
 
+
+
+
+
 NotificationCopy=클립보드에 저장됨...
 NotificationPlaying=플레이 중:
 NotificationMail=새 메일:
@@ -70,6 +83,7 @@ PopupMenuFolders1=폴더 위치 열기
 PopupMenuFolders2=폴더 새로고침
 PopupMenuFolders3=이름 & 아이콘 변경
 PopupMenuFolders4=컨텍스트 메뉴
+
 ;-------------------------------------
 ;Apps
 ;-------------------------------------
@@ -82,6 +96,16 @@ AppName6=날씨
 AppName9=다운로드
 AppName11=클립보드
 AppName12=앱 서랍
+AppName13=#CustomAppID1#
+AppName14=#CustomAppID2#
+AppName15=#CustomAppID3#
+AppName16=#CustomAppID4#
+AppName17=#CustomAppID5#
+AppName18=#CustomAppID6#
+AppName19=#CustomAppID7#
+AppName20=#CustomAppID8#
+AppName21=#CustomAppID9#
+AppName22=#CustomAppID10#
 
 ;-------------------------------------
 ;Home app
@@ -92,7 +116,7 @@ HomeItem2=잠금...
 HomeItem3=절전...
 HomeItem4=다시시작...
 HomeItem5=종료...
-HomeItem6="#USER# 로그아웃..."
+HomeItem6=#USER# 로그아웃...
 
 PowerMenu1=잠금
 PowerMenu2=절전
@@ -127,10 +151,10 @@ TimeItem3=Microsoft 시계 열기
 ;-------------------------------------
 ;Mail app
 
-MailItem1="#GmailUsername# 의 우편함"
+MailItem1=#GmailUsername# 의 우편함
 
 MailItem10=메시지 %1 개 도착
-MailItem11="발신자 : #MailAuthor6# 등.."
+MailItem11=발신자 : #MailAuthor6# 등..
 
 MailError1=이메일 주소가 올바르지 않음.
 
@@ -145,9 +169,9 @@ AlarmItem4=Pomodoro 집중 타이머
 AlarmSub1A=알람 벨소리
 
 AlarmSub3A=비활성화
-AlarmSub3B="[#PomoMinutes[#*CURRENTSECTION*]] 분"
+AlarmSub3B=[#PomoMinutes[#*CURRENTSECTION*]] 분
 
-AlarmNotification="[#*AlarmHour*]:[#*AlarmMinute*] 알람이 울리고 있습니다."
+AlarmNotification=[#*AlarmHour*]:[#*AlarmMinute*] 알람이 울리고 있습니다.
 
 ;-------------------------------------
 ;Volume app
@@ -157,7 +181,7 @@ VolumeBox1A=아무것도 재생 되고있지 않음.
 VolumeBox1B=아티스트 없음
 
 
-VolumeTooltip1="WebNowPlaying 확장 프로그램을#CRLF#다운로드 하여 Chrome, Edge, Firefox 등 에서#CRLF#YouTube, Twitch, SoundCloud, Apple Music,#CRLF#YT Music, Pandora, Tidal 등을#CRLF#제어할 수 있습니다.#CRLF##CRLF#"
+VolumeTooltip1=WebNowPlaying 확장 프로그램을#CRLF#다운로드 하여 Chrome, Edge, Firefox 등 에서#CRLF#YouTube, Twitch, SoundCloud, Apple Music,#CRLF#YT Music, Pandora, Tidal 등을#CRLF#제어할 수 있습니다.#CRLF##CRLF#
 VolumeTooltip2=확장 프로그램 다운로드:
 VolumeTooltip3=Tip 끄기
 
@@ -175,8 +199,13 @@ AMPMDay=오늘
 AMPMNight=오늘 밤
 
 WeatherNoData=데이터가 없습니다
+
+TempSymbol0=F
+TempSymbol1=C
+
 WindScale0=mile (시속)
 WindScale1=km (시속)
+
 
 
 ;-------------------------------------
@@ -192,6 +221,8 @@ WifiBox1A=이더넷
 WifiSub1A=연결 문제 해결
 WifiSub1B=속도 테스트 실행
 WifiSub1C=설정 공유
+
+
 
 
 ;-------------------------------------
@@ -236,14 +267,16 @@ CopyItem3=본문 형식
 CopyItem4=대소문자 구분
 CopyItem5=대소문자 반전
 CopyItem6=대소문자 교대
+CopyItem7=snake_case
+CopyItem8=kebab-case
 
 ;-------------------------------------
 ;Update app
 
 UpdateItem1=최신 버전 다운로드
 
-UpdateItem2.0="[&MeasureAppName[#*CURRENTSECTION*]]이(가) 최신 상태입니다."
-UpdateItem2.1="업데이트 [&MeasureAppName[#*CURRENTSECTION*]]]"
+UpdateItem2.0=[&MeasureAppName[#*CURRENTSECTION*]]이(가) 최신 상태입니다.
+UpdateItem2.1=업데이트 [&MeasureAppName[#*CURRENTSECTION*]]]
 
 UpdateItem3=지금 다운받으세요
 UpdateItem4=업데이트 알림 닫기
@@ -259,6 +292,12 @@ UpdateSub1C=알림 안함
 
 RestartText1=다시시작하여 변경사항 적용하기
 RestartButtonText1=프로그램 다시시작
+
+
+;-------------------------------------
+; Update Notification window
+
+
 ;-------------------------------------
 ;Context/Dialog menus
 ;-------------------------------------
@@ -292,6 +331,8 @@ Context3Item1=앱 전환 및 재정렬
 Context3Item2.0=[MeasureAppName0] 설정
 Context3Item2.2=신규 업데이트 발견
 
+; Community app slot with no app (Droptop_Store). Clicking it opens the community apps store.
+; Community app slot 6-10 without the Supporter version.
 Context3Item3.1=왼쪽으로 앱 이동
 Context3Item3.2=오른쪽으로 앱 이동
 
@@ -306,13 +347,13 @@ FunctionTitle1=자동숨기기
 FunctionTitle2=배경화면에 만
 
 FunctionTitle1A=자동숨기기 모드로 전환
-FunctionTitle1B="Droptop은 커서가 화면의 상단 픽셀#CRLF#에 닿으면 나타나고 그렇지 않을 시 사라집니다."
+FunctionTitle1B=Droptop은 커서가 화면의 상단 픽셀#CRLF#에 닿으면 나타나고 그렇지 않을 시 사라집니다.
 
 FunctionTitle2A=바탕화면 전용 모드로 전환
 FunctionTitle2B=Droptop은 바탕화면에만 나타납니다.
 
 FunctionTitle3A=항상 표시 모드로 전환
-FunctionTitle3B="Droptop 바는 화면 상단에 고정되며 #CRLF#창이 최대화되어 있어도 액세스할 수 있습니다."
+FunctionTitle3B=Droptop 바는 화면 상단에 고정되며 #CRLF#창이 최대화되어 있어도 액세스할 수 있습니다.
 
 FunctionAction1=취소
 FunctionAction2=적용
@@ -321,10 +362,11 @@ FunctionAction2=적용
 ;Move Monitor dialog menu
 
 MoveMonitorTitle1=아래에서 디스플레이 선택
-MoveMonitorTitle2="Droptop에서 [#NumberOfMonitors]개의 모니터를 발견했습니다."
+MoveMonitorTitle2=Droptop에서 [#NumberOfMonitors]개의 모니터를 발견했습니다.
 
 MoveMonitorAction0=취소
 MoveMonitorAction1=새 위치 확인
+
 ;-------------------------------------
 ;Settings menu
 ;-------------------------------------
@@ -334,9 +376,15 @@ ThemeName2=색상조화
 ThemeName4=투명
 ThemeName5=매끈한 강체
 ThemeName6=음극
+ThemeName7=Dapill
+ThemeName8=Ubuntu
 ThemeName9=한글 윈도우 95
 ThemeName11=레트로
+ThemeName12=ChromeOS
 ThemeName13=미니멀리즘
+ThemeName14=Distro
+ThemeName15=Windows 12
+ThemeName16=Elementary OS
 ThemeName17=고요
 ThemeName18=매킨토시
 ThemeName19=께임-보이
@@ -348,13 +396,17 @@ ThemeName99=템플렛 샘플
 
 ;---
 
+
+
+
 SettingsTimeFormatOption1=초 단위 표시
 SettingsTimeFormatOption2=초 표시줄 표시
+
 ;-------------------------------------
 ;Startup screen
 ;-------------------------------------
 
-StartP3Title1="Droptop이 사용자의 PC에#CRLF#표시되는 방식을 선택하세요."
+StartP3Title1=Droptop이 사용자의 PC에#CRLF#표시되는 방식을 선택하세요.
 
 StartP3Option1A=항상 Droptop 표시
 StartP3Option1B=화면 공간의 일부에 Droptop이 고정되어 화면 상단에서 볼 수 있습니다. (권장)
@@ -372,7 +424,8 @@ StartP4Title2=Gmail 및 비밀번호
 StartP4Title3=디바이스 종류
 StartP4Title4=날씨 위치 입력
 
-StartP4Notes1="입력 후 Enter 키를 눌러 설정을 완료 합니다.#CRLF##CRLF#* 보안을 위해 Google은 Gmail 액세스에 고유한 비밀번호를 요구합니다. Google에서 고유한 비밀번호를 생성합니다."
+
+StartP4Notes1=입력 후 Enter 키를 눌러 설정을 완료 합니다.#CRLF##CRLF#* 보안을 위해 Google은 Gmail 액세스에 고유한 비밀번호를 요구합니다. Google에서 고유한 비밀번호를 생성합니다.
 StartP4Notes2=지금 비밀번호 생성
 StartP4Notes3=생성된 비밀번호를 붙여넣으세요.
 
@@ -391,19 +444,20 @@ StartP5Size3=크게
 
 ;-------------------------------------
 
+
 ;-------------------------------------
 
 StartP6Title1=시작 테마 선택
 
 ;-------------------------------------
 
-StartP7Title1="서포터 버전으로 업그레이드하여#CRLF#이 프로젝트를 지원하세요."
+StartP7Title1=서포터 버전으로 업그레이드하여#CRLF#이 프로젝트를 지원하세요.
 
 StartP7Credit4=플러그인
 
 StartP7Notes1=지금 언락:
-StartP7Notes2="➜ 6 개의 추가 폴더#CRLF#➜ 18개의 추가 테마#CRLF#➜ 당신만의 홈 버튼 아이콘#CRLF#➜ 업데이트 및 신규기능"
-StartP7Notes3="단돈 #DroptopSalePrice#$!"
+StartP7Notes2=➜ 6 개의 추가 폴더#CRLF#➜ 18개의 추가 테마#CRLF#➜ 당신만의 홈 버튼 아이콘#CRLF#➜ 업데이트 및 신규기능
+StartP7Notes3=단돈 #DroptopSalePrice#$!
 StartP7Notes4=혹시 미국에 거주중이 아니라 딸라를 내기 어려운 당신! Droptop Four는 현지 화폐로 환전되어 결제할 수 있습니다!
 
 StartP7Button1=서포터 버전 받기
@@ -433,19 +487,20 @@ TutorialTitle5=많은 옵션들
 TutorialTitle6=기본중 기본
 
 TutorialContent1=보기에서 앱을 추가하거나 제거하려면 시스템 트레이 아이콘을 마우스 오른쪽 버튼으로 클릭합니다.
-TutorialContent3="폴더의 이름을 바꾸거나 정렬하거나 수정합니다. 폴더를 마우스 오른쪽 버튼으로 클릭하고 폴더 설정을 선택하여 변경하십시오."
+TutorialContent3=폴더의 이름을 바꾸거나 정렬하거나 수정합니다. 폴더를 마우스 오른쪽 버튼으로 클릭하고 폴더 설정을 선택하여 변경하십시오.
 TutorialContent4=설정에서 홈 아이콘을 설정하세요. Supporter 버전으로 업그레이드하여 나만의 맞춤 아이콘 이미지를 업로드하세요!
 TutorialContent5=홈 버튼을 클릭하면 색상, 불투명도, 언어, 앱 옵션 등을 구성할 수 있는 Droptop 설정 메뉴를 실행할 수 있습니다.
-TutorialContent6="크기 조정 및 모니터 선택을 포함한 추가 옵션을 찾으려면 막대의 빈 공간을 마우스 오른쪽 버튼으로 클릭합니다."
+TutorialContent6=크기 조정 및 모니터 선택을 포함한 추가 옵션을 찾으려면 막대의 빈 공간을 마우스 오른쪽 버튼으로 클릭합니다.
+
 
 ;-------------------------------------
 ;Update screen
 
-UpdateTitleA="#SkinVersion#.#SkinVersionMini# 버전으로 업데이트 하세요."
+UpdateTitleA=#SkinVersion#.#SkinVersionMini# 버전으로 업데이트 하세요.
 UpdateTitleB=서포터 버전을 구매하셨나요?
 
-UpdateTextA="최신소식은 Droptop의 공식 디스코드 #📣╏announcements 채널에서 확인해주세요!"
-UpdateTextB="개발팀을 지원하여 프로젝트를 이어나갈 수 있게 해주세요!"
+UpdateTextA=최신소식은 Droptop의 공식 디스코드 #📣╏announcements 채널에서 확인해주세요!
+UpdateTextB=개발팀을 지원하여 프로젝트를 이어나갈 수 있게 해주세요!
 
 
 ;-------------------------------------
@@ -463,9 +518,9 @@ ErrorButtonTextB=이미 설치되었습니다.
 
 UpgradeTitleA=저기요! 혹시 Droptop을 잘 이용하고 계신가요?
 
-UpgradeTextA="Droptop: Supporter Version을 한정 시간동안 할인코드: #DISCOUNTCODE# 으로 $#DroptopSaleDiscount# USD에 구매해보세요!"
+UpgradeTextA=Droptop: Supporter Version을 한정 시간동안 할인코드: #DISCOUNTCODE# 으로 $#DroptopSaleDiscount# USD에 구매해보세요!
 
-UpgradeButtonText="할인가 $#DroptopSaleDiscount#  (#DroptopSalePercent#% 할인중!)"
+UpgradeButtonText=할인가 $#DroptopSaleDiscount#  (#DroptopSalePercent#% 할인중!)
 
 ;-------------------------------------
 ;New settings menu
@@ -500,8 +555,8 @@ SetHomeCategory6=상징
 
 ;-------------------------------------
 
-SettingsTheme1="[#ThemeName[#SettingsMenuIndex]] 테마 활성"
-SettingsTheme2="제작 : #CustomThemeAuthor#"
+SettingsTheme1=[#ThemeName[#SettingsMenuIndex]] 테마 활성
+SettingsTheme2=제작 : #CustomThemeAuthor#
 SettingsTheme3=커뮤니티 테마 받기
 SettingsTheme4=테마 빌더 열기
 
@@ -686,6 +741,7 @@ SettingsAdvanced4=DPI 스케일링 비활성화
 
 ;-------------------------------------
 
+
 SettingsAnimationStyle3=빠르게
 
 ;-------------------------------------
@@ -716,7 +772,7 @@ SettingsCommunityApps2.2=앱을 만드는 방법
 
 ;-------------------------------------
 
-SettingsFolderOption1="이름 변경 [#FolderTitle[#SlotFolder[#*SettingsMenuIndex2*]]]"
+SettingsFolderOption1=이름 변경 [#FolderTitle[#SlotFolder[#*SettingsMenuIndex2*]]]
 SettingsFolderOption2=폴더 위치 변경
 SettingsFolderOption3=정렬 기준...
 SettingsFolderOption4=오름차순 정렬
@@ -726,6 +782,8 @@ SettingsFolderOption7=시스템 파일 표시
 SettingsFolderOption8=숨겨진 항목 표시
 SettingsFolderOption9=확장 프로그램 표시
 SettingsFolderOption10=상단 바에 표시
+
+
 
 SettingsFolderSort1=이름
 SettingsFolderSort2=항목 유형
@@ -789,9 +847,13 @@ SettingsBattery2=배터리 색상 사용
 SettingsBattery3=백라이트 바 항상 시
 SettingsBattery4=베터리 정보 표시
 
+
+
 SettingsDownloads1=다운로드 위치 변경
 
 SettingsRecent1=최근 파일 필터링(RegEx)
+
+
 
 SettingsNoAppOptions=앱 옵션이 없음
 
@@ -841,6 +903,7 @@ gameslocfol1=협동
 gameslocfol2=파티
 gameslocfol3=대전게임
 gamesonlfol1=배틀 로얄
+gamesonlfol2=MMO
 gamesonlfol3=슈팅
 gamesonlfol4=전략
 
@@ -873,6 +936,7 @@ advanced7=시작 앱
 advanced8=저장공간
 advanced9=시스템 설정
 advanced10=Windows 방화벽
+advanced11=Windows PowerShell
 advanced12=Windows 서비스
 
 controlfol1=고급 컨트롤
@@ -887,3 +951,7 @@ control8=시스템 정보
 control9=작업 관리자
 control10=프로그램 제거
 control11=사용자 계정
+; Windows Defender exclusion (startup wizard page and Options > Advanced)
+
+; App Builder window
+

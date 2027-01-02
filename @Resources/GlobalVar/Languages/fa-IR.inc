@@ -1,5 +1,5 @@
 [Variables]
-; Only the values that differ from en-US.inc are listed here. Every other key falls back to en-US (see the @IncludeLanguageBase line next to each @IncludeLanguage).
+
 
 FolderName1=اپ های برگزیده
 FolderName2=بازی ها
@@ -49,6 +49,10 @@ SayRecommended=پیشنهادی
 SayContinue=ادامه
 SayDisabled=غیرفعال
 
+
+
+
+
 NotificationCopy=در کلیپبرد ذخیره شد
 NotificationPlaying=درحال پخش
 NotificationMail=ایمیل جدید
@@ -58,6 +62,7 @@ FoldersItem0A=ایجاد میانبر
 FoldersItem0B=پوشه خالی
 
 PopupMenuFolders1=بازکردن مکان پوشه
+
 ;-------------------------------------
 ;Apps
 ;-------------------------------------
@@ -75,7 +80,7 @@ HomeItem2=قفل...
 HomeItem3=خواب...
 HomeItem4=راه اندازی مجدد...
 HomeItem5=خاموش...
-HomeItem6="خروج از کاربر #USER#..."
+HomeItem6=خروج از کاربر #USER#...
 
 PowerMenu1=قفل
 PowerMenu2=خواب
@@ -109,10 +114,10 @@ TimeItem2.0=مشاهده تقویم گوگل
 ;-------------------------------------
 ;Mail app
 
-MailItem1="صندوق ورودی #GmailUsername#"
+MailItem1=صندوق ورودی #GmailUsername#
 
 MailItem10=1% پیام جدید
-MailItem11="از #MailAuthor# و بیشتر"
+MailItem11=از #MailAuthor# و بیشتر
 
 MailError1=آدرس ایمیل تعیین نشده
 
@@ -127,6 +132,7 @@ AlarmSub1A=آهنگ زنگ هشدار
 
 AlarmSub3A=غیرفعال
 
+
 ;-------------------------------------
 ;Volume app
 
@@ -135,7 +141,7 @@ VolumeBox1A=هیچ چیز درحال پخش نیست
 VolumeBox1B=بدون هنرمند
 
 
-VolumeTooltip1="گرفتن افزونه WebNowPlaying برای فعال سازی کنترل #Youtube"
+VolumeTooltip1=گرفتن افزونه WebNowPlaying برای فعال سازی کنترل #Youtube
 VolumeTooltip2=گرفتن افزونه برای...
 VolumeTooltip3=لغو کردن...
 
@@ -156,8 +162,10 @@ WeatherNoData=داده ای یافت نشد
 
 TempSymbol0=ف
 TempSymbol1=س
+
 WindScale0=م/س
 WindScale1=کم/س
+
 
 
 ;-------------------------------------
@@ -167,11 +175,19 @@ WifiItem1=به شبکه متصل شوید
 WifiItem2=تنظیمات شبکه
 WifiItem3=گزینه های بیشتر
 
+
 WifiSub1A=اصلاح ارتباط
 WifiSub1B=تست سرعت شبکه
 
+
+
+
 ;-------------------------------------
 ;Battery app
+
+
+
+
 
 ;-------------------------------------
 ;Downloads app
@@ -187,6 +203,7 @@ RecentItem1=هیچگونه فایل اخیر...
 
 RecentInfo1A=حذف گزینه های اخیر؟
 
+
 ;-------------------------------------
 ;Paperclip app
 
@@ -198,6 +215,24 @@ CopyItem5=فقط حرف اول کوچک
 CopyItem6=کوچک بزرگ
 CopyItem7=مارگونه
 CopyItem8=کباب گونه
+
+;-------------------------------------
+;Update app
+
+
+
+
+
+
+;-------------------------------------
+;Restart window
+
+
+
+;-------------------------------------
+; Update Notification window
+
+
 ;-------------------------------------
 ;Context/Dialog menus
 ;-------------------------------------
@@ -219,8 +254,13 @@ Context2Item2=تنظیمات پوشه
 
 Context2Item2B=گزینه های بیشتر
 
+
 ;-------------------------------------
 ;Apps context menu
+
+
+; Community app slot with no app (Droptop_Store). Clicking it opens the community apps store.
+; Community app slot 6-10 without the Supporter version.
 
 
 ;-------------------------------------
@@ -230,13 +270,13 @@ FunctionTitle1=مخفی سازی اتوماتیک
 FunctionTitle2=فقط دسکتاپ
 
 FunctionTitle1A=تغییر به حالت مخفی سازی اتوماتیک
-FunctionTitle1B="هنگامی که موس بالاترین پیکسل رو لمس می کند دراپ تاپ به نمایش در بیاید، هنگامی که به آن نیاز ندارید مخفی شود ."
+FunctionTitle1B=هنگامی که موس بالاترین پیکسل رو لمس می کند دراپ تاپ به نمایش در بیاید، هنگامی که به آن نیاز ندارید مخفی شود .
 
 FunctionTitle2A=تغییر به حالت فقط دسکتاپ
 FunctionTitle2B=دراپ تاپ فقط برروی دسکتاپ به نمایش در بیاید .
 
 FunctionTitle3A=تغییر به حالت همواره در حال نمایش
-FunctionTitle3B="دراپ تاپ همواره در بالای نمایشگر قابل مشاهده است ، حتی هنگامی که برنامه ها در حالت تمام صفحه هستند ."
+FunctionTitle3B=دراپ تاپ همواره در بالای نمایشگر قابل مشاهده است ، حتی هنگامی که برنامه ها در حالت تمام صفحه هستند .
 
 FunctionAction1=لغو
 FunctionAction2=ثبت تغییرات
@@ -244,8 +284,10 @@ FunctionAction2=ثبت تغییرات
 ;-------------------------------------
 ;Move Monitor dialog menu
 
+
 MoveMonitorAction0=لغو
 MoveMonitorAction1=تایید مکان جدید
+
 ;-------------------------------------
 ;Settings menu
 ;-------------------------------------
@@ -255,19 +297,32 @@ ThemeName2=هم رنگ
 ThemeName4=شفاف
 ThemeName5=صاف و یکدست
 ThemeName6=کاتود
+ThemeName7=Dapill
+ThemeName8=Ubuntu
 ThemeName9=ویندوز 95
 ThemeName11=رترو
 ThemeName13=مینیمال
+ThemeName14=Distro
+ThemeName16=Elementary OS
 ThemeName17=آرام
 ThemeName18=مکینتاش
 ThemeName19=گیم بوی
 ThemeName20=ترمینال
+ThemeName21=Senja
 ThemeName22=دیسکورد
+
+
+;---
+
+
+
+
+
 ;-------------------------------------
 ;Startup screen
 ;-------------------------------------
 
-StartP3Title1="نوع نمایش دراپ تاپ را انتخاب کنید"
+StartP3Title1=نوع نمایش دراپ تاپ را انتخاب کنید
 
 StartP3Option1A=همواره دراپ تاپ را نمایش بده
 StartP3Option1B=دراپ تاپ محدوده ای از نمایشگر را اشغال کرده و همواره قابل مشاهده میباشد .
@@ -284,7 +339,8 @@ StartP4Title1=تنظیمات
 StartP4Title2=نام کاربری و رمز عبور جیمیل
 StartP4Title4=مکان جغرافیایی اطلاعات آب و هوا
 
-StartP4Notes1="کلید Enter را پس از اتمام نوشتن فشار دهید .#CRLF##CRLF#* برای رعایت اصول امنیتی ، جهت دسترسی به جیمیل نیازمند کلمه عبور منحصر به فرد میباشید ،  گوگل برای شما یک کلمه منحصر به فرد عبور ایجاد میکند ."
+
+StartP4Notes1=کلید Enter را پس از اتمام نوشتن فشار دهید .#CRLF##CRLF#* برای رعایت اصول امنیتی ، جهت دسترسی به جیمیل نیازمند کلمه عبور منحصر به فرد میباشید ،  گوگل برای شما یک کلمه منحصر به فرد عبور ایجاد میکند .
 StartP4Notes2=همین الان کلمه عبور ایجاد کن
 
 StartP4Weather1=سلسیوس
@@ -301,13 +357,15 @@ StartP5Size3=بزرگ
 
 ;-------------------------------------
 
+
 ;-------------------------------------
 
 StartP6Title1=یک رنگ را انتخاب کنید
 
 ;-------------------------------------
 
-StartP7Title1="با ارتقا به نسخه پشتیبان از این پروژه حمایت کنید"
+StartP7Title1=با ارتقا به نسخه پشتیبان از این پروژه حمایت کنید
+
 
 
 StartP7Button1=دریافت نسخه پشتیبان
@@ -337,18 +395,28 @@ TutorialTitle5=خیلی گزینه های بیشتر
 TutorialTitle6=همین
 
 TutorialContent1=برای نمایش و مخفی سازی آیکون برنامه ها صرفا کلیک راست موس را روی سینی وظیفه فشار دهید .
-TutorialContent3="برای تغییر نام ، چینش و یا تغییر نوار ابزارها ، روی هر کدام راست کلیک کرده و گزینه ّFolder settings را انتخاب کنید."
+TutorialContent3=برای تغییر نام ، چینش و یا تغییر نوار ابزارها ، روی هر کدام راست کلیک کرده و گزینه ّFolder settings را انتخاب کنید.
 TutorialContent5=برروی دکمه خانه کلیک کنید و از گزینه تنظیمات دراپ تاپ به تغییر رنگ ، شفافیت ، زبان ، تنظیمات برنامه و خیلی گزینه های بیشتر دسترسی پیدا کنید .
-TutorialContent6="برای یافتن گزینه های شخصی سازی بیشتر روی فضای خالی نوار راست کلیک کنید ، همچون اندازه و انتخاب نمایشگر ."
+TutorialContent6=برای یافتن گزینه های شخصی سازی بیشتر روی فضای خالی نوار راست کلیک کنید ، همچون اندازه و انتخاب نمایشگر .
+
 
 ;-------------------------------------
 ;Update screen
 
+
+
+
 ;-------------------------------------
 ;Error install screen
 
+
+
+
 ;-------------------------------------
 ;Upgrade screen
+
+
+
 
 ;-------------------------------------
 ;New settings menu
@@ -369,9 +437,11 @@ SettingsMain9=تغییر زبان
 
 ;-------------------------------------
 
+
+
 ;-------------------------------------
 
-SettingsTheme1="انتخاب این پوسته"
+SettingsTheme1=انتخاب این پوسته
 SettingsTheme3=مضامین جامعه را بدست آورید
 
 ;-------------------------------------
@@ -412,6 +482,7 @@ SettingsAutohide1=تنظیم تاخیر در مخفی سازی خودکار
 SettingsAutohideDelay1=بدون تاخیر
 
 
+
 ;-------------------------------------
 
 SettingsMenuOptions1=کلیک وسط برروی محتویات پوشه...
@@ -440,6 +511,7 @@ SettingsCenterTopbarOption4=20 ٪ جبران
 
 SettingsFont2=تغییر اندازه فونت
 
+
 SettingsFontSize1=اندازه فونت 3-
 SettingsFontSize2=اندازه فونت 2-
 SettingsFontSize3=اندازه فونت 1-
@@ -455,6 +527,7 @@ SettingsFontPosition4=مکان فونت 0
 SettingsFontPosition5=مکان فونت 1+
 SettingsFontPosition6=مکان فونت 2+
 SettingsFontPosition7=مکان فونت 3+
+
 
 SettingsCharacterSpacing1=فاصله شخصیت -3
 SettingsCharacterSpacing2=فاصله شخصیت -2
@@ -513,22 +586,30 @@ SettingsShadows5=سایه شیب دار برروی نوار بالا
 
 ;-------------------------------------
 
+
 ;-------------------------------------
 
 SettingsAdvanced2=استفاده از AHK. به جای EXE.
 
 ;-------------------------------------
 
+
+
 ;-------------------------------------
+
 
 SettingsOptionsShutdown1.0=راه اندازی مجدد بارانی
 SettingsOptionsShutdown2.0=خروجی
+
+
 SettingsOptionsConfirm=مطمئنی؟
 
 
 ;-------------------------------------
 
 SettingsCommunityApps1=دریافت برنامه های انجمن
+
+
 
 ;-------------------------------------
 
@@ -542,6 +623,8 @@ SettingsFolderOption8=نمایش فایل های مخفی
 SettingsFolderOption9=نمایش پسوند فایل ها
 SettingsFolderOption10=نمایش در نوار بالایی
 
+
+
 SettingsFolderSort1=مرتب سازی براساس نام
 SettingsFolderSort2=مرتب سازی براساس نوع
 SettingsFolderSort3=مرتب سازی براساس اندازه
@@ -549,6 +632,7 @@ SettingsFolderSort4=مرتب سازی براساس آخرین تغییر
 SettingsFolderSort5=مرتب سازی براساس تاریخ ایجاد
 
 ;-------------------------------------
+
 
 SettingsTime1=تغییر فرمت تاریخ
 SettingsTime2=تغییر نوع ساعت وسط
@@ -573,12 +657,20 @@ SettingsVolumeSkip3=15 ثانیه
 SettingsVolumeSkip4=30 ثانیه
 SettingsVolumeSkip5=60 ثانیه
 
+
+
 SettingsWeather1=تنظیم مکان جغرافیایی آب و هوا
 SettingsWeather2=نمایش واحد دما به سلسیوس
+
+
+
+
 
 SettingsDownloads1=تغییر مکان بارگذاری
 
 SettingsRecent1=فیلتر کردن فایل های اخیر(RegEx)
+
+
 
 SettingsNoAppOptions=گزینه های برنامه موجود وجود ندارد
 
@@ -603,4 +695,19 @@ SettingsDeveloper5=ابزار اشکال زدایی
 SettingsUpdateText1=درحال جست و جو...
 SettingsUpdateText3=نسخه [NewVersionNum].[NewMiniVersionNum] موجود است
 SettingsUpdateText4=دریافت نسخه پشتیبان
+
+
+
+;-------------------------------------
+;Folder names
+
+
+
+
+
+
+
+; Windows Defender exclusion (startup wizard page and Options > Advanced)
+
+; App Builder window
 

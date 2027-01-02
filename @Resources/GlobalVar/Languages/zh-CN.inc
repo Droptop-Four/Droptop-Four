@@ -1,8 +1,10 @@
 [Variables]
-; Only the values that differ from en-US.inc are listed here. Every other key falls back to en-US (see the @IncludeLanguageBase line next to each @IncludeLanguage).
+
 
 FolderName1=应用
 FolderName2=游戏
+FolderName5=👤
+FolderName6=➕
 
 FolderAltTitle4=前往
 
@@ -52,6 +54,10 @@ SayNoData=没有数据
 SayPictureInPicture=画中画
 SayConnectionError=连接服务器失败
 
+
+
+
+
 NotificationCopy=已复制到剪贴板...
 NotificationPlaying=现正播放：
 NotificationMail=新邮件：
@@ -65,6 +71,7 @@ PopupMenuFolders1=开启档案位置
 PopupMenuFolders2=刷新文件夹
 PopupMenuFolders3=重命名/更改图标
 PopupMenuFolders4=右键菜单
+
 ;-------------------------------------
 ;Apps
 ;-------------------------------------
@@ -77,6 +84,16 @@ AppName6=天气
 AppName9=下载
 AppName11=剪切板
 AppName12=App抽屉
+AppName13=#CustomAppID1#
+AppName14=#CustomAppID2#
+AppName15=#CustomAppID3#
+AppName16=#CustomAppID4#
+AppName17=#CustomAppID5#
+AppName18=#CustomAppID6#
+AppName19=#CustomAppID7#
+AppName20=#CustomAppID8#
+AppName21=#CustomAppID9#
+AppName22=#CustomAppID10#
 
 ;-------------------------------------
 ;Home app
@@ -87,7 +104,7 @@ HomeItem2=锁定⋯⋯
 HomeItem3=睡眠⋯⋯
 HomeItem4=重新启动⋯⋯
 HomeItem5=关机⋯⋯
-HomeItem6="登出 #USER#⋯⋯"
+HomeItem6=登出 #USER#⋯⋯
 
 PowerMenu1=锁定
 PowerMenu2=睡眠
@@ -122,10 +139,10 @@ TimeItem3=打开 Microsoft 时钟
 ;-------------------------------------
 ;Mail app
 
-MailItem1="#GmailUsername# 收件匣"
+MailItem1=#GmailUsername# 收件匣
 
 MailItem10=还有%1则讯息
-MailItem11="来自 #MailAuthor6# 及更多..."
+MailItem11=来自 #MailAuthor6# 及更多...
 
 MailError1=并无电邮地址
 
@@ -140,9 +157,9 @@ AlarmItem4=番茄计时器
 AlarmSub1A=闹钟铃声
 
 AlarmSub3A=已停用
-AlarmSub3B="[#PomoMinutes[#*CURRENTSECTION*]] 分钟"
+AlarmSub3B=[#PomoMinutes[#*CURRENTSECTION*]] 分钟
 
-AlarmNotification="您的 [#*AlarmHour*]:[#*AlarmMinute*] 闹钟正在响铃"
+AlarmNotification=您的 [#*AlarmHour*]:[#*AlarmMinute*] 闹钟正在响铃
 
 ;-------------------------------------
 ;Volume app
@@ -152,7 +169,7 @@ VolumeBox1A=现在尚未播放内容
 VolumeBox1B=并无作者
 
 
-VolumeTooltip1="取得WebNowPlaying 插件#CRLF# 控制在YouTube, Twitch,#CRLF# SoundCloud, Apple Music,#CRLF#YouTube Music, Pandora, Spotify 和 Tidal等等，#CRLF#以及在 Chrome, Edge 和 Firefox 上播放的内容。#CRLF##CRLF#"
+VolumeTooltip1=取得WebNowPlaying 插件#CRLF# 控制在YouTube, Twitch,#CRLF# SoundCloud, Apple Music,#CRLF#YouTube Music, Pandora, Spotify 和 Tidal等等，#CRLF#以及在 Chrome, Edge 和 Firefox 上播放的内容。#CRLF##CRLF#
 VolumeTooltip2=获取扩展:
 VolumeTooltip3=忽略
 
@@ -170,8 +187,13 @@ AMPMDay=今天
 AMPMNight=今晚
 
 WeatherNoData=无资料
+
+TempSymbol0=F
+TempSymbol1=C
+
 WindScale0=英里/时
 WindScale1=公里/时
+
 
 
 ;-------------------------------------
@@ -187,6 +209,8 @@ WifiBox1A=以太网
 WifiSub1A=添加装置
 WifiSub1B=速度测试
 WifiSub1C=共享设置
+
+
 
 
 ;-------------------------------------
@@ -239,8 +263,8 @@ CopyItem8=短横线命名
 
 UpdateItem1=下载最新版本
 
-UpdateItem2.0="[&MeasureAppName[#*CURRENTSECTION*]] 已更新"
-UpdateItem2.1="更新 [&MeasureAppName[#*CURRENTSECTION*]]"
+UpdateItem2.0=[&MeasureAppName[#*CURRENTSECTION*]] 已更新
+UpdateItem2.1=更新 [&MeasureAppName[#*CURRENTSECTION*]]
 
 UpdateItem3=立即下载
 UpdateItem4=忽略更新提醒
@@ -256,6 +280,12 @@ UpdateSub1C=不再通知
 
 RestartText1=程序需要重启才能应用更改
 RestartButtonText1=重启程序
+
+
+;-------------------------------------
+; Update Notification window
+
+
 ;-------------------------------------
 ;Context/Dialog menus
 ;-------------------------------------
@@ -279,12 +309,15 @@ Context2Item2=工作列偏好⋯⋯
 Context2Item1B=显示开始按钮
 Context2Item2B=更多选项
 
+
 ;-------------------------------------
 ;Apps context menu
 
 Context3Item1=切换应用并重新排列
 Context3Item2.2=有可用更新
 
+; Community app slot with no app (Droptop_Store). Clicking it opens the community apps store.
+; Community app slot 6-10 without the Supporter version.
 Context3Item3.1=向左移动应用
 Context3Item3.2=向右移动应用
 
@@ -299,13 +332,13 @@ FunctionTitle1=自动隐藏
 FunctionTitle2=桌面模式
 
 FunctionTitle1A=正在调至自动隐藏模式
-FunctionTitle1B="Droptop会在你的鼠标于萤幕顶部时出现，并在不使用时自动隐藏。"
+FunctionTitle1B=Droptop会在你的鼠标于萤幕顶部时出现，并在不使用时自动隐藏。
 
 FunctionTitle2A=正在调至仅桌面模式
 FunctionTitle2B=Droptop将只在桌面显示。
 
 FunctionTitle3A=正在调至永远显示模式
-FunctionTitle3B="Droptop会锁定在你萤幕的上方，尽管你已把视窗最大化时也会显示。"
+FunctionTitle3B=Droptop会锁定在你萤幕的上方，尽管你已把视窗最大化时也会显示。
 
 FunctionAction1=取消
 FunctionAction2=套用
@@ -314,10 +347,11 @@ FunctionAction2=套用
 ;Move Monitor dialog menu
 
 MoveMonitorTitle1=在下方选择一个显示器
-MoveMonitorTitle2="Droptop 已检测到 [#NumberOfMonitors] 个显示器"
+MoveMonitorTitle2=Droptop 已检测到 [#NumberOfMonitors] 个显示器
 
 MoveMonitorAction0=取消
 MoveMonitorAction1=确定新位置
+
 ;-------------------------------------
 ;Settings menu
 ;-------------------------------------
@@ -327,21 +361,37 @@ ThemeName2=自由
 ThemeName4=透彻
 ThemeName5=平面 & 立体
 ThemeName6=负极
+ThemeName7=Dapill
+ThemeName8=Ubuntu
+ThemeName9=Windows 95
+ThemeName11=Retro
+ThemeName12=ChromeOS
 ThemeName13=极简
+ThemeName14=Distro
+ThemeName15=Windows 12
+ThemeName16=Elementary OS
 ThemeName17=安宁
+ThemeName18=Macintosh
+ThemeName19=Gameboy
 ThemeName20=终端机
+ThemeName21=Senja
+ThemeName22=Discord
 
 ThemeName99=示例模板
 
 ;---
 
+
+
+
 SettingsTimeFormatOption1=显示 秒 文本
 SettingsTimeFormatOption2=显示 秒 进度条
+
 ;-------------------------------------
 ;Startup screen
 ;-------------------------------------
 
-StartP3Title1="选择Droptop#CRLF#屏幕显示的位置"
+StartP3Title1=选择Droptop#CRLF#屏幕显示的位置
 
 StartP3Option1A=永远显示Droptop
 StartP3Option1B=Droptop 会在屏幕上预留一部分空间，并一直保持可见和可用。 (推荐)
@@ -359,7 +409,8 @@ StartP4Title2=Gmail 用户名和密码
 StartP4Title3=此设备是
 StartP4Title4=输入天气位置
 
-StartP4Notes1="键入后按回车以应用条目。#CRLF##CRLF#* 为了您的安全，Google需要一个独一无二的密码来访问Gmail，Google将为您创建这个独一无二的密码。"
+
+StartP4Notes1=键入后按回车以应用条目。#CRLF##CRLF#* 为了您的安全，Google需要一个独一无二的密码来访问Gmail，Google将为您创建这个独一无二的密码。
 StartP4Notes2=现在生成一个密码
 StartP4Notes3=粘贴我生成的密码
 
@@ -378,18 +429,19 @@ StartP5Size3=大
 
 ;-------------------------------------
 
+
 ;-------------------------------------
 
 StartP6Title1=选择一个开始主题
 
 ;-------------------------------------
 
-StartP7Title1="升级#CRLF#到 Supporter 版本以支持此项目"
+StartP7Title1=升级#CRLF#到 Supporter 版本以支持此项目
 
 
 StartP7Notes1=今天解锁：
-StartP7Notes2="6个额外文件夹#CRLF#18个额外主题#CRLF#上传您自己的主页图标#CRLF#更新 & 最新特性"
-StartP7Notes3="获取︰ 仅 $#DroptopSalePrice#"
+StartP7Notes2=6个额外文件夹#CRLF#18个额外主题#CRLF#上传您自己的主页图标#CRLF#更新 & 最新特性
+StartP7Notes3=获取︰ 仅 $#DroptopSalePrice#
 StartP7Notes4=为您提供匹配当地汇率的折扣价格。
 
 StartP7Button1=获取 Supporter 版本
@@ -399,6 +451,7 @@ StartP7Button2=以后再说
 
 StartP8Title1=您已经准备就绪了！
 
+StartP8Button1=Droptop Discord
 StartP8Button2=完成安装
 
 ;-------------------------------------
@@ -418,19 +471,20 @@ TutorialTitle5=访问您的设置
 TutorialTitle6=以上上新手事项
 
 TutorialContent1=右键系统托盘以添加或移除应用程式。
-TutorialContent3="重新命名，排序或编辑工作列，只需在任何工具列上右键并选择「工作列属性」。"
+TutorialContent3=重新命名，排序或编辑工作列，只需在任何工具列上右键并选择「工作列属性」。
 TutorialContent4=在设置中设置您的主页图标。升级到Supporter版本上传您自己的自定义图标！
 TutorialContent5=点击主页按钮访问Droptop 置菜单允许您自定义颜色、不透明度、语言、应用选项等等。
-TutorialContent6="右键工作列上的空位以探索更多选项，包括大小缩放和萤幕选择。"
+TutorialContent6=右键工作列上的空位以探索更多选项，包括大小缩放和萤幕选择。
+
 
 ;-------------------------------------
 ;Update screen
 
-UpdateTitleA="Droptop 已更新到版本 #SkinVersion#。#SkinVersionMini#"
+UpdateTitleA=Droptop 已更新到版本 #SkinVersion#。#SkinVersionMini#
 UpdateTitleB=您是否已为Supporter版本支付过费用？
 
 UpdateTextA=在 Discord 频道📣segadhone: stiplease 阅读发布说明。
-UpdateTextB="向Droptop开发团队支付#DroptopSalePrice#美元帮助其持续更新。"
+UpdateTextB=向Droptop开发团队支付#DroptopSalePrice#美元帮助其持续更新。
 
 
 ;-------------------------------------
@@ -448,9 +502,9 @@ ErrorButtonTextB=已安装
 
 UpgradeTitleA=你好！喜欢Droptop吗？
 
-UpgradeTextA="获取Droptop ︰ Supporter 版本使用折扣码：#DISCOUNTCODE# 仅需 #DroptopSaleDiscount# 美元！限时生效中。"
+UpgradeTextA=获取Droptop ︰ Supporter 版本使用折扣码：#DISCOUNTCODE# 仅需 #DroptopSaleDiscount# 美元！限时生效中。
 
-UpgradeButtonText="仅 $#DroptopSaleDiscount# 即享 Supporter 版本（#DroptopSalePercent#%折扣！）"
+UpgradeButtonText=仅 $#DroptopSaleDiscount# 即享 Supporter 版本（#DroptopSalePercent#%折扣！）
 
 ;-------------------------------------
 ;New settings menu
@@ -461,6 +515,7 @@ SettingsInput2=完成
 
 SettingsMain1=设置主页图标
 SettingsMain2=主题
+SettingsMain3=Color & opacity
 SettingsMain4=选项
 SettingsMain5=我的文件夹
 SettingsMain6=Apps
@@ -484,12 +539,14 @@ SetHomeCategory6=符号
 
 ;-------------------------------------
 
-SettingsTheme1="启用 [#ThemeName[#SettingsMenuIndex]] 主题"
-SettingsTheme2="由 #CustomThemeAuthor# 创建"
+SettingsTheme1=启用 [#ThemeName[#SettingsMenuIndex]] 主题
+SettingsTheme2=由 #CustomThemeAuthor# 创建
 SettingsTheme3=获取社区主题
 SettingsTheme4=启动主题生成器
 
 ;-------------------------------------
+
+SettingsColor1=Set color by desktop wallpaper
 
 SettingsColor2=顶部导航栏背景
 SettingsColor3=顶部导航栏文字
@@ -527,11 +584,13 @@ SettingsAutohide1=设置自动隐藏延迟时长
 SettingsAutohideDelay1=没有延迟
 
 
+
 ;-------------------------------------
 
 SettingsMenuOptions1=Middle-clickong on folder items...
 SettingsMenuOptions2=Show extra buttons in folders
 SettingsMenuOptions3=Fade effect when opening menus
+SettingsMenuOptions4=Top bar centering
 SettingsMenuOptions8=简化主菜单
 
 SettingsMiddleClickOption1=打开文件或文件夹
@@ -656,6 +715,7 @@ SettingsAdvanced4=禁用DPI缩放（需要重启）
 
 ;-------------------------------------
 
+
 SettingsAnimationStyle3=快速
 
 ;-------------------------------------
@@ -680,11 +740,12 @@ SettingsCommunityApps1=获取社区应用
 SettingsCommunityApps2=创建新应用
 SettingsCommunityApps3=分享创建
 
+
 SettingsCommunityApps2.2=如何制作一个应用
 
 ;-------------------------------------
 
-SettingsFolderOption1="重命名 [#FolderTitle[#SlotFolder[#*SettingsMenuIndex2*]]]"
+SettingsFolderOption1=重命名 [#FolderTitle[#SlotFolder[#*SettingsMenuIndex2*]]]
 SettingsFolderOption2=修改文件夹位置
 SettingsFolderOption3=排序方式…
 SettingsFolderOption4=升序排列
@@ -694,6 +755,8 @@ SettingsFolderOption7=显示系统文件
 SettingsFolderOption8=显示隐藏项目
 SettingsFolderOption9=显示扩展
 SettingsFolderOption10=在顶部导航栏显示
+
+
 
 SettingsFolderSort1=按名称排序
 SettingsFolderSort2=按类型排序
@@ -711,6 +774,7 @@ SettingsDesktop4=移除桌面
 SettingsTime1=修改时间格式
 SettingsTime2=修改中心时间格式
 SettingsTime3=使用24小时制
+SettingsTime4=Show center clock
 SettingsTime5=显示日程安排
 SettingsTime6=每周以星期一开始
 SettingsTime7=时间格式：补零
@@ -756,9 +820,13 @@ SettingsBattery2=显示彩色电量图标
 SettingsBattery3=总是显示背光栏
 SettingsBattery4=显示电池信息
 
+
+
 SettingsDownloads1=更改下载位置
 
 SettingsRecent1=过滤最近文件
+
+
 
 SettingsNoAppOptions=没有可用的应用选项
 
@@ -769,6 +837,7 @@ SettingsSupport2=翻译人员
 SettingsSupport3=特别鸣谢
 SettingsSupport4=开发者工具
 SettingsSupport5=在线检查更新
+SettingsSupport6=Droptop Discord
 SettingsSupport7=提交 Bug
 SettingsSupport8=获得在线帮助
 SettingsSupport9=试用 Droptop 公开测试版
@@ -800,11 +869,13 @@ gamesfol9=VR 虚拟显示
 gamescamfol1=动作游戏
 gamescamfol2=恐怖游戏
 gamescamfol3=休闲游戏
+gamescamfol4=RPG
 gamescamfol5=生存游戏
 gameslocfol1=多人合作游戏
 gameslocfol2=队伍
 gameslocfol3=格斗
 gamesonlfol1=大逃杀
+gamesonlfol2=MMO
 gamesonlfol3=射击
 gamesonlfol4=策略
 
@@ -837,6 +908,7 @@ advanced7=自启动应用
 advanced8=存储空间
 advanced9=系统设置
 advanced10=Windows 防火墙
+advanced11=Windows PowerShell
 advanced12=Windows 服务
 
 controlfol1=高级控制功能
@@ -851,3 +923,7 @@ control8=系统信息
 control9=任务管理器
 control10=卸载程序
 control11=帐户
+; Windows Defender exclusion (startup wizard page and Options > Advanced)
+
+; App Builder window
+

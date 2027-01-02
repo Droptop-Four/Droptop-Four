@@ -1,10 +1,18 @@
 [Variables]
-; Only the values that differ from en-US.inc are listed here. Every other key falls back to en-US (see the @IncludeLanguageBase line next to each @IncludeLanguage).
+
 
 FolderName1=Aplikácie
 FolderName2=Hry
+FolderName3=🔗
+FolderName4=🔘
 FolderName5=Názov priečinku 5
 FolderName6=Názov priečinku 6
+FolderName7=🧱
+FolderName8=🕹
+FolderName9=✨
+FolderName10=🍰
+FolderName11=🎵
+FolderName12=📣
 
 FolderAltTitle1=Súbor
 FolderAltTitle2=Upraviť
@@ -20,7 +28,11 @@ Month4=Apríl
 Month5=Máj
 Month6=Jún
 Month7=Júl
+Month8=August
+Month9=September
 Month10=Október
+Month11=November
+Month12=December
 
 
 Day0=Nedeľa
@@ -44,6 +56,7 @@ TimeHr=Hodín
 TimeDay=Dní
 TimeSecShorthand=Sek
 
+TimeMinShorthand=Min
 TimeHrShorthand=Hod
 TimeDayShorthand=Deň
 
@@ -56,6 +69,9 @@ SayConnectionError=Chyba pripojenia servera
 SayPowershell=Prijmite povolenia pre skript PowerShell
 
 KeyboardLayoutTip=Stlačte Alt+Shift alebo Win+Medzera na zmenu rozloženia klávesnice
+
+
+
 
 NotificationCopy=skopírované do schránky...
 NotificationPlaying=Práve hrá:
@@ -70,20 +86,37 @@ PopupMenuFolders1=Otvoriť umiestenie priečinka
 PopupMenuFolders2=Obnoviť priečinok
 PopupMenuFolders3=Premenovať & zmeniť ikonu
 PopupMenuFolders4=Kontextová ponuka
+PopupMenuFolders5.0=Pripnúť navrch
+PopupMenuFolders5.1=Odopnúť
+
 ;-------------------------------------
 ;Apps
 ;-------------------------------------
 
+AppMenu=Explorer
+
 AppName1=Navigácia plochy
 AppName2=Čas
+AppName3=Gmail
 AppName4=Budík
 AppName5=Hlasitosť & prehrávanie
 AppName6=Počasie
+AppName7=Wifi & Bluetooth
 AppName8=Batéria & podsvietenie
 AppName9=Stiahnuté súbory
 AppName10=Funkcie
 AppName11=Sponky
 AppName12=Ponuka aplikácií
+AppName13=#CustomAppID1#
+AppName14=#CustomAppID2#
+AppName15=#CustomAppID3#
+AppName16=#CustomAppID4#
+AppName17=#CustomAppID5#
+AppName18=#CustomAppID6#
+AppName19=#CustomAppID7#
+AppName20=#CustomAppID8#
+AppName21=#CustomAppID9#
+AppName22=#CustomAppID10#
 
 ;-------------------------------------
 ;Home app
@@ -94,7 +127,7 @@ HomeItem2=Zamknúť...
 HomeItem3=Uspať...
 HomeItem4=Reštartovať...
 HomeItem5=Vypnúť...
-HomeItem6="Odhlásiť #USER#..."
+HomeItem6=Odhlásiť #USER#...
 
 PowerMenu1=Zamknúť
 PowerMenu2=Uspať
@@ -129,10 +162,10 @@ TimeItem3=Otvoriť Microsoft hodiny
 ;-------------------------------------
 ;Mail app
 
-MailItem1="Účet - #GmailUsername#"
+MailItem1=Účet - #GmailUsername#
 
 MailItem10=%1 viac správ
-MailItem11="Od #MailAuthor6# a viac..."
+MailItem11=Od #MailAuthor6# a viac...
 
 MailError1=Nepriradená žiadna adresa
 
@@ -147,9 +180,9 @@ AlarmItem4=Pomodoro focus časovač
 AlarmSub1A=Tón budíka
 
 AlarmSub3A=Zakázané
-AlarmSub3B="[#PomoMinutes[#*CURRENTSECTION*]] minút"
+AlarmSub3B=[#PomoMinutes[#*CURRENTSECTION*]] minút
 
-AlarmNotification="Tvoj [#*AlarmHour*]:[#*AlarmMinute*] budík zvoní"
+AlarmNotification=Tvoj [#*AlarmHour*]:[#*AlarmMinute*] budík zvoní
 
 ;-------------------------------------
 ;Volume app
@@ -159,7 +192,7 @@ VolumeBox1A=Momentálne sa nič nehrá
 VolumeBox1B=Žiadny umelec
 
 
-VolumeTooltip1="Získajte rozšírenie WebNowPlaying,#CRLF#ktoré umožňuje kontrolu nad YouTube, Twitch,#CRLF#SoundCloud, Apple Music, YouTube Music,#CRLF#Pandora, Tidal a iné cez#CRLF#prehliadače Chrome, Edge alebo Firefox.#CRLF##CRLF#"
+VolumeTooltip1=Získajte rozšírenie WebNowPlaying,#CRLF#ktoré umožňuje kontrolu nad YouTube, Twitch,#CRLF#SoundCloud, Apple Music, YouTube Music,#CRLF#Pandora, Tidal a iné cez#CRLF#prehliadače Chrome, Edge alebo Firefox.#CRLF##CRLF#
 VolumeTooltip2=Získajte rozšírenie pre:
 VolumeTooltip3=Zrušené
 
@@ -178,6 +211,14 @@ AMPMNight=Dnes v noci
 
 WeatherNoData=Žiadne údaje
 
+TempSymbol0=F
+TempSymbol1=C
+
+WindScale0=mph
+WindScale1=km/h
+
+
+
 ;-------------------------------------
 ;Wifi app
 
@@ -186,6 +227,7 @@ WifiItem2=Nastavenie siete
 WifiItem3=Viac možností
 WifiItem4=Bluetooth zariadenia
 
+WifiBox1A=Ethernet
 
 WifiSub1A=Opraviť pripojenie
 WifiSub1B=Spustiť "Speed test"
@@ -193,6 +235,7 @@ WifiSub1C=Nastavenia zdieľania
 
 WifiSub2A=Správa zariadení
 WifiSub2B=Vyhľadávanie zariadení...
+
 
 PopupMenuWifi1.0=Zapnúť Bluetooth
 PopupMenuWifi1.1=Vypnúť Bluetooth
@@ -247,8 +290,8 @@ CopyItem8=kebab-písmo
 
 UpdateItem1=Stiahnuť poslednú verziu
 
-UpdateItem2.0="[&MeasureAppName[#*CURRENTSECTION*]] je aktuálna"
-UpdateItem2.1="Aktualizovať [&MeasureAppName[#*CURRENTSECTION*]]"
+UpdateItem2.0=[&MeasureAppName[#*CURRENTSECTION*]] je aktuálna
+UpdateItem2.1=Aktualizovať [&MeasureAppName[#*CURRENTSECTION*]]
 
 UpdateItem3=Stiahnuť teraz
 UpdateItem4=Stlmiť notifikácie aktualizácií
@@ -265,11 +308,13 @@ UpdateSub1C=Neupozorňuj ma
 RestartText1=Program je potrebné reštartovať pre uplatnenie zmien
 RestartButtonText1=Reštart tlačidlo text 1
 
+
 ;-------------------------------------
 ; Update Notification window
 
 UpdateText1=Pred inštaláciou aktualizácie môže byť potrebné zatvoriť Droptop
 UpdateButtonText1=Ukončiť teraz
+
 ;-------------------------------------
 ;Context/Dialog menus
 ;-------------------------------------
@@ -304,6 +349,8 @@ Context3Item1=Prepnúť a zmeniť usporiadanie
 Context3Item2.0=[MeasureAppName0] možnosti
 Context3Item2.2=Aktualizácia je k dispozícii
 
+; Community app slot with no app (Droptop_Store). Clicking it opens the community apps store.
+; Community app slot 6-10 without the Supporter version.
 Context3Item3.1=Presunúť aplikáciu vľavo
 Context3Item3.2=Presunúť aplikáciu vpravo
 
@@ -318,13 +365,13 @@ FunctionTitle1=Automaticky skryť
 FunctionTitle2=Iba pre PC
 
 FunctionTitle1A=Prepína sa do "Automaticky skryť"
-FunctionTitle1B="Droptop sa objaví, keď sa kurzor dotkne horného okraja#CRLF#na obrazovke, a zmizne, keď to nebude potrebné."
+FunctionTitle1B=Droptop sa objaví, keď sa kurzor dotkne horného okraja#CRLF#na obrazovke, a zmizne, keď to nebude potrebné.
 
 FunctionTitle2A=Prepína sa do "Iba pre PC"
 FunctionTitle2B=Droptop sa zobrazí iba na PC.
 
 FunctionTitle3A=Prepína sa do "Vždy zobraziť"
-FunctionTitle3B="Droptop bude ukotvený v hornej časti obrazovky,#CRLF#dostupný, aj keď sú okná maximalizované."
+FunctionTitle3B=Droptop bude ukotvený v hornej časti obrazovky,#CRLF#dostupný, aj keď sú okná maximalizované.
 
 FunctionAction1=Zrušiť
 FunctionAction2=Použiť
@@ -333,16 +380,37 @@ FunctionAction2=Použiť
 ;Move Monitor dialog menu
 
 MoveMonitorTitle1=Vyberte monitor nižšie
-MoveMonitorTitle2="Droptop detekoval [#NumberOfMonitors] monitorov"
+MoveMonitorTitle2=Droptop detekoval [#NumberOfMonitors] monitorov
 
 MoveMonitorAction0=Zrušiť
 MoveMonitorAction1=Potvrďte nové umiestnenie
+
 ;-------------------------------------
 ;Settings menu
 ;-------------------------------------
 
 ThemeName1=Predvolený
 ThemeName2=Zhoda farieb
+ThemeName3=MacOS Sequoia
+ThemeName4=Transparent
+ThemeName5=Flat & Solid
+ThemeName6=Cathode
+ThemeName7=Dapill
+ThemeName8=Ubuntu
+ThemeName9=Windows 95
+ThemeName10=iPadOS 26
+ThemeName11=Retro
+ThemeName12=ChromeOS
+ThemeName13=Minimalist
+ThemeName14=Distro
+ThemeName15=Windows 12
+ThemeName16=Elementary OS
+ThemeName17=Tranquil
+ThemeName18=Macintosh
+ThemeName19=Gameboy
+ThemeName20=Terminal
+ThemeName21=Senja
+ThemeName22=Discord
 
 ThemeName99=Ukážková téma
 
@@ -350,13 +418,17 @@ ThemeName99=Ukážková téma
 
 SettingsTimeFormat10A=Vlastný formát
 
+SettingsTimeFormat10B=[#*UserTimeFormat*]
+
+
 SettingsTimeFormatOption1=Zobraziť druhý text
 SettingsTimeFormatOption2=Zobraziť druhý panel
+
 ;-------------------------------------
 ;Startup screen
 ;-------------------------------------
 
-StartP3Title1="Vyberte, ako sa má Droptop#CRLF#zobrazovať na obrazovke"
+StartP3Title1=Vyberte, ako sa má Droptop#CRLF#zobrazovať na obrazovke
 
 StartP3Option1A=Vždy zobraziť Droptop
 StartP3Option1B=Droptop vyhradí časť priestoru obrazovky a bude vždy viditeľný a prístupný z hornej časti obrazovky. (Odporúčané)
@@ -374,9 +446,9 @@ StartP4Title2=Gmail meno a heslo
 StartP4Title3=Toto zariadenie je...
 StartP4Title4=Vložte polohu pre počasie
 
-SayPressEnter="Po zadaní stlačte kláves Enter pre nastavenie položky."
+SayPressEnter=Po zadaní stlačte kláves Enter pre nastavenie položky.
 
-StartP4Notes1="Stlačte ENTER pre zapísanie zadanej hodnoty.#CRLF##CRLF#* Pre Vašu bezpečnosť, Google vyžaduje unikátne heslo pre prístup do Gmail účtu. Google vytvorí unikátne heslo pre Vás."
+StartP4Notes1=Stlačte ENTER pre zapísanie zadanej hodnoty.#CRLF##CRLF#* Pre Vašu bezpečnosť, Google vyžaduje unikátne heslo pre prístup do Gmail účtu. Google vytvorí unikátne heslo pre Vás.
 StartP4Notes2=Vygenerovať heslo teraz
 StartP4Notes3=Vložiť moje vygenerované heslo
 
@@ -388,7 +460,9 @@ StartP5Title1=Vyberte dom. tlačidlo
 StartP5Notes1=Aktualizuj na supporter verziu pre odomknutie možnosti použiť vlasnú ikonu
 
 
+StartP5Size1=Mini
 StartP5Size2=Štandardné
+StartP5Size3=XL
 
 
 ;-------------------------------------
@@ -401,13 +475,13 @@ StartP6Title1=Vyberte počiatočný motív
 
 ;-------------------------------------
 
-StartP7Title1="Podporte tento projekt aktualizáciou#CRLF#na \"Supporter\" verziu"
+StartP7Title1=Podporte tento projekt aktualizáciou#CRLF#na \"Supporter\" verziu
 
 StartP7Credit4=Rozšírenia
 
 StartP7Notes1=Odomknúť dnes:
-StartP7Notes2="➜ 6 dodatočných priečinkov#CRLF#➜ 18 dodatočných tém#CRLF#➜  ikôn dom. tlačidla#CRLF#➜ Aktualizácie & nové funkcionality"
-StartP7Notes3="Kúpiť teraz iba za $#DroptopSalePrice#"
+StartP7Notes2=➜ 6 dodatočných priečinkov#CRLF#➜ 18 dodatočných tém#CRLF#➜  ikôn dom. tlačidla#CRLF#➜ Aktualizácie & nové funkcionality
+StartP7Notes3=Kúpiť teraz iba za $#DroptopSalePrice#
 StartP7Notes4=Žijete mimo Spojených štátov? Automatická zľava sa uplatní, aby sa zabezpečilo, že cena bude úmerná vašej miestnej mene a životným nákladom.
 
 StartP7Button1=Získať supporter verziu
@@ -417,6 +491,7 @@ StartP7Button2=Možno neskôr
 
 StartP8Title1=Všetko je nastavené
 
+StartP8Button1=Droptop Discord
 StartP8Button2=Ukončiť nastavenie
 
 ;-------------------------------------
@@ -437,22 +512,22 @@ TutorialTitle6=Toto je základ
 
 TutorialContent1=Kliknite pravým tlačidlom myši na ikony vyššie pre pridanie alebo odstránenie aplikácie zo zobrazenia, premiestnenia alebo získania prístupu k dostupným možnostiam aplikácie.
 TutorialContent2=Presuňte odkazy do priečinka kliknutím pravým tlačidlom myši na jeho názov a výberom možnosti „Otvoriť umiestnenie priečinka“. Odtiaľ môžete vykonávať akékoľvek zmeny.
-TutorialContent3="Premenujte akýkoľvek priečinok kliknutím pravého tlačidla na priečinku alebo získajte prístup k nastaveniam.#CRLF##CRLF#Môžete taktiež premiestniť priečinky na hornom paneli alebo ich úplne zakázať."
+TutorialContent3=Premenujte akýkoľvek priečinok kliknutím pravého tlačidla na priečinku alebo získajte prístup k nastaveniam.#CRLF##CRLF#Môžete taktiež premiestniť priečinky na hornom paneli alebo ich úplne zakázať.
 TutorialContent4=Nastav moju domovskú ikonu v nastaveniach. Aktualizuj na "Supporter verziu" pre nahratie vlastnej ikony.
 TutorialContent5=Kliknutím na tlačidlo Domov sa dostanete do ponuky nastavení Droptop, ktorá vám umožní nakonfigurovať farbu, nepriehľadnosť, jazyk, možnosti aplikácie a mnoho ďalšieho.
-TutorialContent6="Kliknite pravým tlačidlom myši na prázdne miesto na paneli, aby ste našli viac možností, vrátane mierky veľkosti a výberu monitora.#CRLF##CRLF#Ak potrebujete pomoc, navštívte #help-forum na Discord pre podporu."
+TutorialContent6=Kliknite pravým tlačidlom myši na prázdne miesto na paneli, aby ste našli viac možností, vrátane mierky veľkosti a výberu monitora.#CRLF##CRLF#Ak potrebujete pomoc, navštívte #help-forum na Discord pre podporu.
 
 TipTitle2=Zmena nastavenia aplikácie
-TipContent2="Pomocou tlačidiel so šípkami môžete aplikáciu presunúť doľava alebo doprava.#CRLF##CRLF#Kliknutím pravým tlačidlom myši na aplikáciu získate prístup k ďalším možnostiam, ako sú oddeľovače a štýly ikon."
+TipContent2=Pomocou tlačidiel so šípkami môžete aplikáciu presunúť doľava alebo doprava.#CRLF##CRLF#Kliknutím pravým tlačidlom myši na aplikáciu získate prístup k ďalším možnostiam, ako sú oddeľovače a štýly ikon.
 
 ;-------------------------------------
 ;Update screen
 
-UpdateTitleA="Droptop bol aktualizovaný na verziu #SkinVersion#.#SkinVersionMini#"
+UpdateTitleA=Droptop bol aktualizovaný na verziu #SkinVersion#.#SkinVersionMini#
 UpdateTitleB=Zaplatili ste za verziu Supporter?
 
 UpdateTextA=Ak si chcete prečítať poznámky o zmenách, pozrite si kanál 📣╏announcements na Discord.
-UpdateTextB="Pomôžte udržiavať Droptop aktuálny tým, že zaplatíte $#DroptopSalePrice# vývojovému tímu Droptop."
+UpdateTextB=Pomôžte udržiavať Droptop aktuálny tým, že zaplatíte $#DroptopSalePrice# vývojovému tímu Droptop.
 
 
 ;-------------------------------------
@@ -470,7 +545,7 @@ ErrorButtonTextB=Už nainštalované
 
 UpgradeTitleA=Hej ty tam! Páči sa ti Droptop?
 
-UpgradeTextA="Získaj Droptop: Verziu pre podporu len za #DroptopSaleDiscount# USD pomocou zľavového kódu: #DISCOUNTCODE#. Ponuka platí len obmedzený čas."
+UpgradeTextA=Získaj Droptop: Verziu pre podporu len za #DroptopSaleDiscount# USD pomocou zľavového kódu: #DISCOUNTCODE#. Ponuka platí len obmedzený čas.
 
 UpgradeButtonText="Získať za #DroptopSaleDiscount# USD
 (#DroptopSalePercent#% zľava!)"
@@ -508,8 +583,8 @@ SetHomeCategory6=Symboly
 
 ;-------------------------------------
 
-SettingsTheme1="Povoliť [#ThemeName[#SettingsMenuIndex]] motív"
-SettingsTheme2="Vytvoril #CustomThemeAuthor#"
+SettingsTheme1=Povoliť [#ThemeName[#SettingsMenuIndex]] motív
+SettingsTheme2=Vytvoril #CustomThemeAuthor#
 SettingsTheme3=Získať komunitné motívy
 SettingsTheme4=Spustiť builder motívov
 
@@ -738,9 +813,10 @@ SettingsCommunityApps2.2=Ako vytvoriť aplikáciu
 
 ;-------------------------------------
 
-SettingsFolderOption1="Premenovať [#FolderTitle[#SlotFolder[#*SettingsMenuIndex2*]]]"
+SettingsFolderOption1=Premenovať [#FolderTitle[#SlotFolder[#*SettingsMenuIndex2*]]]
 SettingsFolderOption2=Zmeniť umiestnenie priečinka
 SettingsFolderOption3=Zoradiť podľa...
+SettingsFolderOption3B=Skratka zobrazenia
 SettingsFolderOption4=Zoradiť vzostupne
 SettingsFolderOption5=Zobraziť súbory
 SettingsFolderOption6=Zobraziť priečinky
@@ -748,6 +824,13 @@ SettingsFolderOption7=Zobraziť systémové súbory
 SettingsFolderOption8=Zobraziť skryté položky
 SettingsFolderOption9=Zobraziť rozšírenia
 SettingsFolderOption10=Zobraziť na hornom paneli
+
+SettingsAppGridCount1=Riadok mriežky 3
+SettingsAppGridCount2=Riadok mriežky 4
+SettingsAppGridCount3=Riadok mriežky 5
+
+SettingsAppGrid1=Zobraziť ako mriežku aplikácií
+SettingsAppGrid2=Vždy zobraziť názov priečinku
 
 SettingsFolderSort1=Zoradiť podľa názvu
 SettingsFolderSort2=Zoradiť podľa typu
@@ -771,6 +854,7 @@ SettingsTime5=Zobraziť udalosti kalendára
 SettingsTime6=Začiatok týždňa - pondelok
 SettingsTime7=Doplniť nuly v čase
 SettingsTime8=Aplikácia otvorí Centrum upozornení
+SettingsTime9=Vynútiť nepriehľadné centrálne hodiny
 
 SettingsMail1=Nastaviť meno a heslo
 SettingsMail2=Zobraziť počet neprečítaných správ
@@ -815,6 +899,7 @@ SettingsBattery4=Zobraziť info o batérii
 
 SettingsWifi1=Zmeniť zobrazený text
 
+SettingsWifi1A=SSID
 SettingsWifi1C=Žiadne
 
 SettingsDownloads1=Zmeniť umiestnenie sťahovania
@@ -841,6 +926,7 @@ SettingsSupport2=Prekladatelia
 SettingsSupport3=Špeciálne poďakovanie
 SettingsSupport4=Vývojárske nástroje
 SettingsSupport5=Skontrolovať aktualizáciu
+SettingsSupport6=Droptop Discord
 SettingsSupport7=Nahlásiť problém
 SettingsSupport8=Získať online pomoc
 SettingsSupport9=Vyskúšať verejnú beta verziu
@@ -873,10 +959,13 @@ gamesfol9=Virtuálna realita
 gamescamfol1=Akcia
 gamescamfol2=Horor
 gamescamfol3=Relaxačný
+gamescamfol4=RPG
 gamescamfol5=Prežitie
 gameslocfol1=Kooperácia
 gameslocfol2=Párty
 gameslocfol3=Proti
+gamesonlfol1=Battle Royale
+gamesonlfol2=MMO
 gamesonlfol3=Strielačka
 gamesonlfol4=Stratégia
 
@@ -909,6 +998,7 @@ advanced7=Aplikácie pri spustení
 advanced8=Veľkosť úložiska
 advanced9=Konfigurácia systému
 advanced10=Windows Firewall
+advanced11=Windows PowerShell
 advanced12=Windows služby
 
 controlfol1=Nástroje na správu
@@ -923,3 +1013,7 @@ control8=Systémové informácie
 control9=Správca úloh
 control10=Odinštalovať program
 control11=Používateľské kontá
+; Windows Defender exclusion (startup wizard page and Options > Advanced)
+
+; App Builder window
+
