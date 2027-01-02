@@ -19,6 +19,13 @@ Measure=Time
 Format=%y.%m%d
 DynamicVariables=1
 
+; Restarts the 10 day count of the supporter page, so it does not open right after an update.
+[MeasureCurrentDay]
+Measure=Time
+Format=%y.%j
+UpdateDivider=-1
+OnUpdateAction=[!WriteKeyValue Variables SkinInstallDay "[MeasureCurrentDay]" "#@#GlobalVar\Control.inc"]
+
 
 
 [RunCommand.Update]
@@ -150,6 +157,12 @@ IfCondition10=(#PreviousSkinVersionTime# < 26.0106) && (#DroptopIsBeta# = 1)
 IfTrueAction10=[!ActivateConfig "Droptop\Other\Tips"]
 IfCondition11=(#PreviousSkinVersionTime# < 26.0303)
 IfTrueAction11=[!WriteKeyValue Variables WifiTextNum 1 "#@#GlobalVar\UserSettings.inc"]
+
+; Runs after VersionChangeMods, so the same changes are not made again at the next update.
+[SavePreviousVersion]
+Measure=Calc
+UpdateDivider=-1
+OnUpdateAction=[!WriteKeyValue Variables PreviousSkinVersionTime "#SkinVersionTime#" "#@#GlobalVar\UserSettings.inc"]
 
 ; ---------------------------------------------------------------------------- ;
 ;                                    Content                                   ;
