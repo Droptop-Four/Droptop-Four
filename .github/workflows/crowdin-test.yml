@@ -56,6 +56,14 @@ jobs:
           git clean -fd -- "$LANGUAGES"
           git diff --stat
 
+      # Some translations come with LF line breaks: git writes them back as CRLF.
+      - name: Fix the line endings
+        run: |
+          git add -- "$LANGUAGES"
+          rm "$LANGUAGES"/*.inc
+          git checkout -- "$LANGUAGES"
+          git reset -q
+
       - name: Check the encoding
         run: python3 .github/scripts/check_encoding.py
 
