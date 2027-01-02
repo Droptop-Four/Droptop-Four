@@ -4,6 +4,8 @@
 -- Used by: @Resources/Meters/WindowMeters.inc (measure InputHandler)
 -- Same functions and options as InputHandler.lua, except:
 --   - Enter, Esc and Tab also run the SaveAndLoad:M measure (Input.SaveLocation, SaveLocation2)
+--   - Commit() saves the text being typed, like Enter. The Generate buttons call it on mouse down
+--     and generate on mouse up, when the saved text is in place
 --   - Backspace, Delete and the arrow keys move by byte, not by character
 
 Running = false
@@ -58,6 +60,9 @@ function Initiate()
 end
 
 function Terminate()
+    if not Running then return end
+    Running = false
+
     SKIN:Bang('!SetVariableGroup', TargetVariable, UserInput():gsub('\n', '#*CRLF*#'), 'DroptopSuite')
     SKIN:Bang('!UpdateGroup', 'DroptopSuite')
     SKIN:Bang('!WriteKeyValue', 'Variables', TargetVariable, UserInput():gsub('\n', '#*CRLF*#'), ContainingFile)
@@ -77,6 +82,10 @@ function Terminate()
     SKIN:Bang('!CommandMeasure', 'HotInput', 'Stop')
     UnD()
     SKIN:Bang('!Log "Stopped input!" Debug')
+end
+
+function Commit()
+    if Running then HandleInput('RETURN') end
 end
 
 function HandleInput(key)
