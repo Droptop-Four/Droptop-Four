@@ -1,8 +1,18 @@
 [Variables]
-; Only the values that differ from en-US.inc are listed here. Every other key falls back to en-US (see the @IncludeLanguageBase line next to each @IncludeLanguage).
+
 
 FolderName1=Uygulamalar
 FolderName2=Oyunlar
+FolderName3=🔗
+FolderName4=🔘
+FolderName5=👤
+FolderName6=➕
+FolderName7=🧱
+FolderName8=🕹
+FolderName9=✨
+FolderName10=🍰
+FolderName11=🎵
+FolderName12=📣
 
 FolderAltTitle1=Dosya
 FolderAltTitle2=Düzenle
@@ -60,6 +70,9 @@ SayPowershell=Lütfen PowerShell kodu için izinleri kabul edin
 
 KeyboardLayoutTip=Klavye düzenini değiştirmek için Alt+Shift veya Win+Space tuşlarına basın
 
+
+
+
 NotificationCopy=panoya kopyalandı...
 NotificationPlaying=Şimdi yürütülen:
 NotificationMail=Yeni E-Posta:
@@ -73,6 +86,9 @@ PopupMenuFolders1=Dosya konumunu aç
 PopupMenuFolders2=Klasörü yenile
 PopupMenuFolders3=Yeniden adlandır & simge değiştir
 PopupMenuFolders4=Bağlam menüsü
+PopupMenuFolders5.0=En başa sabitle
+PopupMenuFolders5.1=Sabitlemeyi kaldır
+
 ;-------------------------------------
 ;Apps
 ;-------------------------------------
@@ -81,13 +97,26 @@ AppMenu=Dosya Gezgini
 
 AppName1=Masaüstü Gezgini
 AppName2=Saat
+AppName3=Gmail
+AppName4=Alarm
 AppName5=Ses düzeyi & Oynatma
 AppName6=Hava Durumu
+AppName7=Wifi & Bluetooth
 AppName8=Pil & Parlaklık
 AppName9=İndirilenler
 AppName10=İşlevler
 AppName11=Pano
 AppName12=Uygulama çekmecesi
+AppName13=#CustomAppID1#
+AppName14=#CustomAppID2#
+AppName15=#CustomAppID3#
+AppName16=#CustomAppID4#
+AppName17=#CustomAppID5#
+AppName18=#CustomAppID6#
+AppName19=#CustomAppID7#
+AppName20=#CustomAppID8#
+AppName21=#CustomAppID9#
+AppName22=#CustomAppID10#
 
 ;-------------------------------------
 ;Home app
@@ -98,7 +127,7 @@ HomeItem2=Kilitle...
 HomeItem3=Uyku...
 HomeItem4=Yeniden başlat...
 HomeItem5=Kapat...
-HomeItem6="Çıkış Yap #USER#..."
+HomeItem6=Çıkış Yap #USER#...
 
 PowerMenu1=Kilitle
 PowerMenu2=Uyku
@@ -133,10 +162,10 @@ TimeItem3=Microsoft Saat'i aç
 ;-------------------------------------
 ;Mail app
 
-MailItem1="#GmailUsername# Gelen kutusu"
+MailItem1=#GmailUsername# Gelen kutusu
 
 MailItem10=%1 mesaj daha
-MailItem11="#MailAuthor6# ve daha fazlasından..."
+MailItem11=#MailAuthor6# ve daha fazlasından...
 
 MailError1=Email adresi tanımlanmadı
 
@@ -151,9 +180,9 @@ AlarmItem4=Pomodoro odak süresi
 AlarmSub1A=Alarm zil sesi
 
 AlarmSub3A=Kapalı
-AlarmSub3B="[#PomoMinutes[#*CURRENTSECTION*]] dakika"
+AlarmSub3B=[#PomoMinutes[#*CURRENTSECTION*]] dakika
 
-AlarmNotification="Saat [#*AlarmHour*]:[#*AlarmMinute*] alarmınız çalıyor"
+AlarmNotification=Saat [#*AlarmHour*]:[#*AlarmMinute*] alarmınız çalıyor
 
 ;-------------------------------------
 ;Volume app
@@ -163,7 +192,7 @@ VolumeBox1A=Şu an hiçbir şey çalmıyor
 VolumeBox1B=Sanatçı yok
 
 
-VolumeTooltip1="YouTube, Twitch,SoundCloud, Apple Music,#CRLF#YouTube Music,Pandora, Tidal#CRLF#ve daha fazlasınıChrome, Edge veya Firefox#CRLF#üzerinden kontrol etmek için#CRLF#WebNowPlaying uzantısını edinin.#CRLF##CRLF#"
+VolumeTooltip1=YouTube, Twitch,SoundCloud, Apple Music,#CRLF#YouTube Music,Pandora, Tidal#CRLF#ve daha fazlasınıChrome, Edge veya Firefox#CRLF#üzerinden kontrol etmek için#CRLF#WebNowPlaying uzantısını edinin.#CRLF##CRLF#
 VolumeTooltip2=Uzantıyı şunun için edinin:
 VolumeTooltip3=Yoksay
 
@@ -181,8 +210,13 @@ AMPMDay=Bugün
 AMPMNight=Bu akşam
 
 WeatherNoData=Veri bulunamadı
+
+TempSymbol0=F
+TempSymbol1=C
+
 WindScale0=mil/sa
 WindScale1=km/sa
+
 
 
 ;-------------------------------------
@@ -201,6 +235,7 @@ WifiSub1C=Paylaşım ayarları
 
 WifiSub2A=Aygıtları yönet
 WifiSub2B=Aygıtlar bulunuyor...
+
 
 PopupMenuWifi1.0=Bluetooth'u aç
 PopupMenuWifi1.1=Bluetooth'u kapat
@@ -255,8 +290,8 @@ CopyItem8=düz-çizgi-tire
 
 UpdateItem1=En son sürümü indir
 
-UpdateItem2.0="[&MeasureAppName[#*CURRENTSECTION*]] güncellendi"
-UpdateItem2.1="[&MeasureAppName[#*CURRENTSECTION*]] Güncelle"
+UpdateItem2.0=[&MeasureAppName[#*CURRENTSECTION*]] güncellendi
+UpdateItem2.1=[&MeasureAppName[#*CURRENTSECTION*]] Güncelle
 
 UpdateItem3=Şimdi indir
 UpdateItem4=Güncelleme bildirimini kapat
@@ -273,11 +308,13 @@ UpdateSub1C=Bana haber verme
 RestartText1=Değişiklikleri uygulamak için program yeniden başlatılmalı
 RestartButtonText1=Programı yeniden başlat
 
+
 ;-------------------------------------
 ; Update Notification window
 
 UpdateText1=Güncellemeyi yüklemeden önce Droptop'un kapatılması gerekebilir
 UpdateButtonText1=Şimdi çık
+
 ;-------------------------------------
 ;Context/Dialog menus
 ;-------------------------------------
@@ -312,6 +349,8 @@ Context3Item1=Uygulamaları düzenle & sırala
 Context3Item2.0=[MeasureAppName0] ayarları
 Context3Item2.2=Güncelleme mevcut
 
+; Community app slot with no app (Droptop_Store). Clicking it opens the community apps store.
+; Community app slot 6-10 without the Supporter version.
 Context3Item3.1=Uygulamayı sola kaydır
 Context3Item3.2=Uygulamayı sağa kaydır
 
@@ -326,13 +365,13 @@ FunctionTitle1=Oto. Gizle
 FunctionTitle2=Sadece masaüstü
 
 FunctionTitle1A=Otomatik Gizle moduna geç
-FunctionTitle1B="Droptop, imleciniz ekranınızın en üst pikseline dokunduğunda#CRLF#görünecek ve kullanılmadığında kaybolacaktır."
+FunctionTitle1B=Droptop, imleciniz ekranınızın en üst pikseline dokunduğunda#CRLF#görünecek ve kullanılmadığında kaybolacaktır.
 
 FunctionTitle2A=Sadece Masaüstü moduna geç
 FunctionTitle2B=Droptop sadece masaüstündeyken görünecektir.
 
 FunctionTitle3A=Her Zaman Göster moduna geç
-FunctionTitle3B="Droptop ekranınızın üst kısmına yerleştirilecek, #CRLF#pencereler büyütüldüğünde dahi erişilebilir olacaktır."
+FunctionTitle3B=Droptop ekranınızın üst kısmına yerleştirilecek, #CRLF#pencereler büyütüldüğünde dahi erişilebilir olacaktır.
 
 FunctionAction1=İptal
 FunctionAction2=Uygula
@@ -341,22 +380,37 @@ FunctionAction2=Uygula
 ;Move Monitor dialog menu
 
 MoveMonitorTitle1=Aşağıdan bir ekran seçin
-MoveMonitorTitle2="Droptop [#NumberOfMonitors] adet monitör buldu"
+MoveMonitorTitle2=Droptop [#NumberOfMonitors] adet monitör buldu
 
 MoveMonitorAction0=İptal
 MoveMonitorAction1=Yeni konumu onaylayın
+
 ;-------------------------------------
 ;Settings menu
 ;-------------------------------------
 
 ThemeName1=Varsayılan
 ThemeName2=Halka açık
+ThemeName3=MacOS Sequoia
 ThemeName4=Şeffaf
 ThemeName5=Katı
 ThemeName6=Katot
+ThemeName7=Dapill
+ThemeName8=Ubuntu
+ThemeName9=Windows 95
+ThemeName10=iPadOS 26
 ThemeName11=Pacman
+ThemeName12=ChromeOS
+ThemeName13=Minimalist
 ThemeName14=Aperture Science
+ThemeName15=Windows 12
+ThemeName16=Elementary OS
 ThemeName17=Sakin
+ThemeName18=Macintosh
+ThemeName19=Gameboy
+ThemeName20=Terminal
+ThemeName21=Senja
+ThemeName22=Discord
 
 ThemeName99=Örnek Tema
 
@@ -364,13 +418,17 @@ ThemeName99=Örnek Tema
 
 SettingsTimeFormat10A=Özel format
 
+SettingsTimeFormat10B=[#*UserTimeFormat*]
+
+
 SettingsTimeFormatOption1=Saniye metnini göster
 SettingsTimeFormatOption2=Saniye çubuğunu göster
+
 ;-------------------------------------
 ;Startup screen
 ;-------------------------------------
 
-StartP3Title1="Droptop'un ekranınızda nasıl#CRLF#görünmesini istediğinizi seçin"
+StartP3Title1=Droptop'un ekranınızda nasıl#CRLF#görünmesini istediğinizi seçin
 
 StartP3Option1A=Droptopu hep göster
 StartP3Option1B=Droptop, ekran alanınızın üst kısmını ayıracak ve ekranınızın üst kısmında her zaman görünür ve erişilebilir olacaktır. (Önerilir)
@@ -388,9 +446,9 @@ StartP4Title2=Gmail kullanıcı adı & şifre
 StartP4Title3=Bu cihaz...
 StartP4Title4=Hava durumu konumu giriniz
 
-SayPressEnter="Yazdıktan sonra onaylamak için Enter'a basın."
+SayPressEnter=Yazdıktan sonra onaylamak için Enter'a basın.
 
-StartP4Notes1="Yazmayı bitirdikten sonra enter tuşuna basın.#CRLF##CRLF#* Gmail erişiminde benzersiz bir parolaya ihtiyacınız var. Google sizin için benzersiz bir parola oluşturacaktır."
+StartP4Notes1=Yazmayı bitirdikten sonra enter tuşuna basın.#CRLF##CRLF#* Gmail erişiminde benzersiz bir parolaya ihtiyacınız var. Google sizin için benzersiz bir parola oluşturacaktır.
 StartP4Notes2=Şimdi bir şifre oluştur
 StartP4Notes3=Oluşturulan şifremi yapıştır
 
@@ -417,13 +475,13 @@ StartP6Title1=Başlangıç teması seçin
 
 ;-------------------------------------
 
-StartP7Title1="Destekçi sürümüne yükselterek#CRLF#bu projeyi destekleyin"
+StartP7Title1=Destekçi sürümüne yükselterek#CRLF#bu projeyi destekleyin
 
 StartP7Credit4=Eklentiler
 
 StartP7Notes1=Bugün kilidi aç:
-StartP7Notes2="➜ 6 ek klasör#CRLF#➜ 18 ek tema#CRLF#➜ Kendi ana buton ikonunuzu yükleyin#CRLF#➜ Güncellemeler ve yeni özellikler"
-StartP7Notes3="Yalnızca şu fiyata: $#DroptopSalePrice#"
+StartP7Notes2=➜ 6 ek klasör#CRLF#➜ 18 ek tema#CRLF#➜ Kendi ana buton ikonunuzu yükleyin#CRLF#➜ Güncellemeler ve yeni özellikler
+StartP7Notes3=Yalnızca şu fiyata: $#DroptopSalePrice#
 StartP7Notes4=ABD dışında mı yaşıyorsunuz? Fiyatın, yerel para biriminiz ve yaşam maliyetinizle orantılı olmasını sağlamak için otomatik bir indirim uygulanır.
 
 StartP7Button1=Destekçi sürümünü edin
@@ -433,6 +491,7 @@ StartP7Button2=Belki sonra
 
 StartP8Title1=Hazırsınız!
 
+StartP8Button1=Droptop Discord
 StartP8Button2=Kurulumu tamamla
 
 ;-------------------------------------
@@ -453,19 +512,22 @@ TutorialTitle6=Hepsi bu kadar
 
 TutorialContent1=Bir uygulama eklemek/çıkarmak, durum çubuğunda yeniden konumlandırmak veya seçeneklerine erişmek için yukarıdaki uygulama simgelerine sağ tıklayın.
 TutorialContent2=Kısayolları sürükleyip bırakmak için klasör başlığına sağ tıklayın ve "Klasör konumunu aç"ı seçin. Buradan istediğiniz tüm değişiklikleri yapabilirsiniz.
-TutorialContent3="Klasör ayarlarına erişmek için bir klasöre sağ tıklayın ve yeniden adlandırın.#CRLF##CRLF#Ayrıca klasörleri durum çubuğunda yeniden konumlandırabilir veya kapatabilirsiniz."
+TutorialContent3=Klasör ayarlarına erişmek için bir klasöre sağ tıklayın ve yeniden adlandırın.#CRLF##CRLF#Ayrıca klasörleri durum çubuğunda yeniden konumlandırabilir veya kapatabilirsiniz.
 TutorialContent4=Ana buton ikonunu ayarlardan belirleyebilirsin. Kendi özel ikonunu yüklemek için Destekçi Sürümüne yükselt!
 TutorialContent5=Renk, opaklık, dil, uygulama seçenekleri ve çok daha fazlasını yapılandırmanıza olanak tanıyan Droptop ayarlar menüsüne erişmek için ana butona tıklayın.
-TutorialContent6="Boyut ölçekleme ve monitör seçimi de dahil olmak üzere daha fazla seçenek için çubuktaki boş bir alana sağ tıklayın.#CRLF##CRLF#Yardıma ihtiyacınız olursa, Discord'daki #help-forum'u ziyaret edin."
+TutorialContent6=Boyut ölçekleme ve monitör seçimi de dahil olmak üzere daha fazla seçenek için çubuktaki boş bir alana sağ tıklayın.#CRLF##CRLF#Yardıma ihtiyacınız olursa, Discord'daki #help-forum'u ziyaret edin.
+
+TipTitle2=Uygulama ayarlarını değiştir
+TipContent2=Bir uygulamayı açıp kapatmak veya konumunu değiştirmek için üzerine tıklayın. Bir uygulamayı taşımak için ok tuşlarını kullanın.#CRLF##CRLF#Bölücüler ve simgeler gibi daha fazla seçenek için bir uygulamaya sağ tıklayın.
 
 ;-------------------------------------
 ;Update screen
 
-UpdateTitleA="#SkinVersion#.#SkinVersionMini# sürümüne güncellendi"
+UpdateTitleA=#SkinVersion#.#SkinVersionMini# sürümüne güncellendi
 UpdateTitleB=Destekçi Sürümü için ödeme yaptınız mı?
 
 UpdateTextA=Değişiklik notları için Discord'daki 📣╏announcements kanalına bakabilirsiniz.
-UpdateTextB="Geliştirme ekibine maddi destek sağlayarak Droptop'u güncel tutmaya yardım edin."
+UpdateTextB=Geliştirme ekibine maddi destek sağlayarak Droptop'u güncel tutmaya yardım edin.
 
 
 ;-------------------------------------
@@ -483,9 +545,9 @@ ErrorButtonTextB=Halihazırda yüklü
 
 UpgradeTitleA=Hey! Droptop hoşunuza gitti mi?
 
-UpgradeTextA="Droptop: Destekçi Sürümünü, #DISCOUNTCODE# indirim kodu ile sadece $#DroptopSaleDiscount# USD'ye edinin. Fırsat sınırlı süre için geçerlidir."
+UpgradeTextA=Droptop: Destekçi Sürümünü, #DISCOUNTCODE# indirim kodu ile sadece $#DroptopSaleDiscount# USD'ye edinin. Fırsat sınırlı süre için geçerlidir.
 
-UpgradeButtonText="$#DroptopSaleDiscount# ile alın. (#DroptopSalePercent# indirim!)"
+UpgradeButtonText=$#DroptopSaleDiscount# ile alın. (#DroptopSalePercent# indirim!)
 
 ;-------------------------------------
 ;New settings menu
@@ -520,8 +582,8 @@ SetHomeCategory6=Semboller
 
 ;-------------------------------------
 
-SettingsTheme1="[#ThemeName[#SettingsMenuIndex]] temasını etkinleştir"
-SettingsTheme2="Oluşturan: #CustomThemeAuthor#"
+SettingsTheme1=[#ThemeName[#SettingsMenuIndex]] temasını etkinleştir
+SettingsTheme2=Oluşturan: #CustomThemeAuthor#
 SettingsTheme3=Topluluk temalarına eriş
 SettingsTheme4=Tema Oluşturucuyu Başlat
 
@@ -552,6 +614,7 @@ SettingsOptions7=Bulanıklık efektleri
 SettingsOptions8=Gölgeler
 SettingsOptions9=İkonlar
 SettingsOptions10=Gelişmiş
+SettingsOptions11=Animasyonlar
 SettingsOptions12=Diğer monitöre geçir
 
 ;-------------------------------------
@@ -563,6 +626,7 @@ SettingsChangeMode2=Tablet modunda çubuğu gizle
 
 SettingsAutohide1=Oto gizleme gecikmesini ayarla
 SettingsAutohide3=Oto. gizleme tetik stilini belirle
+SettingsAutohide4=Tam ekran uygulamalarda erişilebilir
 
 SettingsAutohideDelay1=Gecikmesiz
 SettingsAutohideDelay2=0.5 saniye
@@ -592,6 +656,8 @@ SettingsHotCornerOption3=Açık pencereleri göster
 SettingsHotCornerOption4=Başlat menüsünü aç
 SettingsHotCornerOption5=Mevcut pencereyi kapat
 SettingsHotCornerOption6=Widget'lar
+SettingsHotCornerOption7=İşlem Merkezi
+SettingsHotCornerOption8=Tümünü küçült
 
 SettingsCenterTopbarOption0=Kapalı
 SettingsCenterTopbarOption1=%5 Taşma payı
@@ -709,7 +775,14 @@ SettingsAdvanced9=Bluetooth'u kapat
 
 ;-------------------------------------
 
+SettingsAnimation1=Durum çubuğu animasyonu
+SettingsAnimation2=Açılır menü animasyonu
+
+SettingsAnimationStyle1=Doğrusal
+SettingsAnimationStyle2=Keskin
 SettingsAnimationStyle3=Hızlı
+SettingsAnimationStyle4=Yumuşak
+SettingsAnimationStyle5=Zıplayan
 
 ;-------------------------------------
 
@@ -739,9 +812,10 @@ SettingsCommunityApps2.2=Nasıl uygulama yapılır
 
 ;-------------------------------------
 
-SettingsFolderOption1="Yeniden Adlandır [#FolderTitle[#SlotFolder[#*SettingsMenuIndex2*]]]"
+SettingsFolderOption1=Yeniden Adlandır [#FolderTitle[#SlotFolder[#*SettingsMenuIndex2*]]]
 SettingsFolderOption2=Dosya konumunu değiştir
 SettingsFolderOption3=Sırala...
+SettingsFolderOption3B=Kısayol düzeni
 SettingsFolderOption4=Artan sıralama
 SettingsFolderOption5=Dosyaları göster
 SettingsFolderOption6=Klasörleri göster
@@ -749,6 +823,13 @@ SettingsFolderOption7=Sistem dosyalarını göster
 SettingsFolderOption8=Gizli ögeleri göster
 SettingsFolderOption9=Uzantıları göster
 SettingsFolderOption10=Durum çubuğunda göster
+
+SettingsAppGridCount1=3'lü ızgara satırı
+SettingsAppGridCount2=4'lü ızgara satırı
+SettingsAppGridCount3=5'li ızgara satırı
+
+SettingsAppGrid1=Uyg. ızgarası olarak göster
+SettingsAppGrid2=Klasör adlarını her zaman göster
 
 SettingsFolderSort1=İsmine göre sırala
 SettingsFolderSort2=Türüne göre sırala
@@ -772,6 +853,7 @@ SettingsTime5=Takvim etkinliklerini göster
 SettingsTime6=Haftayı pazartesiden başlat
 SettingsTime7=Baştaki sıfırları kullan
 SettingsTime8=Uygulama Bildirim Merkezi'ni açar
+SettingsTime9=Merkezdeki saati opak yap
 
 SettingsMail1=Kullanıcı adı ve şifre belirle
 SettingsMail2=Okunmamış mail sayısını göster
@@ -816,6 +898,7 @@ SettingsBattery4=Pil bilgilerini göster
 
 SettingsWifi1=Görüntülenen metni değiştir
 
+SettingsWifi1A=SSID
 SettingsWifi1C=Hiçbiri
 
 SettingsDownloads1=İndirilenler konumunu değiştir
@@ -842,6 +925,7 @@ SettingsSupport2=Çevirmenler
 SettingsSupport3=Özel teşekkürler
 SettingsSupport4=Geliştirici araçları
 SettingsSupport5=Güncellemeleri denetle
+SettingsSupport6=Droptop Discord
 SettingsSupport7=Hata bildir
 SettingsSupport8=Online destek al
 SettingsSupport9=Droptop genel beta sürümünü dene
@@ -879,6 +963,8 @@ gamescamfol5=Hayatta kalma
 gameslocfol1=Eşli
 gameslocfol2=Parti
 gameslocfol3=Karşılıklı
+gamesonlfol1=Battle Royale
+gamesonlfol2=MMO
 gamesonlfol3=Nişancı
 gamesonlfol4=Strateji
 
@@ -911,6 +997,7 @@ advanced7=Başlangıç uygulamaları
 advanced8=Depolama alanları
 advanced9=Sistem yapılandırma
 advanced10=Windows Güvenlik Duvarı
+advanced11=Windows PowerShell
 advanced12=Windows Hizmetleri
 
 controlfol1=Gelişmiş kontroller
@@ -925,3 +1012,7 @@ control8=Sistem Bilgisi
 control9=Görev Yöneticisi
 control10=Program kaldır
 control11=Kullanıcı hesapları
+; Windows Defender exclusion (startup wizard page and Options > Advanced)
+
+; App Builder window
+

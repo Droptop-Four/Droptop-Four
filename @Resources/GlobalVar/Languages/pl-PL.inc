@@ -1,8 +1,18 @@
 [Variables]
-; Only the values that differ from en-US.inc are listed here. Every other key falls back to en-US (see the @IncludeLanguageBase line next to each @IncludeLanguage).
+
 
 FolderName1=Aplikacje
 FolderName2=Gry
+FolderName3=🔗
+FolderName4=🔘
+FolderName5=👤
+FolderName6=➕
+FolderName7=🧱
+FolderName8=🕹
+FolderName9=✨
+FolderName10=🍰
+FolderName11=🎵
+FolderName12=📣
 
 FolderAltTitle1=Plik
 FolderAltTitle2=Edytuj
@@ -60,6 +70,9 @@ SayPowershell=Proszę zaakceptować uprawnienia skryptu PowerShell
 
 KeyboardLayoutTip=Naciśnij Alt+Shift lub Win+Space, aby zmienić układ klawiatury
 
+
+
+
 NotificationCopy=skopiowano do schowka...
 NotificationPlaying=Teraz odtwarzane:
 NotificationMail=Nowa wiadomosć e-mail:
@@ -73,6 +86,7 @@ PopupMenuFolders1=Otwórz lokalizację folderu
 PopupMenuFolders2=Odśwież folder
 PopupMenuFolders3=Zmień nazwę i ikonę
 PopupMenuFolders4=Menu kontekstowe
+
 ;-------------------------------------
 ;Apps
 ;-------------------------------------
@@ -81,6 +95,8 @@ AppMenu=Eksplorator
 
 AppName1=Nawigacja systemu
 AppName2=Czas
+AppName3=Gmail
+AppName4=Alarm
 AppName5=Głośność i Odtwarzanie
 AppName6=Pogoda
 AppName7=Wi-Fi i Bluetooth
@@ -89,6 +105,16 @@ AppName9=Pobrane
 AppName10=Funkcje
 AppName11=Spinacz
 AppName12=Zasobnik
+AppName13=#CustomAppID1#
+AppName14=#CustomAppID2#
+AppName15=#CustomAppID3#
+AppName16=#CustomAppID4#
+AppName17=#CustomAppID5#
+AppName18=#CustomAppID6#
+AppName19=#CustomAppID7#
+AppName20=#CustomAppID8#
+AppName21=#CustomAppID9#
+AppName22=#CustomAppID10#
 
 ;-------------------------------------
 ;Home app
@@ -99,7 +125,7 @@ HomeItem2=Zablokuj...
 HomeItem3=Uśpij...
 HomeItem4=Uruchom ponownie...
 HomeItem5=Zamknij...
-HomeItem6="Wyloguj #USER#..."
+HomeItem6=Wyloguj #USER#...
 
 PowerMenu1=Zablokuj
 PowerMenu2=Uśpij
@@ -134,10 +160,10 @@ TimeItem3=Otwórz zegar Microsoft
 ;-------------------------------------
 ;Mail app
 
-MailItem1="#GmailUsername# Skrz. odbiorcza"
+MailItem1=#GmailUsername# Skrz. odbiorcza
 
 MailItem10=Jeszcze %1 wiadomości
-MailItem11="Od #MailAuthor6# i więcej..."
+MailItem11=Od #MailAuthor6# i więcej...
 
 MailError1=Brak przypisanego adresu email
 
@@ -152,9 +178,9 @@ AlarmItem4=Zegar ogniskowy Pomodoro
 AlarmSub1A=Dzwonek alarmu
 
 AlarmSub3A=Nieaktywne
-AlarmSub3B="[#PomoMinutes[#*CURRENTSECTION*]] minut"
+AlarmSub3B=[#PomoMinutes[#*CURRENTSECTION*]] minut
 
-AlarmNotification="Twój alarm [#*AlarmHour*]:[#*AlarmMinute*] dzwoni"
+AlarmNotification=Twój alarm [#*AlarmHour*]:[#*AlarmMinute*] dzwoni
 
 ;-------------------------------------
 ;Volume app
@@ -164,7 +190,7 @@ VolumeBox1A=Nie odtwarza
 VolumeBox1B=Brak wykonawcy
 
 
-VolumeTooltip1="Pobierz rozszerzenie WebNowPlaying,#CRLF#by włączyć obsługę YouTube, Twitch,#CRLF#SoundCloud, Apple Music, YouTube Music,#CRLF#Pandora, Spotify i Tidal w przeglądarkach#CRLF#Chrome, Edge, lub Firefox.#CRLF##CRLF#"
+VolumeTooltip1=Pobierz rozszerzenie WebNowPlaying,#CRLF#by włączyć obsługę YouTube, Twitch,#CRLF#SoundCloud, Apple Music, YouTube Music,#CRLF#Pandora, Spotify i Tidal w przeglądarkach#CRLF#Chrome, Edge, lub Firefox.#CRLF##CRLF#
 VolumeTooltip2=Pobierz rozszerzenie dla:
 VolumeTooltip3=Odrzuć
 
@@ -183,6 +209,14 @@ AMPMNight=W nocy
 
 WeatherNoData=Nie znaleziono danych
 
+TempSymbol0=F
+TempSymbol1=C
+
+WindScale0=mph
+WindScale1=km/h
+
+
+
 ;-------------------------------------
 ;Wifi app
 
@@ -200,6 +234,7 @@ WifiSub1C=Ustawienia udostępniania
 WifiSub2A=Zarządzaj urządzeniami
 WifiSub2B=Znajdowanie urządzeń...
 
+
 PopupMenuWifi1.0=Włącz Bluetooth
 PopupMenuWifi1.1=Wyłącz Bluetooth
 
@@ -211,6 +246,7 @@ BatteryItem2=Zmień ustawienia zasilania
 
 BatteryInfo1=Bateria
 BatteryInfo2=Żywotność
+BatteryInfo3=Status
 BatteryInfo4=Pojemność
 BatteryInfo5=Liczba cykli
 BatteryInfo6=Żywotność baterii
@@ -244,14 +280,16 @@ CopyItem3=Kapit. zdan.
 CopyItem4=Kapit. wyraz.
 CopyItem5=Kapit. odwr.
 CopyItem6=Kapit. naprz.
+CopyItem7=snake_case
+CopyItem8=kebab-case
 
 ;-------------------------------------
 ;Update app
 
 UpdateItem1=Pobierz najnowszą wersję
 
-UpdateItem2.0="[&MeasureAppName[#*CURRENTSECTION*]] jest aktualne"
-UpdateItem2.1="Zaktualizuj [&MeasureAppName[#*CURRENTSECTION*]]"
+UpdateItem2.0=[&MeasureAppName[#*CURRENTSECTION*]] jest aktualne
+UpdateItem2.1=Zaktualizuj [&MeasureAppName[#*CURRENTSECTION*]]
 
 UpdateItem3=Pobierz teraz
 UpdateItem4=Odrzuć powiadomienie o aktualizacji
@@ -268,11 +306,13 @@ UpdateSub1C=Nie powiadamiaj mnie
 RestartText1=Program musi zostać zresetowany, aby zastosować zmiany
 RestartButtonText1=Uruchom program ponownie
 
+
 ;-------------------------------------
 ; Update Notification window
 
 UpdateText1=Droptop może wymagać zamknięcia przed zainstalowaniem aktualizacji
 UpdateButtonText1=Zakończ teraz
+
 ;-------------------------------------
 ;Context/Dialog menus
 ;-------------------------------------
@@ -307,6 +347,8 @@ Context3Item1=Przełącz i przestaw aplikacje
 Context3Item2.0=[MeasureAppName0] opcje aplikacji
 Context3Item2.2=Dostępna Aktualizacja
 
+; Community app slot with no app (Droptop_Store). Clicking it opens the community apps store.
+; Community app slot 6-10 without the Supporter version.
 Context3Item3.1=Przesuń aplikację w lewo
 Context3Item3.2=Przesuń aplikację w prawo
 
@@ -321,13 +363,13 @@ FunctionTitle1=Autoukrywanie
 FunctionTitle2=Tylko pulpit
 
 FunctionTitle1A=Włącz autoukrywanie
-FunctionTitle1B="Droptop pojawi się, kiedy kursor dotknie szczytu ekranu.#CRLF#Zniknie, gdy nie będzie potrzebny."
+FunctionTitle1B=Droptop pojawi się, kiedy kursor dotknie szczytu ekranu.#CRLF#Zniknie, gdy nie będzie potrzebny.
 
 FunctionTitle2A=Włącz tryb "Tylko pulpit"
 FunctionTitle2B=Droptop pojawi się tylko na pulpicie.
 
 FunctionTitle3A=Włącz tryb "Zawsze widoczny"
-FunctionTitle3B="Droptop będzie ulokowany na szczycie ekranu.#CRLF#Będzie dostępny nawet przy zmaksymalizowanych oknach."
+FunctionTitle3B=Droptop będzie ulokowany na szczycie ekranu.#CRLF#Będzie dostępny nawet przy zmaksymalizowanych oknach.
 
 FunctionAction1=Anuluj
 FunctionAction2=Zastosuj
@@ -336,22 +378,37 @@ FunctionAction2=Zastosuj
 ;Move Monitor dialog menu
 
 MoveMonitorTitle1=Wybierz wyświetlacz poniżej
-MoveMonitorTitle2="Droptop wykrył [#NumberOfMonitors] monitorów"
+MoveMonitorTitle2=Droptop wykrył [#NumberOfMonitors] monitorów
 
 MoveMonitorAction0=Anuluj
 MoveMonitorAction1=Potwierdź nową lokalizację
+
 ;-------------------------------------
 ;Settings menu
 ;-------------------------------------
 
 ThemeName1=Domyślny
 ThemeName2=Swobodny
+ThemeName3=MacOS Sequoia
 ThemeName4=Przejrzysty
 ThemeName5=Płaski i wypukły
 ThemeName6=Katoda
+ThemeName7=Dapill
+ThemeName8=Ubuntu
+ThemeName9=Windows 95
+ThemeName10=iPadOS 26
+ThemeName11=Retro
+ThemeName12=ChromeOS
 ThemeName13=Minimalistyczny
 ThemeName14=Aperture Naukowy
+ThemeName15=Windows 12
+ThemeName16=Elementary OS
 ThemeName17=Cichy
+ThemeName18=Macintosh
+ThemeName19=Gameboy
+ThemeName20=Terminal
+ThemeName21=Senja
+ThemeName22=Discord
 
 ThemeName99=Przykładowy motyw
 
@@ -359,13 +416,17 @@ ThemeName99=Przykładowy motyw
 
 SettingsTimeFormat10A=Niestandardowy format
 
+SettingsTimeFormat10B=[#*UserTimeFormat*]
+
+
 SettingsTimeFormatOption1=Pokaż sekundy
 SettingsTimeFormatOption2=Pokaż Pasek sekund
+
 ;-------------------------------------
 ;Startup screen
 ;-------------------------------------
 
-StartP3Title1="Wybierz metodę wyświetlania#CRLF#Droptop na ekranie"
+StartP3Title1=Wybierz metodę wyświetlania#CRLF#Droptop na ekranie
 
 StartP3Option1A=Zawsze pokaż Droptop
 StartP3Option1B=Droptop będzie wyświetlany zawsze na wierzchu ekranu, rezerwując tym nieco miejsca. (Zalecane)
@@ -383,9 +444,9 @@ StartP4Title2=Nazwa i hasło na Gmail
 StartP4Title3=To urządzenie jest...
 StartP4Title4=Wprowadź lokalizację pogody
 
-SayPressEnter="Wciśnij enter, aby zapisać swój wpis."
+SayPressEnter=Wciśnij enter, aby zapisać swój wpis.
 
-StartP4Notes1="Wciśnij enter, by zatwierdzić po wpisaniu.#CRLF##CRLF#* Dla twojego bezpieczeństwa, Google wymaga unikalnego hasła dla dostępu Gmail. Google utworzy dla Ciebie unikalne hasło."
+StartP4Notes1=Wciśnij enter, by zatwierdzić po wpisaniu.#CRLF##CRLF#* Dla twojego bezpieczeństwa, Google wymaga unikalnego hasła dla dostępu Gmail. Google utworzy dla Ciebie unikalne hasło.
 StartP4Notes2=Wygeneruj hasło teraz
 StartP4Notes3=Wklej moje wygenerowane hasło
 
@@ -412,13 +473,13 @@ StartP6Title1=Wybierz motyw początkowy
 
 ;-------------------------------------
 
-StartP7Title1="Wesprzyj projekt aktualizując#CRLF#do wersji dla wspierających"
+StartP7Title1=Wesprzyj projekt aktualizując#CRLF#do wersji dla wspierających
 
 StartP7Credit4=Pluginy
 
 StartP7Notes1=Odblokuj już dziś:
-StartP7Notes2="∘ 6 dodatkowych folderów#CRLF# 18 dodatkowych motywów#CRLF# Użyj własnej ikony #CRLF#∘ Aktualizacje i nowe funkcje"
-StartP7Notes3="Zdobądź tylko za #DroptopSalePrice# USD"
+StartP7Notes2=∘ 6 dodatkowych folderów#CRLF# 18 dodatkowych motywów#CRLF# Użyj własnej ikony #CRLF#∘ Aktualizacje i nowe funkcje
+StartP7Notes3=Zdobądź tylko za #DroptopSalePrice# USD
 StartP7Notes4=Żyjesz poza Stanami Zjednoczonymi? Przygotowaliśmy specjalną ofertę z dostosowaną zniżką dla twojej waluty.
 
 StartP7Button1=Ulepsz wersje Droptop
@@ -449,19 +510,20 @@ TutorialTitle6=To są podstawy
 
 TutorialContent1=Kliknij PPM powyżej ikony aplikacji, aby dodać lub usunąć aplikację z widoku, zmienić położenie aplikacji na górnym pasku lub uzyskać dostęp do dostępnych opcji tej aplikacji.
 TutorialContent2=Przeciągnij i upuść skróty do folderu, klikając prawym przyciskiem myszy jego tytuł i wybierając „Otwórz lokalizację folderu”. Stamtąd możesz wprowadzić dowolne zmiany.
-TutorialContent3="Zmień nazwę dowolnego folderu, klikając prawym przyciskiem myszy dowolny folder, aby uzyskać dostęp do ustawień tego folderu.#CRLF##CRLF#Możesz również zmienić położenie folderów na górnym pasku lub całkowicie je wyłączyć."
+TutorialContent3=Zmień nazwę dowolnego folderu, klikając prawym przyciskiem myszy dowolny folder, aby uzyskać dostęp do ustawień tego folderu.#CRLF##CRLF#Możesz również zmienić położenie folderów na górnym pasku lub całkowicie je wyłączyć.
 TutorialContent4=Ustaw ikonę domową w ustawieniach. Ulepsz do wersji Supportera, aby przesłać własny obraz ikony!
 TutorialContent5=Kliknij przycisk strony głównej, aby uzyskać dostęp do menu ustawień Droptop, które pozwala skonfigurować kolor, krycie, język, opcje aplikacji i wiele więcej.
-TutorialContent6="Kliknij prawym przyciskiem myszy puste miejsce na pasku, aby znaleźć więcej opcji, w tym skalowanie rozmiaru i wybór monitora.#CRLF##CRLF#Jeśli potrzebujesz pomocy, odwiedź #help-forum na Discordzie, aby uzyskać wsparcie."
+TutorialContent6=Kliknij prawym przyciskiem myszy puste miejsce na pasku, aby znaleźć więcej opcji, w tym skalowanie rozmiaru i wybór monitora.#CRLF##CRLF#Jeśli potrzebujesz pomocy, odwiedź #help-forum na Discordzie, aby uzyskać wsparcie.
+
 
 ;-------------------------------------
 ;Update screen
 
-UpdateTitleA="Zaktualizowano do wersji #SkinVersion#.#SkinVersionMini#"
+UpdateTitleA=Zaktualizowano do wersji #SkinVersion#.#SkinVersionMini#
 UpdateTitleB=Czy zapłaciłeś za wersję dla wspierających?
 
 UpdateTextA=Sprawdź kanał ogłoszeń na Discordzie, aby dowiedzieć się o zmianach.
-UpdateTextB="Pomóż aktualizować Droptop, płacąc $#DroptopSalePrice# zespołowi programistów Droptop."
+UpdateTextB=Pomóż aktualizować Droptop, płacąc $#DroptopSalePrice# zespołowi programistów Droptop.
 
 
 ;-------------------------------------
@@ -479,9 +541,9 @@ ErrorButtonTextB=Już zainstalowano
 
 UpgradeTitleA=Hej! Podoba Ci się Droptop?
 
-UpgradeTextA="Pobierz Droptop: Wersja dla Wspierających za jedyne $#DroptopSaleDiscount# USD przy użyciu kodu rabatowego: #DISCOUNTCODE#. Oferta ważna tylko przez ograniczony czas."
+UpgradeTextA=Pobierz Droptop: Wersja dla Wspierających za jedyne $#DroptopSaleDiscount# USD przy użyciu kodu rabatowego: #DISCOUNTCODE#. Oferta ważna tylko przez ograniczony czas.
 
-UpgradeButtonText="Zdobądź za $#DroptopSaleDiscount#  (#DroptopSalePercent#% zniżki!)"
+UpgradeButtonText=Zdobądź za $#DroptopSaleDiscount#  (#DroptopSalePercent#% zniżki!)
 
 ;-------------------------------------
 ;New settings menu
@@ -516,8 +578,8 @@ SetHomeCategory6=Symbole
 
 ;-------------------------------------
 
-SettingsTheme1="Aktywuj [#ThemeName[#SettingsMenuIndex]]"
-SettingsTheme2="Autorem jest #CustomThemeAuthor#"
+SettingsTheme1=Aktywuj [#ThemeName[#SettingsMenuIndex]]
+SettingsTheme2=Autorem jest #CustomThemeAuthor#
 SettingsTheme3=Zdobądź motywy społeczności
 SettingsTheme4=Uruchom Kreator Motywów
 
@@ -567,6 +629,7 @@ SettingsAutohideDelay4=1.5 sekundy
 
 
 SettingsAutohideTrigger1=Pełna szerokość
+SettingsAutohideTrigger2=Touch tab
 
 ;-------------------------------------
 
@@ -704,6 +767,7 @@ SettingsAdvanced9=Wyłącz Bluetooth
 
 ;-------------------------------------
 
+
 SettingsAnimationStyle3=Szybka
 
 ;-------------------------------------
@@ -734,7 +798,7 @@ SettingsCommunityApps2.2=Jak utworzyć aplikację
 
 ;-------------------------------------
 
-SettingsFolderOption1="Zmień nazwę [#FolderTitle[#SlotFolder[#*SettingsMenuIndex2*]]]"
+SettingsFolderOption1=Zmień nazwę [#FolderTitle[#SlotFolder[#*SettingsMenuIndex2*]]]
 SettingsFolderOption2=Zmień lokalizacje folderu
 SettingsFolderOption3=Sortuj według...
 SettingsFolderOption4=Sortuj rosnąco
@@ -744,6 +808,8 @@ SettingsFolderOption7=Pokaż pliki systemowe
 SettingsFolderOption8=Pokaż ukryte pliki
 SettingsFolderOption9=Pokaż dodatki
 SettingsFolderOption10=Pokaż na pasku
+
+
 
 SettingsFolderSort1=Sortuj według nazwy
 SettingsFolderSort2=Sortuj według typu
@@ -810,6 +876,7 @@ SettingsBattery4=Pokaż informacje o baterii
 
 SettingsWifi1=Zmień wyświetlany tekst
 
+SettingsWifi1A=SSID
 SettingsWifi1C=Brak
 
 SettingsDownloads1=Zmień lokalizacje pobrania
@@ -859,17 +926,22 @@ SettingsUpdateText4=Zdobądź wersję dla wspierających
 
 gamesfol2=Kampania
 gamesfol3=Zwyczajny
+gamesfol4=Indie
 gamesfol5=Lokalny tryb wieloosobowy
 gamesfol6=Tryb wieloosobowy online
 gamesfol7=Symulacja
 gamesfol8=Sport & wyścigi
 gamesfol9=Wirtualna rzeczywistość
 gamescamfol1=Akcja
+gamescamfol2=Horror
 gamescamfol3=Luźny
+gamescamfol4=RPG
 gamescamfol5=Przetrwanie
 gameslocfol1=Kooperacja
 gameslocfol2=Impreza
 gameslocfol3=Kontra
+gamesonlfol1=Battle Royale
+gamesonlfol2=MMO
 gamesonlfol3=Strzelanka
 gamesonlfol4=Strategia
 
@@ -917,3 +989,7 @@ control8=Informacje systemowe
 control9=Menedżer zadań
 control10=Odinstaluj program
 control11=Konta użytkowników
+; Windows Defender exclusion (startup wizard page and Options > Advanced)
+
+; App Builder window
+

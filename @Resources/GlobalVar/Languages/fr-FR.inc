@@ -1,12 +1,23 @@
 [Variables]
-; Only the values that differ from en-US.inc are listed here. Every other key falls back to en-US (see the @IncludeLanguageBase line next to each @IncludeLanguage).
+
 
 FolderName1=Apps. épinglées
 FolderName2=Jeux
+FolderName3=🔗
+FolderName4=🔘
+FolderName5=👤
+FolderName6=➕
+FolderName7=🧱
+FolderName8=🕹
+FolderName9=✨
+FolderName10=🍰
+FolderName11=🎵
+FolderName12=📣
 
 FolderAltTitle1=Fichier
 FolderAltTitle2=Éditer
 FolderAltTitle3=Affichage
+FolderAltTitle4=Go
 FolderAltTitle5=Fenêtre
 FolderAltTitle6=Aide
 
@@ -40,6 +51,7 @@ Day5Shorthand=Jeu
 Day6Shorthand=Ven
 Day7Shorthand=Sam
 
+TimeMin=Minutes
 TimeHr=Heures
 TimeDay=Jours
 TimeSecShorthand=s
@@ -58,6 +70,9 @@ SayPowershell=Veuillez accepter les autorisations pour le script PowerShell
 
 KeyboardLayoutTip=Appuyez sur Alt+Shift ou Win+Espace pour changer la disposition du clavier
 
+
+
+
 NotificationCopy=Copié vers le presse-papiers...
 NotificationPlaying=En cours de lecture :
 NotificationMail=Nouvel email :
@@ -71,6 +86,9 @@ PopupMenuFolders1=Ouvrir l'emplacement du dossier
 PopupMenuFolders2=Actualiser le dossier
 PopupMenuFolders3=Renommer & modifier l'icône
 PopupMenuFolders4=Menu contextuel
+PopupMenuFolders5.0=Épingler en haut
+PopupMenuFolders5.1=Enlever l'épingle
+
 ;-------------------------------------
 ;Apps
 ;-------------------------------------
@@ -79,14 +97,26 @@ AppMenu=Explorateur
 
 AppName1=Bureaux virtuels
 AppName2=Horloge
+AppName3=Gmail
 AppName4=Alarme
 AppName5=Volume & Lecture
 AppName6=Météo
+AppName7=Wifi & Bluetooth
 AppName8=Batterie & rétroéclairage
 AppName9=Téléchargements
 AppName10=Fonctions
 AppName11=Trombone
 AppName12=Utiliser le tiroir d'applications natif
+AppName13=#CustomAppID1#
+AppName14=#CustomAppID2#
+AppName15=#CustomAppID3#
+AppName16=#CustomAppID4#
+AppName17=#CustomAppID5#
+AppName18=#CustomAppID6#
+AppName19=#CustomAppID7#
+AppName20=#CustomAppID8#
+AppName21=#CustomAppID9#
+AppName22=#CustomAppID10#
 
 ;-------------------------------------
 ;Home app
@@ -97,7 +127,7 @@ HomeItem2=Verrouiller...
 HomeItem3=Veille...
 HomeItem4=Redémarrer...
 HomeItem5=Éteindre...
-HomeItem6="Déconnexion #USER#..."
+HomeItem6=Déconnexion #USER#...
 
 PowerMenu1=Verrouiller
 PowerMenu2=Veille
@@ -132,9 +162,10 @@ TimeItem3=Ouvrir l'horloge Microsoft
 ;-------------------------------------
 ;Mail app
 
+MailItem1=#GmailUsername# Inbox
 
 MailItem10=%1 autres messages
-MailItem11="De #MailAuthor6# et plus..."
+MailItem11=De #MailAuthor6# et plus...
 
 MailError1=Aucune email n'a été assigné
 
@@ -149,8 +180,9 @@ AlarmItem4=Mode Concentration
 AlarmSub1A=Sonnerie d'alarme
 
 AlarmSub3A=Désactivé
+AlarmSub3B=[#PomoMinutes[#*CURRENTSECTION*]] minutes
 
-AlarmNotification="Votre alarme de [#*AlarmHour*]:[#*AlarmMinute*] sonne"
+AlarmNotification=Votre alarme de [#*AlarmHour*]:[#*AlarmMinute*] sonne
 
 ;-------------------------------------
 ;Volume app
@@ -160,7 +192,7 @@ VolumeBox1A=Rien ne joue actuellement
 VolumeBox1B=Aucun artiste
 
 
-VolumeTooltip1="Obtenir l'extension WebNowPlaying pour#CRLF#activer le contrôle de YouTube, Twitch,#CRLF#SoundCloud, Apple Music, YouTube Music,#CRLF#Pandora, Spotify et Tidal via Chrome,#CRLF#Edge ou Firefox.#CRLF##CRLF#"
+VolumeTooltip1=Obtenir l'extension WebNowPlaying pour#CRLF#activer le contrôle de YouTube, Twitch,#CRLF#SoundCloud, Apple Music, YouTube Music,#CRLF#Pandora, Spotify et Tidal via Chrome,#CRLF#Edge ou Firefox.#CRLF##CRLF#
 VolumeTooltip2=Obtenir l'extension pour :
 VolumeTooltip3=Annuler
 
@@ -179,6 +211,14 @@ AMPMNight=Ce soir
 
 WeatherNoData=Aucune donnée disponible
 
+TempSymbol0=F
+TempSymbol1=C
+
+WindScale0=mph
+WindScale1=km/h
+
+
+
 ;-------------------------------------
 ;Wifi app
 
@@ -187,6 +227,7 @@ WifiItem2=Paramètres réseau
 WifiItem3=Plus d'options
 WifiItem4=Périphériques Bluetooth
 
+WifiBox1A=Ethernet
 
 WifiSub1A=Corriger la connexion
 WifiSub1B=Démarrer un test de débit
@@ -194,6 +235,7 @@ WifiSub1C=Paramètres de partage
 
 WifiSub2A=Gérer les périphériques
 WifiSub2B=Recherche de périphériques...
+
 
 PopupMenuWifi1.0=Activer le Bluetooth
 PopupMenuWifi1.1=Désactiver le Bluetooth
@@ -236,14 +278,20 @@ RecentSub1A=Effacer le filtre
 
 CopyItem1=minuscule
 CopyItem2=MAJUSCULE
+CopyItem3=Sentence case
+CopyItem4=Capitalized Case
+CopyItem5=oPPOSITE cASE
+CopyItem6=aLtErNaTiNg CaSe
+CopyItem7=snake_case
+CopyItem8=kebab-case
 
 ;-------------------------------------
 ;Update app
 
 UpdateItem1=Télécharger la dernière version
 
-UpdateItem2.0="[&MeasureAppName[#*CURRENTSECTION*]] à jour"
-UpdateItem2.1="Mettre à jour [&MeasureAppName[#*CURRENTSECTION*]]"
+UpdateItem2.0=[&MeasureAppName[#*CURRENTSECTION*]] à jour
+UpdateItem2.1=Mettre à jour [&MeasureAppName[#*CURRENTSECTION*]]
 
 UpdateItem3=Télécharger
 UpdateItem4=Ignorer la notification de MAJ
@@ -260,11 +308,13 @@ UpdateSub1C=Aucune notification
 RestartText1=Le programme doit redémarrer pour appliquer vos modifications
 RestartButtonText1=Redémarrer le programme
 
+
 ;-------------------------------------
 ; Update Notification window
 
 UpdateText1=Droptop peut avoir besoin d'être fermé avant d'installer une mise à jour
 UpdateButtonText1=Quitter maintenant
+
 ;-------------------------------------
 ;Context/Dialog menus
 ;-------------------------------------
@@ -299,6 +349,8 @@ Context3Item1=Basculer et réorganiser mes applications
 Context3Item2.0=Options de [MeasureAppName0]
 Context3Item2.2=Mise à jour disponible
 
+; Community app slot with no app (Droptop_Store). Clicking it opens the community apps store.
+; Community app slot 6-10 without the Supporter version.
 Context3Item3.1=Déplacer l'app. vers la gauche
 Context3Item3.2=Déplacer l'app. vers la droite
 
@@ -313,13 +365,13 @@ FunctionTitle1=Masquage automatique
 FunctionTitle2=Bureau seul
 
 FunctionTitle1A=Mode de Masquage automatique
-FunctionTitle1B="Droptop apparaîtra lorsque le curseur touche le pixel supérieur#CRLF#de l'écran et disparaît lorsqu'il n'est pas nécessaire."
+FunctionTitle1B=Droptop apparaîtra lorsque le curseur touche le pixel supérieur#CRLF#de l'écran et disparaît lorsqu'il n'est pas nécessaire.
 
 FunctionTitle2A=Passer en mode Bureau uniquement
 FunctionTitle2B=Droptop apparaîtra uniquement sur le bureau.
 
 FunctionTitle3A=Mode "Toujours afficher"
-FunctionTitle3B="La barre Droptop sera ancrée en haut de votre écran,#CRLF#accessible même lorsque les fenêtres sont agrandies."
+FunctionTitle3B=La barre Droptop sera ancrée en haut de votre écran,#CRLF#accessible même lorsque les fenêtres sont agrandies.
 
 FunctionAction1=Annuler
 FunctionAction2=Appliquer
@@ -328,22 +380,37 @@ FunctionAction2=Appliquer
 ;Move Monitor dialog menu
 
 MoveMonitorTitle1=Sélectionnez un affichage ci-dessous
-MoveMonitorTitle2="Droptop a détecté [#NumberOfMonitors] moniteurs"
+MoveMonitorTitle2=Droptop a détecté [#NumberOfMonitors] moniteurs
 
 MoveMonitorAction0=Annuler
 MoveMonitorAction1=Confirmer le nouvel emplacement
+
 ;-------------------------------------
 ;Settings menu
 ;-------------------------------------
 
 ThemeName1=Défaut
 ThemeName2=Correspondance des couleurs
+ThemeName3=MacOS Sequoia
+ThemeName4=Transparent
 ThemeName5=Plat et solide
+ThemeName6=Cathode
+ThemeName7=Dapill
+ThemeName8=Ubuntu
+ThemeName9=Windows 95
+ThemeName10=iPadOS 26
 ThemeName11=Rétro
 ThemeName12=Chrome OS
 ThemeName13=Minimaliste
 ThemeName14=Aperture Science
+ThemeName15=Windows 12
+ThemeName16=Elementary OS
 ThemeName17=Tranquille
+ThemeName18=Macintosh
+ThemeName19=Gameboy
+ThemeName20=Terminal
+ThemeName21=Senja
+ThemeName22=Discord
 
 ThemeName99=Thème d'exemple
 
@@ -351,13 +418,17 @@ ThemeName99=Thème d'exemple
 
 SettingsTimeFormat10A=Format personnalisé
 
+SettingsTimeFormat10B=[#*UserTimeFormat*]
+
+
 SettingsTimeFormatOption1=Afficher le texte des secondes
 SettingsTimeFormatOption2=Afficher la barre des secondes
+
 ;-------------------------------------
 ;Startup screen
 ;-------------------------------------
 
-StartP3Title1="Choisissez comment Droptop#CRLF#apparaîtra sur votre écran"
+StartP3Title1=Choisissez comment Droptop#CRLF#apparaîtra sur votre écran
 
 StartP3Option1A=Toujours voir Droptop
 StartP3Option1B=Toujours afficher Droptop, une partie de votre espace d'écran sera toujours visible et accessible en haut de l'écran. (Conseillé)
@@ -366,19 +437,22 @@ StartP3Option2A=Masquage automatique
 StartP3Option2B=Droptop s'affiche lorsque le curseur est déplacé en haut de l'écran et disparaît automatiquement lorsqu'il n'est pas nécessaire.
 
 StartP3Option3A=Bureau seul
-StartP3Option3B="Droptop ne sera visible que#CRLF#lors de l'affichage du bureau et ne sera pas disponible lorsque les fenêtres seront agrandies."
+StartP3Option3B=Droptop ne sera visible que#CRLF#lors de l'affichage du bureau et ne sera pas disponible lorsque les fenêtres seront agrandies.
 
 ;-------------------------------------
 
+StartP4Title1=Configuration
 StartP4Title2=Identifiant Gmail & mot de passe
 StartP4Title3=Cet appareil est un...
 StartP4Title4=Entrez l'emplacement météo
 
-SayPressEnter="Appuyez sur Entrée pour définir votre saisie après avoir tapé."
+SayPressEnter=Appuyez sur Entrée pour définir votre saisie après avoir tapé.
 
-StartP4Notes1="Appuyez sur Entrée pour définir votre entrée après la saisie. #CRLF##CRLF#* Pour votre sécurité, Google exige un mot de passe unique pour l'accès à Gmail. Google créera un mot de passe unique pour vous."
+StartP4Notes1=Appuyez sur Entrée pour définir votre entrée après la saisie. #CRLF##CRLF#* Pour votre sécurité, Google exige un mot de passe unique pour l'accès à Gmail. Google créera un mot de passe unique pour vous.
 StartP4Notes2=Générer un mot de passe
 StartP4Notes3=Generate a password now
+
+StartP4Weather1=Celsius
 
 ;-------------------------------------
 
@@ -401,12 +475,13 @@ StartP6Title1=Choisissez un thème de départ
 
 ;-------------------------------------
 
-StartP7Title1="Soutenez ce projet en passant#CRLF#à la version supporter"
+StartP7Title1=Soutenez ce projet en passant#CRLF#à la version supporter
 
+StartP7Credit4=Plugins
 
 StartP7Notes1=Déverrouiller aujourd'hui :
-StartP7Notes2="➜ 6 dossiers supplémentaires#CRLF#➜ 18 thèmes en plus#CRLF#➜ icônes d'accueil#CRLF#➜ mises à jour & nouveautés"
-StartP7Notes3="Obtenir pour seulement : #DroptopSalePrice#$ US"
+StartP7Notes2=➜ 6 dossiers supplémentaires#CRLF#➜ 18 thèmes en plus#CRLF#➜ icônes d'accueil#CRLF#➜ mises à jour & nouveautés
+StartP7Notes3=Obtenir pour seulement : #DroptopSalePrice#$ US
 StartP7Notes4=Si vous viviez en dehors des US un rabais automatique est appliqué pour assurer que le prix est proportionnel à votre monnaie et au coût de la vie.
 
 StartP7Button1=Obtenir version supporter
@@ -437,22 +512,22 @@ TutorialTitle6=Voilà les bases
 
 TutorialContent1=Faites un clic droit sur les icônes de l'application ci-dessus pour ajouter ou supprimer une application de la vue, repositionner l'application sur la barre supérieure ou pour accéder aux options disponibles de cette application.
 TutorialContent2=Glissez et déposez des raccourcis dans un dossier en cliquant avec le bouton droit sur son titre et en sélectionnant "Ouvrir l'emplacement du dossier". A partir de là, vous pouvez apporter toutes les modifications.
-TutorialContent3="Renommez n'importe quel dossier en faisant un clic droit sur n'importe quel dossier pour accéder aux paramètres de ce dossier.#CRLF##CRLF#Vous pouvez également repositionner les dossiers sur la barre du haut, ou les désactiver entièrement."
+TutorialContent3=Renommez n'importe quel dossier en faisant un clic droit sur n'importe quel dossier pour accéder aux paramètres de ce dossier.#CRLF##CRLF#Vous pouvez également repositionner les dossiers sur la barre du haut, ou les désactiver entièrement.
 TutorialContent4=Définissez votre icône d'accueil dans les paramètres. Passez à la version Supporter pour télécharger votre propre icône personnalisée !
 TutorialContent5=Cliquez sur le bouton d'accueil pour accéder au menu des paramètres de Droptop vous permettant de configurer la couleur, l'opacité, la langue, les options de l'application et bien plus encore.
-TutorialContent6="Faites un clic droit sur un espace vide sur la barre pour trouver plus d'options, y compris la mise à l'échelle de la taille et la sélection du moniteur.#CRLF##CRLF#Si vous avez besoin d'aide, veuillez visiter le #help-bug-forum d'aide sur Discord pour obtenir de l'aide."
+TutorialContent6=Faites un clic droit sur un espace vide sur la barre pour trouver plus d'options, y compris la mise à l'échelle de la taille et la sélection du moniteur.#CRLF##CRLF#Si vous avez besoin d'aide, veuillez visiter le #help-bug-forum d'aide sur Discord pour obtenir de l'aide.
 
 TipTitle2=Modifier les paramètres de l'application
-TipContent2="Cliquez sur une application pour l'activer ou modifier sa position. Utilisez les boutons fléchés pour déplacer une application vers la gauche ou vers la droite.#CRLF##CRLF#Cliquez avec le bouton droit sur une application pour accéder à d'autres options, telles que les séparateurs et les styles d'icônes."
+TipContent2=Cliquez sur une application pour l'activer ou modifier sa position. Utilisez les boutons fléchés pour déplacer une application vers la gauche ou vers la droite.#CRLF##CRLF#Cliquez avec le bouton droit sur une application pour accéder à d'autres options, telles que les séparateurs et les styles d'icônes.
 
 ;-------------------------------------
 ;Update screen
 
-UpdateTitleA="Droptop a été mis à jour à la version #SkinVersion#.#SkinVersionMini#"
+UpdateTitleA=Droptop a été mis à jour à la version #SkinVersion#.#SkinVersionMini#
 UpdateTitleB=Avez-vous payé pour la version Supporter ?
 
 UpdateTextA=Voir le 📣╏salon d'annonces sur Discord pour lire les notes de changement.
-UpdateTextB="Aidez à tenir Droptop à jour en payant #DroptopSalePrice#$ à l'équipe de développement de Droptop."
+UpdateTextB=Aidez à tenir Droptop à jour en payant #DroptopSalePrice#$ à l'équipe de développement de Droptop.
 
 
 ;-------------------------------------
@@ -470,9 +545,9 @@ ErrorButtonTextB=Déjà installé
 
 UpgradeTitleA=Salut ! Vous aimez Droptop ?
 
-UpgradeTextA="Obtenez la version 'Supporter' de Droptop pour seulement unnamed@@0 $#DroptopSaleDiscount# USD en utilisant le code de réduction : #DISCOUNTCODE#. Offre valable uniquement pour une durée limitée."
+UpgradeTextA=Obtenez la version 'Supporter' de Droptop pour seulement unnamed@@0 $#DroptopSaleDiscount# USD en utilisant le code de réduction : #DISCOUNTCODE#. Offre valable uniquement pour une durée limitée.
 
-UpgradeButtonText="Obtenir pour $#DroptopSaleDiscount#  (#DroptopSalePercent#% de réduction !)"
+UpgradeButtonText=Obtenir pour $#DroptopSaleDiscount#  (#DroptopSalePercent#% de réduction !)
 
 ;-------------------------------------
 ;New settings menu
@@ -484,9 +559,11 @@ SettingsInput2=Terminé
 SettingsMain1=Définir l’icône d’accueil
 SettingsMain2=Thèmes
 SettingsMain3=Couleurs et opacité
+SettingsMain4=Options
 SettingsMain5=Mes dossiers
 SettingsMain6=Applications
 SettingsMain7=Applications communautaires
+SettingsMain8=Support
 SettingsMain9=Changer la langue
 
 ;-------------------------------------
@@ -505,8 +582,8 @@ SetHomeCategory6=Symboles
 
 ;-------------------------------------
 
-SettingsTheme1="Activez le thème [#ThemeName[#SettingsMenuIndex]]."
-SettingsTheme2="Créé par #CustomThemeAuthor#"
+SettingsTheme1=Activez le thème [#ThemeName[#SettingsMenuIndex]].
+SettingsTheme2=Créé par #CustomThemeAuthor#
 SettingsTheme3=Obtenir thèmes communautaires
 SettingsTheme4=Lancer le créateur de thème
 
@@ -537,6 +614,7 @@ SettingsOptions7=Effets de flou
 SettingsOptions8=Ombres
 SettingsOptions9=Icônes
 SettingsOptions10=Avancé
+SettingsOptions11=Animations
 SettingsOptions12=Déplacer vers l'écran
 
 ;-------------------------------------
@@ -577,6 +655,7 @@ SettingsHotCornerOption2=Montrer le bureau
 SettingsHotCornerOption3=Afficher la vue des tâches
 SettingsHotCornerOption4=Afficher le menu Démarrer
 SettingsHotCornerOption5=Fermer la fenêtre actuelle
+SettingsHotCornerOption6=Widgets
 SettingsHotCornerOption7=Gestion des services
 SettingsHotCornerOption8=Tout réduire
 
@@ -733,9 +812,10 @@ SettingsCommunityApps2.2=Comment créer une application
 
 ;-------------------------------------
 
-SettingsFolderOption1="Renommer [#FolderTitle[#SlotFolder[#*SettingsMenuIndex2*]]]"
+SettingsFolderOption1=Renommer [#FolderTitle[#SlotFolder[#*SettingsMenuIndex2*]]]
 SettingsFolderOption2=Changer l'emplacement du dossier
 SettingsFolderOption3=Trier par...
+SettingsFolderOption3B=Disposition des raccourcis
 SettingsFolderOption4=Trier par ordre croissant
 SettingsFolderOption5=Afficher les fichiers
 SettingsFolderOption6=Afficher les dossiers
@@ -743,6 +823,13 @@ SettingsFolderOption7=Afficher les fichiers système
 SettingsFolderOption8=Afficher les éléments cachés
 SettingsFolderOption9=Afficher les extensions
 SettingsFolderOption10=Afficher dans la barre
+
+SettingsAppGridCount1=Grille de 3 lignes
+SettingsAppGridCount2=Grille de 4 lignes
+SettingsAppGridCount3=Grille de 5 lignes
+
+SettingsAppGrid1=Afficher comme grille d'applications
+SettingsAppGrid2=Toujours afficher les noms des dossiers
 
 SettingsFolderSort1=Trier par nom
 SettingsFolderSort2=Trier par type
@@ -766,6 +853,7 @@ SettingsTime5=Afficher les évén. du calendrier
 SettingsTime6=Commencer la semaine le lundi
 SettingsTime7=Utiliser les 0 non significatifs
 SettingsTime8=L'application ouvre le Centre de Notification
+SettingsTime9=Forcer l'horloge centrale opaque
 
 SettingsMail1=Définir pseudo & mot de passe
 SettingsMail2=Afficher nombre d'emails non lus
@@ -810,6 +898,7 @@ SettingsBattery4=Afficher les informations de la batterie
 
 SettingsWifi1=Changer le texte affiché
 
+SettingsWifi1A=SSID
 SettingsWifi1C=Aucun
 
 SettingsDownloads1=Emplacement des téléchargements
@@ -863,15 +952,19 @@ gamesfol3=Décontracté
 gamesfol4=Indépendant
 gamesfol5=Multijoueur local
 gamesfol6=Multijoueur en ligne
+gamesfol7=Simulation
 gamesfol8=Sports et courses
 gamesfol9=Réalité virtuelle
+gamescamfol1=Action
 gamescamfol2=Horreur
 gamescamfol3=Détendu
+gamescamfol4=RPG
 gamescamfol5=Survie
 gameslocfol1=Coopérative
 gameslocfol2=Fête
 gameslocfol3=Contre
 gamesonlfol1=Bataille royale
+gamesonlfol2=MMO
 gamesonlfol3=Tireur
 gamesonlfol4=Stratégie
 
@@ -886,11 +979,13 @@ podcastsfol2=Passé & Présent
 podcastsfol3=Politique
 podcastsfol4=Science & technologie
 podcastsfol5=Sexe & psychologie
+podcastsfol6=Sports
 podcastsfol7=Débats
 
 bookmarksfol1=Actualités et médias
 bookmarksfol2=Outils en ligne
 bookmarksfol3=Podcasts Spotify
+bookmarksfol4=Shopping
 
 advanced1=Invite de commande
 advanced2=Gestionnaire de périphériques
@@ -917,3 +1012,7 @@ control8=Informations Système
 control9=Gestionnaire de tâches
 control10=Désinstaller un programme
 control11=Comptes utilisateur
+; Windows Defender exclusion (startup wizard page and Options > Advanced)
+
+; App Builder window
+

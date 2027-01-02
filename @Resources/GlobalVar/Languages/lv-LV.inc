@@ -1,8 +1,18 @@
 [Variables]
-; Only the values that differ from en-US.inc are listed here. Every other key falls back to en-US (see the @IncludeLanguageBase line next to each @IncludeLanguage).
+
 
 FolderName1=Piespraustās lietotnes
 FolderName2=Spēles
+FolderName3=🔗
+FolderName4=🔘
+FolderName5=👤
+FolderName6=➕
+FolderName7=🧱
+FolderName8=🕹
+FolderName9=✨
+FolderName10=🍰
+FolderName11=🎵
+FolderName12=📣
 
 FolderAltTitle1=Fails
 FolderAltTitle2=Rediģēt
@@ -60,6 +70,9 @@ SayPowershell=Lūdzu, atļaujiet PowerShell skripta piekļuves tiesības
 
 KeyboardLayoutTip=Nospiediet Alt+Shift vai Win+Space, lai mainītu tastatūras izkārtojumu
 
+
+
+
 NotificationCopy=kopēts uz starpliktuvi...
 NotificationPlaying=Tagad spēlē:
 NotificationMail=Jauns pasts:
@@ -73,6 +86,7 @@ PopupMenuFolders1=Atvērt mapes atrašanās vietu
 PopupMenuFolders2=Atsvaidzināt mapi
 PopupMenuFolders3=Pārdevēt un mainīt ikonu
 PopupMenuFolders4=Kontekstizvēlne
+
 ;-------------------------------------
 ;Apps
 ;-------------------------------------
@@ -81,6 +95,7 @@ AppMenu=Failu pārlūks
 
 AppName1=Darbvirsmas navigators
 AppName2=Laiks
+AppName3=Gmail
 AppName4=Modinātājs
 AppName5=Skaļums un atskaņošana
 AppName6=Laikapstākļi
@@ -90,6 +105,16 @@ AppName9=Lejupielādes
 AppName10=Funkcijas
 AppName11=Saspraude
 AppName12=Paslēptās ikonas
+AppName13=#CustomAppID1#
+AppName14=#CustomAppID2#
+AppName15=#CustomAppID3#
+AppName16=#CustomAppID4#
+AppName17=#CustomAppID5#
+AppName18=#CustomAppID6#
+AppName19=#CustomAppID7#
+AppName20=#CustomAppID8#
+AppName21=#CustomAppID9#
+AppName22=#CustomAppID10#
 
 ;-------------------------------------
 ;Home app
@@ -100,7 +125,7 @@ HomeItem2=Bloķēt...
 HomeItem3=Miega režīms...
 HomeItem4=Restartēt...
 HomeItem5=Izslēgt...
-HomeItem6="Atteikties ar vārdu #USER#..."
+HomeItem6=Atteikties ar vārdu #USER#...
 
 PowerMenu1=Bloķēt
 PowerMenu2=Miega režīms
@@ -135,10 +160,10 @@ TimeItem3=Atvērt Pulkstenis
 ;-------------------------------------
 ;Mail app
 
-MailItem1="#GmailUsername# Iesūtne"
+MailItem1=#GmailUsername# Iesūtne
 
 MailItem10=Vēl %1 ziņojumi
-MailItem11="No #MailAuthor6# un citiem..."
+MailItem11=No #MailAuthor6# un citiem...
 
 MailError1=E-pasta adrese nav piešķirta
 
@@ -153,9 +178,9 @@ AlarmItem4=Pomodoro fokusa taimeris
 AlarmSub1A=Modinātāja zvana signāls
 
 AlarmSub3A=Atspējots
-AlarmSub3B="[#PomoMinutes[#*CURRENTSECTION*]] minūtes"
+AlarmSub3B=[#PomoMinutes[#*CURRENTSECTION*]] minūtes
 
-AlarmNotification="Tavs [#*AlarmHour*]:[#*AlarmMinute*] modinātājs zvan"
+AlarmNotification=Tavs [#*AlarmHour*]:[#*AlarmMinute*] modinātājs zvan
 
 ;-------------------------------------
 ;Volume app
@@ -165,7 +190,7 @@ VolumeBox1A=Pašlaik nekas netiek atskaņots
 VolumeBox1B=Nav izpildītāja
 
 
-VolumeTooltip1="Iegūstiet WebNowPlaying paplašinājumu#CRLF#lai pārvaldītu YouTube, Twitch,#CRLF#SoundCloud, Apple Music, YouTube Music,#CRLF#Pandora, Tidal un citas vietnes#CRLF#pārlūkprogrammās Chrome, Edge, vai Firefox.#CRLF##CRLF#"
+VolumeTooltip1=Iegūstiet WebNowPlaying paplašinājumu#CRLF#lai pārvaldītu YouTube, Twitch,#CRLF#SoundCloud, Apple Music, YouTube Music,#CRLF#Pandora, Tidal un citas vietnes#CRLF#pārlūkprogrammās Chrome, Edge, vai Firefox.#CRLF##CRLF#
 VolumeTooltip2=Iegūstiet paplašinājumu:
 VolumeTooltip3=Atlaist
 
@@ -184,6 +209,14 @@ AMPMNight=Šonakt
 
 WeatherNoData=Nav atrasti dati
 
+TempSymbol0=F
+TempSymbol1=C
+
+WindScale0=mph
+WindScale1=km/h
+
+
+
 ;-------------------------------------
 ;Wifi app
 
@@ -192,6 +225,7 @@ WifiItem2=Tīkla iestatījumi
 WifiItem3=Citas opcijas
 WifiItem4=Bluetooth ierīces
 
+WifiBox1A=Ethernet
 
 WifiSub1A=Tīkla problēmu novēršana
 WifiSub1B=Palaist ātruma mērītāju
@@ -199,6 +233,7 @@ WifiSub1C=Koplietošanas iestatījumi
 
 WifiSub2A=Pārvaldīt ierīces
 WifiSub2B=Meklē ierīces...
+
 
 PopupMenuWifi1.0=Ieslēgt Bluetooth
 PopupMenuWifi1.1=Izslēgt Bluetooth
@@ -253,8 +288,8 @@ CopyItem8=domuzīme-atstarpes-vietā
 
 UpdateItem1=Lejupielādēt jaunāko versiju
 
-UpdateItem2.0="[&MeasureAppName[#*CURRENTSECTION*]] tiek atjaunots"
-UpdateItem2.1="Atjaunināt [&MeasureAppName[#*CURRENTSECTION*]]"
+UpdateItem2.0=[&MeasureAppName[#*CURRENTSECTION*]] tiek atjaunots
+UpdateItem2.1=Atjaunināt [&MeasureAppName[#*CURRENTSECTION*]]
 
 UpdateItem3=Lejupielādēt tagad
 UpdateItem4=Atcelt atjaunināšanas paziņojumu
@@ -271,11 +306,13 @@ UpdateSub1C=Neziņot man
 RestartText1=Lai piemērotu izmaiņas, programmu ir jārestartē
 RestartButtonText1=Restartēt programmu
 
+
 ;-------------------------------------
 ; Update Notification window
 
 UpdateText1=Lai instalētu jauninājumu, Droptop var būt jāaizver
 UpdateButtonText1=Aizvērt tagad
+
 ;-------------------------------------
 ;Context/Dialog menus
 ;-------------------------------------
@@ -310,6 +347,8 @@ Context3Item1=Pārslēgt un pārkārtot lietotnes
 Context3Item2.0=[MeasureAppName0] opcijas
 Context3Item2.2=Pieejams atjauninājums
 
+; Community app slot with no app (Droptop_Store). Clicking it opens the community apps store.
+; Community app slot 6-10 without the Supporter version.
 Context3Item3.1=Pārvietot lietotni pa kreisi
 Context3Item3.2=Pārvietot lietotni pa labi
 
@@ -324,13 +363,13 @@ FunctionTitle1=Autoslēpšana
 FunctionTitle2=Tikai darbvirsma
 
 FunctionTitle1A=Pārslēgšanās uz autopaslēpes režīmu
-FunctionTitle1B="Droptop parādīsies, kad kursors pieskarsies ekrāna augšējai malai,#CRLF#un pazudīs, kad tas vairs nebūs nepieciešams."
+FunctionTitle1B=Droptop parādīsies, kad kursors pieskarsies ekrāna augšējai malai,#CRLF#un pazudīs, kad tas vairs nebūs nepieciešams.
 
 FunctionTitle2A=Pārslēgšanās tikai uz darbvirsmas režīmu
 FunctionTitle2B=Droptop tiks parādīts tikai darbvirsmā.
 
 FunctionTitle3A=Pārslēgšanās uz vienmēr rādīšanas režīmu
-FunctionTitle3B="Droptop josla tiks novietota ekrāna augšpusē, un tā būs#CRLF#pieejama pat tad, ja logi ir palielināti."
+FunctionTitle3B=Droptop josla tiks novietota ekrāna augšpusē, un tā būs#CRLF#pieejama pat tad, ja logi ir palielināti.
 
 FunctionAction1=Atcelt
 FunctionAction2=Piemērot tūlīt
@@ -339,22 +378,37 @@ FunctionAction2=Piemērot tūlīt
 ;Move Monitor dialog menu
 
 MoveMonitorTitle1=Izvēlieties zemāk displeju
-MoveMonitorTitle2="Droptop ir atpazinis [#NumberOfMonitors] monitorus"
+MoveMonitorTitle2=Droptop ir atpazinis [#NumberOfMonitors] monitorus
 
 MoveMonitorAction0=Atcelt
 MoveMonitorAction1=Apstiprināt jauno atrašanās vietu
+
 ;-------------------------------------
 ;Settings menu
 ;-------------------------------------
 
 ThemeName1=Noklusējuma
 ThemeName2=Krāsu atbilstība
+ThemeName3=MacOS Sequoia
 ThemeName4=Caurspīdīgs
 ThemeName5=Plakans un ciets
 ThemeName6=Katods
+ThemeName7=Dapill
+ThemeName8=Ubuntu
+ThemeName9=Windows 95
+ThemeName10=iPadOS 26
+ThemeName11=Retro
+ThemeName12=ChromeOS
 ThemeName13=Minimālisms
+ThemeName14=Distro
+ThemeName15=Windows 12
+ThemeName16=Elementary OS
 ThemeName17=Mierīgs
+ThemeName18=Macintosh
+ThemeName19=Gameboy
 ThemeName20=Termināls
+ThemeName21=Senja
+ThemeName22=Discord
 
 ThemeName99=Vienkārša veidne
 
@@ -362,13 +416,17 @@ ThemeName99=Vienkārša veidne
 
 SettingsTimeFormat10A=Pielāgot formātu
 
+SettingsTimeFormat10B=[#*UserTimeFormat*]
+
+
 SettingsTimeFormatOption1=Rādīt sekundes tekstu
 SettingsTimeFormatOption2=Rādīt sekundes joslu
+
 ;-------------------------------------
 ;Startup screen
 ;-------------------------------------
 
-StartP3Title1="Izvēlieties, kā vēlaties,#CRLF#lai Droptop tiktu parādīts jūsu ekrānā"
+StartP3Title1=Izvēlieties, kā vēlaties,#CRLF#lai Droptop tiktu parādīts jūsu ekrānā
 
 StartP3Option1A=Vienmēr rādīt Droptop
 StartP3Option1B=Droptop rezervēs daļu ekrāna vietas, un tā vienmēr būs redzama un pieejama ekrāna augšdaļā. (Ieteicams)
@@ -386,9 +444,9 @@ StartP4Title2=Gmail lietotājvārds un parole
 StartP4Title3=Šī ierīce ir...
 StartP4Title4=Ievadiet laikapstākļu atrašanās vietu
 
-SayPressEnter="Nospied Enter, lai apstiprinātu ievadi pēc rakstīšanas."
+SayPressEnter=Nospied Enter, lai apstiprinātu ievadi pēc rakstīšanas.
 
-StartP4Notes1="Pēc ierakstīšanas nospiediet Enter, lai iestatītu ierakstu.#CRLF##CRLF#* Lai nodrošinātu jūsu drošību, Google pieprasa unikālu paroli Gmail piekļuvei. Google jums izveidos unikālu paroli."
+StartP4Notes1=Pēc ierakstīšanas nospiediet Enter, lai iestatītu ierakstu.#CRLF##CRLF#* Lai nodrošinātu jūsu drošību, Google pieprasa unikālu paroli Gmail piekļuvei. Google jums izveidos unikālu paroli.
 StartP4Notes2=Ģenerēt paroli tagad
 StartP4Notes3=Ielīmēt ģenerēto paroli
 
@@ -415,13 +473,13 @@ StartP6Title1=Izvēlieties sākuma motīvu
 
 ;-------------------------------------
 
-StartP7Title1="Atbalstiet šo projektu, jaunojot#CRLF#uz atbalstītāja versijai"
+StartP7Title1=Atbalstiet šo projektu, jaunojot#CRLF#uz atbalstītāja versijai
 
 StartP7Credit4=Spraudņi
 
 StartP7Notes1=Atbloķējiet šodien:
-StartP7Notes2="➜ 6 papildu mapes#CRLF#➜ 18 papildu motīvas#CRLF#➜ Augšupielādē savu sākuma pogu ikonu#CRLF#➜ Atjauninājumi un jaunas funkcijas"
-StartP7Notes3="Iegūt to tikai par: $#DroptopSalePrice#"
+StartP7Notes2=➜ 6 papildu mapes#CRLF#➜ 18 papildu motīvas#CRLF#➜ Augšupielādē savu sākuma pogu ikonu#CRLF#➜ Atjauninājumi un jaunas funkcijas
+StartP7Notes3=Iegūt to tikai par: $#DroptopSalePrice#
 StartP7Notes4=Dzīvojat ārpus ASV? Tiek piemērota automātiska atlaide, lai cena būtu proporcionāla jūsu vietējai valūtai un dzīvošanas izmaksām.
 
 StartP7Button1=Iegūt atbalstītāja versiju
@@ -431,6 +489,7 @@ StartP7Button2=Varbūt vēlāk
 
 StartP8Title1=Viss ir gatavs!
 
+StartP8Button1=Droptop Discord
 StartP8Button2=Pabeigt
 
 ;-------------------------------------
@@ -451,21 +510,21 @@ TutorialTitle6=Tie ir pamati
 
 TutorialContent1=Lai pievienotu vai noņemtu lietotnes no skata, noklikšķiniet ar peles labo pogu uz sistēmas teknes ikonām.
 TutorialContent2=Velciet un nometiet saīsnes mapē, ar peles labo pogu noklikšķinot uz tās nosaukuma un izvēloties "Atvērt mapes atrašanās vietu". No turienes varat veikt jebkādas izmaiņas.
-TutorialContent3="Pārdēvējiet, kārtojiet vai modificējiet mapes. Lai veiktu izmaiņas, noklikšķiniet ar peles labo pogu uz jebkuras mapes un izvēlieties Mapes iestatījumi."
+TutorialContent3=Pārdēvējiet, kārtojiet vai modificējiet mapes. Lai veiktu izmaiņas, noklikšķiniet ar peles labo pogu uz jebkuras mapes un izvēlieties Mapes iestatījumi.
 TutorialContent4=Iestatiet sākuma ikonu iestatījumos. Jauniniet uz atbalstītāja versiju, lai augšupielādētu savu pielāgoto ikonu!
 TutorialContent5=Noklikšķiniet uz sākumu pogu, lai atvērtu Droptop iestatījumu izvēlni, kas ļauj pielāgot krāsu, necaurspīdīgumu, valodu, lietotnes iestatījumus un daudz ko citu.
-TutorialContent6="Ar peles labo pogu noklikšķiniet uz tukšās vietas joslā, lai atvērtu papildu opcijas, tostarp izmēra mērogošanu un monitora izvēli.#CRLF##CRLF#Ja nepieciešama palīdzība, apmeklē #help-forum Discord serverī."
+TutorialContent6=Ar peles labo pogu noklikšķiniet uz tukšās vietas joslā, lai atvērtu papildu opcijas, tostarp izmēra mērogošanu un monitora izvēli.#CRLF##CRLF#Ja nepieciešama palīdzība, apmeklē #help-forum Discord serverī.
 
 TipTitle2=Mainīt lietotnes iestatījumus
 
 ;-------------------------------------
 ;Update screen
 
-UpdateTitleA="Droptop ir atjaunināts līdz #SkinVersion#.#SkinVersionMini# versijai"
+UpdateTitleA=Droptop ir atjaunināts līdz #SkinVersion#.#SkinVersionMini# versijai
 UpdateTitleB=Vai esat iegādājies par atbalstītāja versiju?
 
 UpdateTextA=Skatiet 📣╏announcements kanālu Discord vietnē, lai izlasītu izmaiņu piezīmes.
-UpdateTextB="Palīdziet uzturēt Droptop aktuālu, maksājot Droptop izstrādes komandai."
+UpdateTextB=Palīdziet uzturēt Droptop aktuālu, maksājot Droptop izstrādes komandai.
 
 
 ;-------------------------------------
@@ -483,9 +542,9 @@ ErrorButtonTextB=Tika instalēta
 
 UpgradeTitleA=Ei, tur! Baudāt Droptop?
 
-UpgradeTextA="Iegūstiet Droptop: Saņemiet atbalstītāja versiju tikai par $#DroptopSaleDiscount# USD, izmantojot atlaižu kodu: #DISCOUNTCODE#. Piedāvājums darbosies ierobežotu laiku."
+UpgradeTextA=Iegūstiet Droptop: Saņemiet atbalstītāja versiju tikai par $#DroptopSaleDiscount# USD, izmantojot atlaižu kodu: #DISCOUNTCODE#. Piedāvājums darbosies ierobežotu laiku.
 
-UpgradeButtonText="Iegūstiet to par $#DroptopSaleDiscount#  (#DroptopSalePercent#% atlaide!)"
+UpgradeButtonText=Iegūstiet to par $#DroptopSaleDiscount#  (#DroptopSalePercent#% atlaide!)
 
 ;-------------------------------------
 ;New settings menu
@@ -520,8 +579,8 @@ SetHomeCategory6=Simboli
 
 ;-------------------------------------
 
-SettingsTheme1="Ieslēgt [#ThemeName[#SettingsMenuIndex]] motīvu"
-SettingsTheme2="Izveidoja #CustomThemeAuthor#"
+SettingsTheme1=Ieslēgt [#ThemeName[#SettingsMenuIndex]] motīvu
+SettingsTheme2=Izveidoja #CustomThemeAuthor#
 SettingsTheme3=Iegūt kopienas motīvas
 SettingsTheme4=Uzsākt motīva konstruktoru
 
@@ -710,6 +769,7 @@ SettingsAdvanced9=Atspējot Bluetooth
 
 ;-------------------------------------
 
+
 SettingsAnimationStyle3=Ātrs
 
 ;-------------------------------------
@@ -740,7 +800,7 @@ SettingsCommunityApps2.2=Kā izveidot lietotni
 
 ;-------------------------------------
 
-SettingsFolderOption1="Pārdēvēt [#FolderTitle[#SlotFolder[#*SettingsMenuIndex2*]]]"
+SettingsFolderOption1=Pārdēvēt [#FolderTitle[#SlotFolder[#*SettingsMenuIndex2*]]]
 SettingsFolderOption2=Mainīt mapes atrašanās vietu
 SettingsFolderOption3=Kārtot pēc...
 SettingsFolderOption4=Kārtot augošā secībā
@@ -750,6 +810,8 @@ SettingsFolderOption7=Rādīt sistēmas failus
 SettingsFolderOption8=Rādīt slēptos elementus
 SettingsFolderOption9=Rādīt paplašinājumus
 SettingsFolderOption10=Rādīt augšējā joslā
+
+
 
 SettingsFolderSort1=Nosaukums
 SettingsFolderSort2=Tips
@@ -817,6 +879,7 @@ SettingsBattery4=Rādīt akumulatora informāciju
 
 SettingsWifi1=Mainīt attēloto tekstu
 
+SettingsWifi1A=SSID
 SettingsWifi1C=Nav
 
 SettingsDownloads1=Mainīt lejupielādes atrašanās vietu
@@ -843,6 +906,7 @@ SettingsSupport2=Tulkotāji
 SettingsSupport3=Īpašs paldies
 SettingsSupport4=Izstrādātāja rīki
 SettingsSupport5=Pārbaudīt atjauninājumu
+SettingsSupport6=Droptop Discord
 SettingsSupport7=Ziņot par kļūdu
 SettingsSupport8=Saņemt palīdzību tiešsaistē
 SettingsSupport9=Izmēģiniet Droptop public beta
@@ -875,10 +939,13 @@ gamesfol9=Virtuālā realitāte
 gamescamfol1=Rīcības
 gamescamfol2=Šausmas
 gamescamfol3=Relaksētas
+gamescamfol4=RPG
 gamescamfol5=Izdzīvošana
 gameslocfol1=Kooperatīvs
 gameslocfol2=Ballīte
+gameslocfol3=Versus
 gamesonlfol1=Karaļu kaujas
+gamesonlfol2=MMO
 gamesonlfol3=Šūteris
 gamesonlfol4=Stratēģija
 
@@ -893,6 +960,7 @@ podcastsfol2=Pagātne un mūsdienas
 podcastsfol3=Politika
 podcastsfol4=Zinātne un tehnoloģija
 podcastsfol5=Sekss un psiholoģija
+podcastsfol6=Sports
 podcastsfol7=Sarunu šovi
 
 bookmarksfol1=Ziņas un mediji
@@ -905,10 +973,12 @@ advanced2=Ierīču pārvaldnieks
 advanced3=Diska tīrīšana
 advanced4=Disku pārvaldība
 advanced5=Reģistra redaktors
+advanced6=Resource monitor
 advanced7=Startēšana
 advanced8=Krātuves vietas
 advanced9=Sistēmas konfigurācija
 advanced10=Windows ugunsmūrs
+advanced11=Windows PowerShell
 advanced12=Windows pakalpojumi
 
 controlfol1=Paplašinātās vadības
@@ -923,3 +993,7 @@ control8=Sistēmas informācija
 control9=Uzdevumu pārvaldnieks
 control10=Atinstalēt programmu
 control11=Lietotāju konti
+; Windows Defender exclusion (startup wizard page and Options > Advanced)
+
+; App Builder window
+
