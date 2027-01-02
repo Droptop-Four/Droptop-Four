@@ -1,0 +1,74 @@
+name: Crowdin test
+
+# Temporary: delete together with the test/crowdin branch.
+on:
+  push:
+    branches: [test/crowdin]
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: crowdin
+  cancel-in-progress: false
+
+env:
+  LANGUAGES: '@Resources/GlobalVar/Languages'
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      # crowdin_branch_name keeps the upload away from the real strings.ini.
+      - name: Upload en-US to the Crowdin branch preview-test
+        uses: crowdin/github-action@v3
+        with:
+          upload_sources: true
+          upload_translations: false
+          download_translations: false
+          crowdin_branch_name: preview-test
+        env:
+          CROWDIN_PROJECT_ID: ${{ secrets.CROWDIN_PROJECT_ID }}
+          CROWDIN_PERSONAL_TOKEN: ${{ secrets.CROWDIN_PERSONAL_TOKEN }}
+
+      - name: Download the translations of the real file
+        uses: crowdin/github-action@v3
+        with:
+          upload_sources: false
+          download_translations: true
+          skip_untranslated_strings: true
+          push_translations: false
+          create_pull_request: false
+          user: auto
+        env:
+          CROWDIN_PROJECT_ID: ${{ secrets.CROWDIN_PROJECT_ID }}
+          CROWDIN_PERSONAL_TOKEN: ${{ secrets.CROWDIN_PERSONAL_TOKEN }}
+
+      # en-US is also a Crowdin target, so the download overwrites the source file.
+      - name: Restore en-US and drop the languages Droptop does not ship
+        run: |
+          git status --short
+          git checkout -- "$LANGUAGES/en-US.inc"
+          git clean -fd -- "$LANGUAGES"
+          git diff --stat
+
+      - name: Check the encoding
+        run: python3 .github/scripts/check_encoding.py
+
+      # Allowed to fail, so the pull request still shows the downloaded files.
+      - name: Check the language files
+        continue-on-error: true
+        run: python3 .github/scripts/check_languages.py
+
+      - name: Open the pull request
+        uses: peter-evans/create-pull-request@v8
+        with:
+          branch: test/crowdin-translations
+          base: test/crowdin
+          add-paths: '@Resources/GlobalVar/Languages/*.inc'
+          commit-message: 'chore(languages): new Crowdin translations'
+          title: 'TEST, do not merge: Crowdin translations'
+          body: Test of the Crowdin sync. Close it without merging.
