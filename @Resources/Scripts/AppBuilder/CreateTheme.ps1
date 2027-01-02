@@ -50,7 +50,7 @@ try {
     if ($includemeasures -eq 0) { $files['Skins\Droptop Folders\Other files\Themes\ThemeMeasures.inc'] = $null }
 
     # Rainmeter only loads fonts from the @Resources\Fonts folder of the skin that uses them
-    foreach ($font in Get-ChildItem -LiteralPath $custom | Where-Object { $_.Extension -in '.ttf', '.otf' }) {
+    foreach ($font in Get-ChildItem -LiteralPath $custom -Recurse -File | Where-Object { $_.Extension -in '.ttf', '.otf' }) {
         foreach ($skin in 'Droptop', 'Droptop Community Apps') {
             $files["Skins\$skin\@Resources\Fonts\$($font.Name)"] = $font.FullName
         }
