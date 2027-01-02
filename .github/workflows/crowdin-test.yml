@@ -22,25 +22,22 @@ jobs:
     steps:
       - uses: actions/checkout@v7
 
-      # crowdin_branch_name keeps the upload away from the real strings.ini.
-      - name: Upload en-US to the Crowdin branch preview-test
+      - name: Upload en-US to Crowdin
         uses: crowdin/github-action@v3
         with:
           upload_sources: true
           upload_translations: false
           download_translations: false
-          crowdin_branch_name: preview-test
         env:
           CROWDIN_PROJECT_ID: ${{ secrets.CROWDIN_PROJECT_ID }}
           CROWDIN_PERSONAL_TOKEN: ${{ secrets.CROWDIN_PERSONAL_TOKEN }}
 
-      - name: Download the translations of the Crowdin branch preview-test
+      - name: Download the translations
         uses: crowdin/github-action@v3
         with:
           upload_sources: false
           download_translations: true
           skip_untranslated_strings: true
-          crowdin_branch_name: preview-test
           push_translations: false
           create_pull_request: false
           user: auto
@@ -67,9 +64,7 @@ jobs:
       - name: Check the encoding
         run: python3 .github/scripts/check_encoding.py
 
-      # Allowed to fail, so the pull request still shows the downloaded files.
       - name: Check the language files
-        continue-on-error: true
         run: python3 .github/scripts/check_languages.py
 
       - name: Open the pull request
