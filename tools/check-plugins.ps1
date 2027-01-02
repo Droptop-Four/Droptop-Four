@@ -18,6 +18,13 @@ $plugins = Join-Path $repo '.rmskin\common\Plugins'
 $manifest = Join-Path $repo '.rmskin\plugins.sha256'
 $utf8 = New-Object System.Text.UTF8Encoding($false)
 
+# Droptop is 64-bit only
+$extra = @(Get-ChildItem -LiteralPath $plugins | Where-Object { -not $_.PSIsContainer -or $_.Name -cne '64bit' })
+if ($extra) {
+    $extra | ForEach-Object { Write-Host "error: only the 64bit folder belongs in .rmskin\common\Plugins: $($_.Name)" }
+    exit 1
+}
+
 # Not Get-FileHash: Windows PowerShell 5.1 started from PowerShell 7 doesn't find it.
 function Get-Sha256([string]$Path) {
     $sha = [System.Security.Cryptography.SHA256]::Create()

@@ -35,6 +35,12 @@ def load():
 
 
 def main():
+    # Droptop is 64-bit only
+    extra = [n for n in sorted(os.listdir(PLUGINS)) if n != "64bit" or not os.path.isdir(os.path.join(PLUGINS, n))]
+    if extra:
+        for n in extra:
+            print(f"error: only the 64bit folder belongs in .rmskin/common/Plugins: {n}")
+        return 1
     now = scan()
     pinned = load()
     bad = [f"changed: {p}" for p in now if p in pinned and now[p] != pinned[p]]

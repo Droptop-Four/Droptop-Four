@@ -109,7 +109,7 @@ git commit -m "feat(settings): set the default bar size to 6"
 .\tools\dev-setup.ps1
 ```
 
-- `defaults.ps1 check` reads the files in your folder, not the commit: after testing it lists your test values (`DIFF <file> [Variables] <key>: committed='x' default='y'`). `apply` writes the defaults back into your files and can strip trailing spaces in `Control.inc` (`git restore` it if you didn't change it).
+- `defaults.ps1 check` reads the files in your folder, not the commit: after testing it lists your test values (`DIFF <file> [Variables] <key>: file='x' default='y'`). `apply` writes the defaults back into your files and can strip trailing spaces in `Control.inc` (`git restore` it if you didn't change it).
 - A new setting: add the line to the settings file and the key with its default to `defaults.json`. The check passes without the `defaults.json` entry, but `check`/`apply` only cover listed keys.
 - Someone who updates keeps the value they have; only new installs get the new default.
 

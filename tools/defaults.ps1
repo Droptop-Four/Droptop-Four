@@ -85,7 +85,7 @@ if ($Command -eq 'check') {
                 $got = $have["$sname`0$k"]
                 if ($null -eq $got -or -not [string]::Equals($got, $want, 'Ordinal')) {
                     $bad++
-                    Write-Host "DIFF $rel [$sname] ${k}: committed='$got' default='$want'"
+                    Write-Host "DIFF $rel [$sname] ${k}: file='$got' default='$want'"
                 }
             }
         }
