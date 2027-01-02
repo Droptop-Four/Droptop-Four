@@ -14,7 +14,8 @@
   To change a default value in one of these files, run with -Undo, commit, then run the script again.
 
   Never install an .rmskin over this folder: the installer replaces it and would remove .git. Test
-  packages in a portable Rainmeter (installer /PORTABLE=1).
+  packages in a virtual machine or Windows Sandbox: even from a portable Rainmeter, the Basic setup
+  wizard overwrites "Droptop Folders" and "Droptop Community Apps" in Documents\Rainmeter\Skins.
 #>
 [CmdletBinding()]
 param(

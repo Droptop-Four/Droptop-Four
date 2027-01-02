@@ -70,4 +70,4 @@ jobs:
           body: |
             New translations from [Crowdin](https://crowdin.com/project/droptop-four). Texts without a translation are left out and show in English.
 
-            The encoding and language checks passed in the workflow run. GitHub does not start the Build check on this pull request.
+            The encoding and language checks passed in the workflow run. GitHub holds the Build check on this pull request until a maintainer approves the run.
